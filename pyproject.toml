@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "agentic-rl-workbench"
 version = "0.1.0"
 description = "Pinned agent benchmarks and verifiable online-to-offline research bundles"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = {text = "MIT"}
 dependencies = []
 

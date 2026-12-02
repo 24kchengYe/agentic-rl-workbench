@@ -211,7 +211,8 @@ def fetch_many(items, storage, workers=3, proxy=None):
             except Exception as error:
                 # Never put URLs with signed query strings or credentials into the ledger.
                 record = {"id": item["id"], "status": "failed", "error_type": type(error).__name__,
-                          "message": str(error).split("https://", 1)[0][:300], "checked_at": utc_now()}
+                          "message": "Acquisition failed; original exception text is omitted to avoid logging signed download URLs.",
+                          "checked_at": utc_now()}
             with ledger.open("a", encoding="utf-8", newline="\n") as stream:
                 stream.write(json.dumps(record, ensure_ascii=False) + "\n")
             records.append(record)

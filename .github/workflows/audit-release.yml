@@ -1,0 +1,26 @@
+name: Audit published whole-file hashes
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        required: true
+        default: assets-2026-12-02
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        asset: [webshop-products-full, search-qa-corpus-wiki-18.jsonl.gz, search-qa-e5-index-part_aa, search-qa-e5-index-part_ab]
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install 'requests>=2.32,<3'
+      - run: python scripts/audit_release.py --repo "$GH_REPO" --tag "$RELEASE_TAG" --asset-id "$ASSET_ID" --output "$RUNNER_TEMP/audit"
+        env:
+          RELEASE_TAG: ${{ inputs.tag }}
+          ASSET_ID: ${{ matrix.asset }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
