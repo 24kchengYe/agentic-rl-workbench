@@ -143,6 +143,7 @@ def main():
     profile("alfworld-text", "All official JSON, PDDL and TextWorld task archives", lambda a: a["benchmark"] == "alfworld" and a["tier"] == "core")
     profile("alfworld-all", "All six artifacts referenced by the official downloader, including --extra and detector", lambda a: a["benchmark"] == "alfworld")
     profile("webshop-full", "Full product/attribute/instruction files plus the spaCy model imported by the code", lambda a: a["benchmark"] == "webshop" and a["tier"] == "core")
+    profile("webshop-preview", "Explicit 1,000-product smoke-test fixture; not the full benchmark", lambda a: a["benchmark"] == "webshop" and (a["tier"] == "preview" or a["role"] in ("human-instructions", "spacy-sm")))
     profile("webshop-all", "Full and preview data, human demonstrations, small and large spaCy packages", lambda a: a["benchmark"] == "webshop")
     profile("confirmed-two-benchmarks", "ALFWorld and WebShop artifacts independent of the Search-QA clarification", lambda a: a["benchmark"] in ("alfworld", "webshop"))
     if args.include_search:

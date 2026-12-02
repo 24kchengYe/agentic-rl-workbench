@@ -19,4 +19,11 @@ pyjnius==1.7.0
 faiss-cpu==1.8.0.post1
 transformers==4.45.2
 sentencepiece==0.2.0
+selenium==4.25.0
+pyserini==0.17.0
+Cython==0.29.37
+nmslib==2.1.2
+onnxruntime==1.19.2
+lightgbm==4.5.0
+torch==2.4.0+cpu
 

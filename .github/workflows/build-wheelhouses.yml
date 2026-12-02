@@ -1,0 +1,66 @@
+name: Build and test offline Linux environments
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing release for offline wheelhouses
+        required: true
+        default: assets-2026-12-02
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        environment: [alfworld, webshop, retriever]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '11'
+      - name: Build wheels and install a fresh environment
+        run: bash scripts/build_wheelhouse.sh "$BENCH_ENV" "$RUNNER_TEMP/offline"
+        env:
+          BENCH_ENV: ${{ matrix.environment }}
+      - name: Acquire small smoke fixtures
+        run: |
+          python -m pip install -e '.[download]'
+          if [ "$BENCH_ENV" = alfworld ]; then
+            python -m workbench fetch --profile alfworld-text --asset-root "$RUNNER_TEMP/assets"
+            python scripts/materialize.py alfworld --asset-root "$RUNNER_TEMP/assets"
+          elif [ "$BENCH_ENV" = webshop ]; then
+            python -m workbench fetch --profile webshop-preview --asset-root "$RUNNER_TEMP/assets"
+          else
+            python scripts/fetch_smoke_assets.py --asset-root "$RUNNER_TEMP/assets"
+          fi
+        env:
+          BENCH_ENV: ${{ matrix.environment }}
+      - name: Test actual environment interactions
+        run: |
+          mkdir -p "$RUNNER_TEMP/offline/evidence"
+          py="$RUNNER_TEMP/offline/$BENCH_ENV/venv/bin/python"
+          if [ "$BENCH_ENV" = alfworld ]; then
+            "$py" scripts/smoke_alfworld.py --asset-root "$RUNNER_TEMP/assets" --output "$RUNNER_TEMP/offline/evidence/alfworld.json"
+          elif [ "$BENCH_ENV" = webshop ]; then
+            "$py" scripts/smoke_webshop.py --asset-root "$RUNNER_TEMP/assets" --output "$RUNNER_TEMP/offline/evidence/webshop.json" --wheelhouse "$RUNNER_TEMP/offline/webshop/wheels"
+          else
+            "$py" scripts/smoke_search_qa.py --asset-root "$RUNNER_TEMP/assets" --output "$RUNNER_TEMP/offline/evidence/search-qa.json"
+          fi
+        env:
+          BENCH_ENV: ${{ matrix.environment }}
+          HF_HUB_OFFLINE: '1'
+          TRANSFORMERS_OFFLINE: '1'
+      - name: Package wheels and evidence
+        run: python scripts/package_wheelhouse.py --environment "$BENCH_ENV" --folder "$RUNNER_TEMP/offline" --tag "$RELEASE_TAG"
+        env:
+          BENCH_ENV: ${{ matrix.environment }}
+          RELEASE_TAG: ${{ inputs.tag }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

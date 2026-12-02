@@ -207,6 +207,18 @@
         "search-qa-e5-model-tokenizer_config.json",
         "search-qa-e5-model-vocab.txt"
       ]
+    },
+    "webshop-preview": {
+      "description": "Explicit 1,000-product smoke-test fixture; not the full benchmark",
+      "asset_ids": [
+        "webshop-human-instructions",
+        "webshop-products-1000",
+        "webshop-attributes-1000",
+        "webshop-spacy-sm-LICENSE",
+        "webshop-spacy-sm-LICENSES_SOURCES",
+        "webshop-spacy-sm-README.md",
+        "webshop-spacy-sm-en_core_web_sm-any-py3-none-any.whl"
+      ]
     }
   },
   "assets": [
