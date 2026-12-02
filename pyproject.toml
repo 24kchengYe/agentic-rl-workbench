@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-rl-workbench"
+version = "0.1.0"
+description = "Pinned agent benchmarks and verifiable online-to-offline research bundles"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+download = ["requests[socks]>=2.32,<3", "gdown>=5.2,<6"]
+
+[project.scripts]
+arw = "workbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["workbench*"]
+

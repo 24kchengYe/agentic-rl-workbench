@@ -1,0 +1,22 @@
+# Tested environment dependencies. Original full baseline requirements remain vendored.
+beautifulsoup4==4.11.1
+cleantext==1.1.4
+Flask==2.1.2
+Werkzeug==2.0.3
+gym==0.24.0
+numpy==1.26.4
+pandas==1.5.3
+PyYAML==6.0.2
+rank_bm25==0.2.2
+requests==2.32.5
+rich==12.4.4
+scikit-learn==1.3.2
+scipy==1.11.4
+spacy==3.7.5
+thefuzz==0.19.0
+tqdm==4.67.1
+pyjnius==1.7.0
+faiss-cpu==1.8.0.post1
+transformers==4.45.2
+sentencepiece==0.2.0
+

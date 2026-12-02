@@ -1,0 +1,49 @@
+name: Mirror pinned benchmark assets
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing release tag (create the release first)
+        required: true
+        default: assets-2026-12-02
+permissions:
+  contents: write
+concurrency:
+  group: mirror-assets-${{ inputs.tag }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-22.04
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: echo "matrix=$(python scripts/release_mirror.py plan)" >> "$GITHUB_OUTPUT"
+  mirror:
+    needs: plan
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install 'requests>=2.32,<3' 'gdown>=5.2,<6'
+      - run: python scripts/release_mirror.py mirror --index "$CHUNK_INDEX" --tag "$RELEASE_TAG" --output "$RUNNER_TEMP/mirror"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          CHUNK_INDEX: ${{ matrix.index }}
+          RELEASE_TAG: ${{ inputs.tag }}
+  finalize:
+    needs: mirror
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/release_mirror.py finalize --tag "$RELEASE_TAG" --output "$RUNNER_TEMP/receipts"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_TAG: ${{ inputs.tag }}

@@ -1,0 +1,317 @@
+{
+  "snapshots": [
+    {
+      "repo": "spacy/en_core_web_sm",
+      "kind": "model",
+      "revision": "8fb6f8155286360bf5486fe399e2738d1df7ded2",
+      "license": "mit",
+      "files": [
+        {
+          "path": "LICENSE",
+          "bytes": 1056,
+          "sha256": null
+        },
+        {
+          "path": "LICENSES_SOURCES",
+          "bytes": 2347,
+          "sha256": null
+        },
+        {
+          "path": "README.md",
+          "bytes": 3648,
+          "sha256": null
+        },
+        {
+          "path": "en_core_web_sm-any-py3-none-any.whl",
+          "bytes": 12803381,
+          "sha256": "86cc141f63942d4b2c5fcee06630fd6f904788d2f0ab005cce45aadb8fb73889"
+        }
+      ]
+    },
+    {
+      "repo": "spacy/en_core_web_lg",
+      "kind": "model",
+      "revision": "557bf758b8b070251eef3a62dd5442e72e72e2ce",
+      "license": "mit",
+      "files": [
+        {
+          "path": "LICENSE",
+          "bytes": 1056,
+          "sha256": null
+        },
+        {
+          "path": "LICENSES_SOURCES",
+          "bytes": 8847,
+          "sha256": null
+        },
+        {
+          "path": "README.md",
+          "bytes": 3810,
+          "sha256": null
+        },
+        {
+          "path": "en_core_web_lg-any-py3-none-any.whl",
+          "bytes": 587689537,
+          "sha256": "ab70aeb6172cde82508f7739f35ebc9918a3d07debeed637403c8f794ba3d3dc"
+        }
+      ]
+    },
+    {
+      "repo": "RUC-NLPIR/FlashRAG_datasets",
+      "kind": "dataset",
+      "revision": "bcafb8dd07d453be3cbeeeb3f78be1841bddf92c",
+      "license": "cc-by-sa-4.0",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2800,
+          "sha256": null
+        },
+        {
+          "path": "2wikimultihopqa/dev.jsonl",
+          "bytes": 54682944,
+          "sha256": "b4d74d73d1cb3c0632c665a85e1e5060e3411968b807721618cfd2464fc905e3"
+        },
+        {
+          "path": "2wikimultihopqa/train.jsonl",
+          "bytes": 59582879,
+          "sha256": "978d313681dbf7163232909cccc260660825d02f1e8769a093d763f1eef85ac3"
+        },
+        {
+          "path": "README.md",
+          "bytes": 11310,
+          "sha256": null
+        },
+        {
+          "path": "bamboogle/test.jsonl",
+          "bytes": 17031,
+          "sha256": null
+        },
+        {
+          "path": "hotpotqa/dev.jsonl",
+          "bytes": 48191374,
+          "sha256": "434ec155867019396312f3d466ce3406c71fe8a2917f49f63bb646ec5ad2ff52"
+        },
+        {
+          "path": "hotpotqa/train.jsonl",
+          "bytes": 569520788,
+          "sha256": "a81274abafa899ec0ee073102edbe6bb694a8a1174201b4e43e2bc6c98964d1a"
+        },
+        {
+          "path": "musique/dev.jsonl",
+          "bytes": 5620439,
+          "sha256": "d1cc08bcc91b060ba67c1e12881789e1315fb9f85d46f03a3413dd5e0f2ed02c"
+        },
+        {
+          "path": "musique/train.jsonl",
+          "bytes": 40062828,
+          "sha256": "f8a2f40e487f3c62460c6a9ddb122a0dfe5bd56dfe2bf5b0c96a51471b433a9d"
+        },
+        {
+          "path": "nq/dev.jsonl",
+          "bytes": 1073443,
+          "sha256": "10d5ee25e813f3e2092247a5d2797793dd47ef5853959989cb34bf80a110d607"
+        },
+        {
+          "path": "nq/test.jsonl",
+          "bytes": 487676,
+          "sha256": null
+        },
+        {
+          "path": "nq/train.jsonl",
+          "bytes": 9960189,
+          "sha256": "572685d3f384d9c37479b1fb14232984c85ff13b58923c0c9442232bd5d5647b"
+        },
+        {
+          "path": "popqa/test.jsonl",
+          "bytes": 8526089,
+          "sha256": "f976372fce3d7fe01b070357040391f10bd2710eeaa7c40d21c6574ffcad6cb8"
+        },
+        {
+          "path": "triviaqa/dev.jsonl",
+          "bytes": 3714793,
+          "sha256": "3d787844fe0faed97ba4f75e0abd1d6f5c2d5231672f3c673d5e3a5d5b55fd15"
+        },
+        {
+          "path": "triviaqa/test.jsonl",
+          "bytes": 4797585,
+          "sha256": null
+        },
+        {
+          "path": "triviaqa/train.jsonl",
+          "bytes": 32952174,
+          "sha256": "5790963942305e78c6927fed8e6aa38e5a2bb9beb27b583ce811adb7faffa8e4"
+        }
+      ]
+    },
+    {
+      "repo": "PeterJinGo/wiki-18-corpus",
+      "kind": "dataset",
+      "revision": "69c1c00ffe7c5554c68d8548355cb22e46aabc51",
+      "license": "not declared in dataset card",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2461,
+          "sha256": null
+        },
+        {
+          "path": "wiki-18.jsonl.gz",
+          "bytes": 5123307260,
+          "sha256": "7abd929223399cd63c52b499f289bf4f9039be1e9f8c43e1cb3938305b2317db"
+        }
+      ]
+    },
+    {
+      "repo": "PeterJinGo/wiki-18-e5-index",
+      "kind": "dataset",
+      "revision": "a4d31160a035f30764604f4827cd8f1d0315eb86",
+      "license": "not declared in dataset card",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2549,
+          "sha256": null
+        },
+        {
+          "path": "part_aa",
+          "bytes": 42949672960,
+          "sha256": "a8a6a246951da4bbc8771a223283ef61963882a32864d9044ec00abb90fc3023"
+        },
+        {
+          "path": "part_ab",
+          "bytes": 21609402413,
+          "sha256": "b6d9bc943626fe7cb44de4c849e9379e7f272ab216c0552acbcf2390cc033c11"
+        }
+      ]
+    },
+    {
+      "repo": "intfloat/e5-base-v2",
+      "kind": "model",
+      "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+      "license": "mit",
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1477,
+          "sha256": null
+        },
+        {
+          "path": "1_Pooling/config.json",
+          "bytes": 200,
+          "sha256": null
+        },
+        {
+          "path": "README.md",
+          "bytes": 67561,
+          "sha256": null
+        },
+        {
+          "path": "config.json",
+          "bytes": 650,
+          "sha256": null
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 437955512,
+          "sha256": "d0d559c47d5f71b1d280b13b62a2657f3e3bc70c0786f9ab91a36545e6a8f693"
+        },
+        {
+          "path": "modules.json",
+          "bytes": 387,
+          "sha256": null
+        },
+        {
+          "path": "onnx/config.json",
+          "bytes": 632,
+          "sha256": null
+        },
+        {
+          "path": "onnx/model.onnx",
+          "bytes": 435811516,
+          "sha256": "157f97ef1957d34f52efa26f8031371bf9043acc45460cec7ebe94631ac0e96b"
+        },
+        {
+          "path": "onnx/model_O4.onnx",
+          "bytes": 217824059,
+          "sha256": "af23dd830162f92b07928dda24ef9d023fd1792ff5535a47e111b4557efa1e74"
+        },
+        {
+          "path": "onnx/model_qint8_avx512_vnni.onnx",
+          "bytes": 110121976,
+          "sha256": "f2ff55f62dfca9ce0f4a5656ae0b1571b9fbc5e15eda3b2c56dd32f329b2005e"
+        },
+        {
+          "path": "onnx/special_tokens_map.json",
+          "bytes": 125,
+          "sha256": null
+        },
+        {
+          "path": "onnx/tokenizer.json",
+          "bytes": 711396,
+          "sha256": null
+        },
+        {
+          "path": "onnx/tokenizer_config.json",
+          "bytes": 314,
+          "sha256": null
+        },
+        {
+          "path": "onnx/vocab.txt",
+          "bytes": 231508,
+          "sha256": null
+        },
+        {
+          "path": "openvino/openvino_model.bin",
+          "bytes": 435570848,
+          "sha256": "813bf62987ce7bf6e9a94d1ff42455376a036ff26463088ca95033d38cf4b880"
+        },
+        {
+          "path": "openvino/openvino_model.xml",
+          "bytes": 363139,
+          "sha256": null
+        },
+        {
+          "path": "openvino/openvino_model_qint8_quantized.bin",
+          "bytes": 109974480,
+          "sha256": "2d6045bf41cddc50b04c8cb7a47c2142c7f5689bcc9e49c3f00dbc772cd86ab6"
+        },
+        {
+          "path": "openvino/openvino_model_qint8_quantized.xml",
+          "bytes": 663839,
+          "sha256": null
+        },
+        {
+          "path": "pytorch_model.bin",
+          "bytes": 437997357,
+          "sha256": "5b119cd34c663c26fcd8bbe82e9873e9a16c6588b9817a4243947a6de478c273"
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "bytes": 57,
+          "sha256": null
+        },
+        {
+          "path": "special_tokens_map.json",
+          "bytes": 125,
+          "sha256": null
+        },
+        {
+          "path": "tokenizer.json",
+          "bytes": 711396,
+          "sha256": null
+        },
+        {
+          "path": "tokenizer_config.json",
+          "bytes": 314,
+          "sha256": null
+        },
+        {
+          "path": "vocab.txt",
+          "bytes": 231508,
+          "sha256": null
+        }
+      ]
+    }
+  ]
+}

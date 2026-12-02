@@ -1,0 +1,8 @@
+numpy==1.26.4
+faiss-cpu==1.8.0.post1
+transformers==4.45.2
+datasets==2.21.0
+fastapi==0.115.0
+uvicorn==0.30.6
+requests==2.32.5
+

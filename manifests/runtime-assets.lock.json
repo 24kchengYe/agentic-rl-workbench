@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "python-3.10-linux-x64",
+      "path": "downloads/runtime/python-3.10.20-linux-x64.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20260414/cpython-3.10.20%2B20260414-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "bytes": 29794592,
+      "sha256": "fcfe28cf359a1767e2b2d6ac0575ba77d8e2e390d6f3128c9aa3bc1f06e7e5d6",
+      "license": "Python Software Foundation and bundled component licenses; see archive"
+    },
+    {
+      "id": "jdk11-linux-x64",
+      "path": "downloads/runtime/OpenJDK11U-jdk_x64_linux_hotspot_11.0.33.1_1.tar.gz",
+      "url": "https://github.com/adoptium/temurin11-binaries/releases/download/jdk-11.0.33.1%2B1/OpenJDK11U-jdk_x64_linux_hotspot_11.0.33.1_1.tar.gz",
+      "bytes": 195756795,
+      "sha256": "3119b6dd17543e8e61fd0186f9325414bf2601270bf1edf8a314b9a51c5fb89d",
+      "license": "GPL-2.0 with Classpath Exception; see archive"
+    }
+  ]
+}
