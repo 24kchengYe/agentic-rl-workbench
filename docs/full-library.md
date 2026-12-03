@@ -45,3 +45,5 @@ NQ/TriviaQA/HotpotQA 的完整公开镜像保留原字段及各公开配置；�
 补充语料镜像的原文件名虽然以 `.tsv` 结尾，实测内容是 JSONL，字段包括 `id/url/title/text/charoffset/text_with_links/charoffset_with_links`；保留原名与原字节，读取时使用 JSONL。TriviaQA 数据卡另列四个没有发布文件或行数的旧配置，已单独登记；这不算成丢失下载文件，也不虚构空数据代替。
 
 数据结构核验工具为 `scripts/audit_expanded_parquet.py`（PyArrow 20.0.0）和 `scripts/audit_expanded_qa_zips.py`（ijson 3.3.0），接受 `--output-folder`、可选 `--proxy`。输出保存完整文件/划分分母及 schema；结构检查和整文件 SHA-256 回读各自保留证据。
+
+ALFRED 的 `full_2.1.0.7z` 本身为 116.07 GB，目录头登记 2,144,217 个文件，解压后的声明体积为 262.02 GB；另两份 JSON/特征包解压后分别约 37.42 GB 和 1.40 GB。目录头已解析，内容字节另经整文件回读 SHA-256 验证；不把目录解析冒充全部内容解压测试。

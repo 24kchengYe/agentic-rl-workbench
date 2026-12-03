@@ -42,6 +42,8 @@ python -m workbench verify --profile all --asset-root /data/agentic-rl-assets
 
 上游另有 50 条示例浏览日志的 Drive 链接，目前无法匿名获取，已在范围清单中明确登记；全量任务数据、单独的人工示范归档、图像特征和旧 baseline 权重均已收录。
 
+常规文字配置与原始资料储备分开使用：当前 `all` profile 和上述 v1 总包对应已验证的文字环境；原始 QA、ALFRED 视觉、完整商品图片及补充语料见[完整资料库说明](docs/full-library.md)。扩充采集与审计进度保存在 [准备记录](experiments/preparation/record.md)。
+
 ## 后续代码与数据
 
 - `src/`：自己的 agent、训练器、reward 与集成代码。

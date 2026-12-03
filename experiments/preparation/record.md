@@ -109,3 +109,6 @@ WebShop 全量商品原文件 SHA-256 再次核验通过；扫描 1,181,436 件�
 扩充数据结构审计：451 个公开 Parquet 文件全部读取 footer，核对 schema/行组/行数及 47 个配置划分记录；其中 12 条为 TriviaQA 数据卡残留、没有发布文件或行数的旧配置，单独标注，余下按作者卡或原始 2Wiki 分母比较。原始 2Wiki 三份 ZIP 和 MuSiQue 官方数据 ZIP 共四份，整文件 SHA-256、全部 ZIP CRC 与 QA 划分流式解析通过。2Wiki 三版各为 train=167454/dev=12576/test=12576，test 的答案原样为空；MuSiQue ans 为 19938/2417/2459，full 为 39876/4834/4918，full 同 ID 两条均保留，不执行去重。证据为 hf-parquet-structure.json、original-qa-zip-structure.json。
 
 审计技术失败保留：首轮 Parquet footer 因网络请求失败中止，后续加入逐文件身份检查点续读；早期检查器将 Mac AppleDouble 资源叉误当 JSON，及将 MuSiQue full 的同 ID 样本误判为异常；均修正检查器解释，不改写原始数据。数据卡缺少行数的旧条目未按零行伪造，而独立标记无已发布文件。原始日志保留于本地 .audit/expanded-*-audit*.log；复核脚本公开为 scripts/audit_expanded_parquet.py 与 audit_expanded_qa_zips.py。另经实际字节探测确认 Wiki-2017 镜像为 JSONL 而非文件名所示 TSV，字段及输入身份见 wiki2017-mirror-format.json。Guide: no material change。
+
+
+ALFRED 三份 7z 目录头经 py7zr 1.0.0 和公开 Release Range 读取解析。full 归档含 2,144,217 个文件、声明解压字节 262,021,996,732；json/features 为 15,131 个文件、37,421,064,953 字节；JSON 为 8,051 个文件、1,401,308,505 字节。均无重复文件路径。记录完整目录分组、扩展名计数及顺序路径/尺寸摘要，证据为 evidence/preparation/alfred-7z-headers.json。该步骤不解压内容，完整归档内容身份以已完成的 A 批次整文件 SHA-256 回读为依据。Guide: no material change。

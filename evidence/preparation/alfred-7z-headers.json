@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "kind": "alfred_7z_header_structure_audit",
+  "passed": true,
+  "py7zr_version": "1.0.0",
+  "input_index_sha256": "0ebc81b0d5a3a81665600a4945a33aea6638acd8cb704afc7973bb8b76db5e78",
+  "archives": [
+    {
+      "id": "alfred-full",
+      "bytes": 116073781310,
+      "sha256": "d8fb4f1367591ec43b5de046bb586f40a007a52229b4a611f7c1da2ee699d0f6",
+      "header_parsed": true,
+      "header_entries": 2183754,
+      "files": 2144217,
+      "declared_uncompressed_bytes": 262021996732,
+      "duplicate_file_paths": 0,
+      "ordered_path_size_sha256": "c4cba0181a9d1fcbe17cd40523aa54ce32637b65f204d41a75da61eaee95c2f4",
+      "file_extensions": {
+        ".mp4": 7080,
+        ".jpg": 2098824,
+        ".json": 24153,
+        ".pddl": 7080,
+        ".pt": 7080
+      },
+      "root_counts": {
+        "full_2.1.0/train": 1977143,
+        "full_2.1.0/valid_seen": 75612,
+        "full_2.1.0/valid_unseen": 74389,
+        "full_2.1.0/json_feat_2.1.0": 16102,
+        "full_2.1.0/tests_unseen": 488,
+        "full_2.1.0/tests_seen": 483
+      }
+    },
+    {
+      "id": "alfred-json-features",
+      "bytes": 17835841659,
+      "sha256": "542d4c149420dd0414a0db62673d5f37e398675b77e472fcfd04f79af589c90b",
+      "header_parsed": true,
+      "header_entries": 25949,
+      "files": 15131,
+      "declared_uncompressed_bytes": 37421064953,
+      "duplicate_file_paths": 0,
+      "ordered_path_size_sha256": "580c4535fbe5fe06a0c011e1a8fb35a89993076bdd2d6433e1db5b33d7146e19",
+      "file_extensions": {
+        ".json": 8051,
+        ".pt": 7080
+      },
+      "root_counts": {
+        "json_feat_2.1.0/tests_unseen": 488,
+        "json_feat_2.1.0/tests_seen": 483,
+        "json_feat_2.1.0/train": 13148,
+        "json_feat_2.1.0/valid_unseen": 510,
+        "json_feat_2.1.0/valid_seen": 502
+      }
+    },
+    {
+      "id": "alfred-json",
+      "bytes": 35748602,
+      "sha256": "c2e9e4256f94ccb2451dcaf99ff26124777eda0f256110489d1f0eaf6a3f02e9",
+      "header_parsed": true,
+      "header_entries": 18870,
+      "files": 8051,
+      "declared_uncompressed_bytes": 1401308505,
+      "duplicate_file_paths": 0,
+      "ordered_path_size_sha256": "566fdc2539e324c23017ec04a482c6c0147b0263adc1b9d80a76e25352256c23",
+      "file_extensions": {
+        ".json": 8051
+      },
+      "root_counts": {
+        "json_2.1.0/train": 6574,
+        "json_2.1.0/valid_seen": 251,
+        "json_2.1.0/valid_unseen": 255,
+        "json_2.1.0/tests_seen": 483,
+        "json_2.1.0/tests_unseen": 488
+      }
+    }
+  ],
+  "scope": "7z headers, paths and declared uncompressed sizes; content hashes were verified separately"
+}
