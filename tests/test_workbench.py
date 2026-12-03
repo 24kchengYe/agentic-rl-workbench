@@ -1,5 +1,6 @@
 import hashlib
 import http.server
+import io
 import json
 import os
 import threading
@@ -12,6 +13,8 @@ from workbench.bundle import pack, unpack
 from workbench.core import repository_root, safe_path, sha256, verify_assets, verify_sources, write_json
 from workbench.download import _range_download
 from workbench.search_qa import SearchQAEnv
+from workbench.webshop_index import iter_json_array
+from scripts.restore_release import restore, validate_asset
 
 
 class WorkbenchTests(unittest.TestCase):
@@ -25,6 +28,38 @@ class WorkbenchTests(unittest.TestCase):
             with self.subTest(name=name), self.assertRaises(ValueError):
                 safe_path(self.folder, name)
         self.assertEqual(safe_path(self.folder, "nested/file.bin"), self.folder / "nested" / "file.bin")
+
+    def test_catalog_stream_handles_unicode_boundaries_and_rejects_truncation(self):
+        original = [{"asin": "A", "name": "城市 café", "options": ["a,b", "[x]"]}, {"asin": "B", "quote": 'a"b'}]
+        text = json.dumps(original, ensure_ascii=False)
+        self.assertEqual(list(iter_json_array(io.StringIO(text), block_chars=3)), original)
+        for malformed in [text[:-1], '[{"asin":"A"},]', text + " unexpected", "{}"]:
+            with self.subTest(malformed=malformed), self.assertRaises(ValueError):
+                list(iter_json_array(io.StringIO(malformed), block_chars=7))
+
+    def test_raw_release_restore_checks_chunks_and_original_file(self):
+        raw = b"a real disconnected transfer\n" * 91
+        parts = self.folder / "parts"
+        parts.mkdir()
+        chunks = []
+        expected = hashlib.sha256(raw).hexdigest()
+        for i, start in enumerate(range(0, len(raw), 200)):
+            content = raw[start:start + 200]
+            name = f"part-{i}"
+            (parts / name).write_bytes(content)
+            chunks.append({"file": name, "asset_id": "example", "number": i, "start": start,
+                           "bytes": len(content), "sha256": hashlib.sha256(content).hexdigest(),
+                           "upstream_sha256": expected})
+        item = {"id": "example", "path": "downloads/example.bin", "bytes": len(raw), "sha256": expected, "chunks": chunks}
+        restore(item, parts, self.folder / "restored")
+        self.assertEqual((self.folder / "restored/downloads/example.bin").read_bytes(), raw)
+        broken = dict(item, chunks=chunks[1:])
+        with self.assertRaises(ValueError):
+            validate_asset(broken)
+        (parts / "part-0").write_bytes(b"damaged")
+        with self.assertRaises(ValueError):
+            restore(item, parts, self.folder / "corrupt-destination")
+        self.assertFalse((self.folder / "corrupt-destination/downloads/example.bin").exists())
 
     def test_source_manifest_detects_missing_and_changed_files(self):
         root = self.folder / "repo"

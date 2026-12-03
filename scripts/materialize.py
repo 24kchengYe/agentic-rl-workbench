@@ -9,7 +9,7 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from workbench.core import asset_root, repository_root, safe_path, sha256, utc_now, write_json
+from workbench.core import asset_root, load_manifest, repository_root, safe_path, sha256, utc_now, write_json
 
 
 def copy_checked(source, target):
@@ -60,6 +60,24 @@ def main():
     args = parser.parse_args()
     storage = asset_root(args.asset_root)
     downloads = storage / "downloads" / args.benchmark
+    if args.benchmark == "alfworld":
+        required = ["json_2.1.1_json.zip", "json_2.1.1_pddl.zip", "json_2.1.3_tw-pddl.zip"]
+        if args.include_extras:
+            required += ["pretrained_checkpoints.zip", "seq2seq_data.zip", "mrcnn_alfred_objects_sep13_004.pth"]
+    elif args.benchmark == "webshop":
+        required = ["items_shuffle.json", "items_ins_v2.json", "items_human_ins.json"]
+        if args.include_extras:
+            required += ["il_trajs_finalized_images.zip"]
+    else:
+        required = ["corpus/wiki-18.jsonl.gz"]
+        if args.assemble_index:
+            required += ["e5-index/part_aa", "e5-index/part_ab"]
+    declared = {a["path"]: a for a in load_manifest()["assets"]}
+    for name in required:
+        key = "downloads/" + args.benchmark + "/" + name
+        item, source = declared[key], downloads / name
+        if not item.get("sha256") or not source.is_file() or source.stat().st_size != item["bytes"] or sha256(source) != item["sha256"]:
+            raise RuntimeError("Missing or corrupt required source asset: " + key)
     runtime = storage / "runtime" / args.benchmark
     runtime.mkdir(parents=True, exist_ok=True)
     if args.benchmark == "alfworld":
@@ -74,6 +92,7 @@ def main():
                 records.append({"archive": name, "files": extract_zip(downloads / name, runtime / subdir)})
             copy_checked(downloads / "mrcnn_alfred_objects_sep13_004.pth",
                          runtime / "detectors" / "mrcnn_alfred_objects_sep13_004.pth")
+            copy_checked(downloads / "mrcnn_alfred_objects_sep13_004.pth", runtime / "detectors" / "mrcnn.pth")
         summary = {"archives": records, "splits": {}}
         for split in ["train", "valid_seen", "valid_unseen", "tests_seen", "tests_unseen"]:
             folder = runtime / "json_2.1.1" / split

@@ -72,7 +72,8 @@ def main():
     base = f"https://github.com/{args.repo}/releases/download/{args.tag}/"
     index_path = args.index or args.parts / "release-index.json"
     if args.download and not index_path.exists():
-        with urllib.request.urlopen(base + "release-index.json", timeout=60) as response:
+        opener = urllib.request.build_opener(urllib.request.ProxyHandler({"https": args.proxy, "http": args.proxy})) if args.proxy else urllib.request.build_opener()
+        with opener.open(base + "release-index.json", timeout=60) as response:
             data = response.read(16 * 1024 * 1024 + 1)
         if len(data) > 16 * 1024 * 1024:
             raise ValueError("Release index exceeds the allowed size")
