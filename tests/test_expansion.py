@@ -1,17 +1,36 @@
 import hashlib
+import io
 import json
 import os
+import sqlite3
 from pathlib import Path
 import time
 import unittest
 from unittest.mock import patch
 
 from scripts import expanded_release as release
+from scripts.expansion_discovery import enumerate_image_urls
 from tests.test_unified import MemoryTransport
 from workbench.core import repository_root
 
 
 class ExpansionTests(unittest.TestCase):
+    def test_image_inventory_includes_option_thumbnails_and_accounts_for_bad_urls(self):
+        shared = 'https://m.media-amazon.com/images/I/shared.jpg'
+        thumbnail = 'https://m.media-amazon.com/images/I/blue.jpg'
+        products = [{'asin': 'a', 'images': [shared, '', None],
+                     'customization_options': {'Color': [{'image': thumbnail}]}},
+                    {'asin': 'b', 'images': [shared, '//m.media-amazon.com/images/I/blue.jpg']}]
+        connection, invalid = sqlite3.connect(':memory:'), io.StringIO()
+        counts = enumerate_image_urls(products, connection, invalid)
+        self.assertEqual(counts['products'], 2)
+        self.assertEqual(counts['image_references'], 6)
+        self.assertEqual(counts['invalid_image_references'], 2)
+        self.assertEqual(counts['unique_public_url_candidates'], 2)
+        self.assertEqual({r[0] for r in connection.execute('SELECT url FROM images')}, {shared, thumbnail})
+        self.assertEqual(len(invalid.getvalue().splitlines()), 2)
+        connection.close()
+
     def test_matrix_covers_every_large_source_chunk_once(self):
         assets = [{'id': 'large', 'bytes': release.PART_BYTES * 20 + 1}, {'id': 'small', 'bytes': 33}]
         covered = [(job['asset']['id'], number) for job in release.raw_jobs({'assets': assets})

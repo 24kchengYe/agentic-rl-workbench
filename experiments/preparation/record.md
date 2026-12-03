@@ -72,3 +72,6 @@ Windows 真实网络 fixture 通过：从本仓库公开 Release 获取 39,523,7
 程序状态 preparing；证据结果 not_analyzed；主张资格 engineering artifact preparation。Guide: no material change；未开展正式训练或性能评测。来源首先固定作者仓库提交、下载 URL、字节数及上游 ETag/校验和。每个登记资源必须有成功哈希与发布位置，或明确的不可匿名访问证据。临时网络失败不能自动算作访问权限限制；保留全部失败尝试并按技术重试策略恢复。
 
 首批冻结清单 `manifests/expanded-raw-v2a.json` 共 8 项、138,130,155,123 字节，包含 ALFRED 完整视觉包、JSON/特征版本、官方 baseline，以及 2Wiki 的原版、实体 ID、句子修正版和超链接语料。上传按固定顺序分片，发布后回读逐片及整文件，有官方 SHA-256/MD5 时同时核验；否则将实测 SHA-256 明确标记为采集观察值。
+
+
+扩充发现阶段输入冻结为 manifests/expanded-probe-v2.json：78 个公开 URL 候选、8 个作者源码提交及完整 Git tree、18 个官方 Drive 文件。WebShop 图片登记从原始全量商品库流式扫描，校验完整商品文件后，覆盖图库、颜色选项缩略图和嵌入的 Amazon 图片 URL；按 URL 去重并保留无效引用。扫描仅登记候选，不代表图片已经下载。
