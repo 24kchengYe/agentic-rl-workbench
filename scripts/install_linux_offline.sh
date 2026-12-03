@@ -15,6 +15,11 @@ if [ ! -x "${env_root}/${environment}/bin/python" ]; then
 fi
 py="${env_root}/${environment}/bin/python"
 export PIP_NO_INDEX=1 PIP_DISABLE_PIP_VERSION_CHECK=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+"${py}" -m pip install --no-index --find-links "${folder}/wheels" --no-deps \
+  'pip==23.3.2' 'setuptools==69.5.1' 'wheel==0.38.4'
+# The initial wheel bundles record this repository's distribution in their lock.
+# Build that small package from the transferred source; no network is required.
+"${py}" -m pip install --no-index --find-links "${folder}/wheels" --no-deps --no-build-isolation "${repo_root}"
 "${py}" -m pip install --no-index --find-links "${folder}/wheels" --no-deps -r "${folder}/requirements.lock.txt"
 "${py}" -m pip check
 printf 'Environment ready: %s\nJava 11: %s\n' "${env_root}/${environment}" "${runtime_root}/java11"

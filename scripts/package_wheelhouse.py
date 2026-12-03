@@ -19,7 +19,7 @@ def main():
     python = base / "venv/bin/python"
     subprocess.run([str(python), "-m", "pip", "check"], check=True)
     # Version pins instead of machine-specific file:// references for spaCy/ALFWorld.
-    code = "import importlib.metadata as m; print('\\n'.join(sorted(d.metadata['Name']+'=='+d.version for d in m.distributions())))"
+    code = "import importlib.metadata as m,site; print('\\n'.join(sorted({d.metadata['Name']+'=='+d.version for d in m.distributions(path=site.getsitepackages())})))"
     lock = subprocess.check_output([str(python), "-c", code], text=True)
     (base / "requirements.lock.txt").write_text(lock, encoding="utf-8")
     evidence_name = "search-qa" if args.environment == "retriever" else args.environment
