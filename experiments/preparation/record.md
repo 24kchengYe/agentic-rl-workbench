@@ -112,3 +112,15 @@ WebShop 全量商品原文件 SHA-256 再次核验通过；扫描 1,181,436 件�
 
 
 ALFRED 三份 7z 目录头经 py7zr 1.0.0 和公开 Release Range 读取解析。full 归档含 2,144,217 个文件、声明解压字节 262,021,996,732；json/features 为 15,131 个文件、37,421,064,953 字节；JSON 为 8,051 个文件、1,401,308,505 字节。均无重复文件路径。记录完整目录分组、扩展名计数及顺序路径/尺寸摘要，证据为 evidence/preparation/alfred-7z-headers.json。该步骤不解压内容，完整归档内容身份以已完成的 A 批次整文件 SHA-256 回读为依据。Guide: no material change。
+
+
+元数据输入血缘核对发现 HF 快照登记文件的 Windows 工作副本为 CRLF，Git 正常化为 LF；两者 JSON 对象完全相等。Parquet 审计报告保留当时物理输入文件的实测 SHA-256，不追溯修改；metadata-input-lineage-v2.json 对照物理字节、Git blob 内容和规范 JSON 哈希。最终 TAR 的 metadata/expanded-hf-snapshots-v2.json 嵌入原观察字节。数据/模型文件、Parquet 行数及 schema 均不变；后续审计器同时记录规范 JSON 哈希。Guide: no material change。
+
+
+按用户指定的数据盘偏好，将 Windows 用户级 ARW_ASSET_ROOT 配置为 J:/agentic-rl-workbench-assets；当前进程注入该值后，以项目 asset_root() 实际解析验证通过。该变量作用于 workbench 数据目录，不修改其他应用下载位置；最终单 TAR 命令仍显式指定 J 盘。代码目录保留原位置。
+
+
+全量 WebShop 图片采集 Actions 47086310607 成功，执行代码 96232c3df424b2bfac11d6c2a55a5f4ab8402862。固定有效 URL 分母 6456155 全部产生最终结果；保存响应 6453887，其中可解码图像 6453887；状态分布 {"downloaded": 6453887, "unavailable_http": 2268}。图片原始字节 222733216891，含收据 TAR 789 份、228394997760 字节。原始发布清单不改写，保存为 manifests/webshop-image-acquisition-v2.json；公开清单实际匿名下载并与服务端 SHA-256 核对。该阶段完成 URL 核算与服务器对象摘要，逐图及完整总包的发布后字节回读仍待 v2 finalizer，不能提前记为通过。Guide: no material change。
+
+
+全资料载荷冻结为 manifests/expanded-assets.lock.json，规范哈希 ae18484f837a1abaf5d647bf3e0a04c156385109566e46e981dbfb0258523e80，1583 个成员、596385802325 字节。逐字段比对确认旧 v1 的 66 个数据/依赖成员完全守恒，替换项仅为总包入口说明、准备脚本与源码 bundle；新增对象逐路径去重且原始版本分开放置。完整守恒审计见 evidence/preparation/full-library-inventory-v2.json。此时尚未完成最终 TAR 的整包回读。Guide: no material change。

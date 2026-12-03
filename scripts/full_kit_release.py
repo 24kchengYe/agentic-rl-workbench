@@ -1,6 +1,7 @@
 """Audit a single TAR backed by existing immutable public release objects."""
 import hashlib
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -58,6 +59,8 @@ def make_manifest(plan, parts, result, release_created_at):
     manifest = {'schema_version': 2, 'format': 'single-tar-segments-v2',
                 'archive_name': plan['archive_name'], 'parts': parts,
                 'release': plan['release_tag'], 'code_commit': plan['code_commit'],
+                'producer_commit': os.environ.get('GITHUB_SHA'),
+                'producer_run_id': os.environ.get('GITHUB_RUN_ID'),
                 'plan_sha256': plan_digest(plan), 'created_at': release_created_at,
                 'members': [{k: m[k] for k in ('path', 'bytes', 'sha256', 'kind') if k in m}
                             for m in plan['members']],

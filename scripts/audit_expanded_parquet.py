@@ -135,6 +135,8 @@ for snapshot in snapshots:
 report = {'schema_version': 1, 'kind': 'parquet_footer_structure_audit', 'passed': True,
           'pyarrow_version': pyarrow.__version__, 'release_index_sha256': hashlib.sha256(index_path.read_bytes()).hexdigest(),
           'snapshot_manifest_sha256': hashlib.sha256(snapshots_path.read_bytes()).hexdigest(),
+          'snapshot_manifest_canonical_sha256': hashlib.sha256(json.dumps(
+              json.loads(snapshots_path.read_bytes()), sort_keys=True, separators=(',', ':')).encode()).hexdigest(),
           'scope': 'Footer row counts, row groups and original-field schemas; full-file SHA-256 readback is recorded separately',
           'parquet_files': len(results), 'split_checks': checks, 'files': results}
 with output.open('x', encoding='utf-8', newline='\n') as writer:

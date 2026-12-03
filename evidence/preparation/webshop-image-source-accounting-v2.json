@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "kind": "full_image_source_accounting",
+  "run_id": 47086310607,
+  "producer_commit": "96232c3df424b2bfac11d6c2a55a5f4ab8402862",
+  "index_url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-images-v2/webshop-image-acquisition-index.json",
+  "index_bytes": 935346,
+  "index_sha256": "4b45f83a0bac1f5d6dfbb565003072aacb727d32e11b0370bfd02a2931e3a7d9",
+  "input_urls": 6456155,
+  "downloaded": 6453887,
+  "usable_images": 6453887,
+  "image_bytes": 222733216891,
+  "archive_files": 789,
+  "archive_bytes": 228394997760,
+  "statuses": {
+    "downloaded": 6453887,
+    "unavailable_http": 2268
+  },
+  "http_failures": {
+    "404": 2268
+  },
+  "post_publication_full_byte_audit": "Pending unified v2 archive finalization"
+}

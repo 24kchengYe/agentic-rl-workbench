@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "kind": "metadata_serialization_lineage",
+  "input_path": "manifests/expanded-hf-snapshots-v2.json",
+  "original_observation_report": "evidence/preparation/hf-parquet-structure.json",
+  "audit_input_physical_sha256": "569c690c0672d059f02af14ce77ebb804acc61a754e29133512ad24836cae7d8",
+  "git_blob_content_sha256": "e1bcafb5209bd231a5cfece037c6615f2f42509a2481cc49555cc7de01d89a46",
+  "canonical_json_sha256": "98fa998cb03c04e7cad1c652cf6d02889c08bd914e9d48a0d616637c93613e16",
+  "difference": "Windows CRLF in the original generated inventory; Git stores LF. Parsed JSON is exactly equal.",
+  "original_observed_bytes_in_full_kit": "metadata/expanded-hf-snapshots-v2.json",
+  "dataset_or_model_bytes_changed": false,
+  "parquet_row_or_schema_results_changed": false
+}

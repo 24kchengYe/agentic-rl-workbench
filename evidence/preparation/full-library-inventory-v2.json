@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "full_library_input_conservation",
+  "passed": true,
+  "inventory_sha256": "679f609bd144ce3ca00c1db4ca364210c4ba3a42e579d5c5cd8fee4c0a99ac1c",
+  "inventory_canonical_sha256": "ae18484f837a1abaf5d647bf3e0a04c156385109566e46e981dbfb0258523e80",
+  "members": 1583,
+  "payload_bytes": 596385802325,
+  "preserved_v1_members": 66,
+  "expanded_raw_files": 501,
+  "author_source_and_musique_files": 26,
+  "bamboogle_exports": 2,
+  "image_url_shards": 198,
+  "invalid_reference_archive": 1,
+  "image_tar_archives": 789,
+  "image_coverage": {
+    "input_urls": 6456155,
+    "downloaded": 6453887,
+    "usable_images": 6453887,
+    "statuses": {
+      "downloaded": 6453887,
+      "unavailable_http": 2268
+    },
+    "unavailable": 2268,
+    "archive_files": 789,
+    "image_bytes": 222733216891
+  },
+  "scope": "Frozen payload identities and full source graph; complete single-TAR readback is the next gate"
+}

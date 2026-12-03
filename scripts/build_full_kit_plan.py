@@ -142,7 +142,9 @@ def freeze_plan(root, lock, code, release):
                 'evidence/preparation/bamboogle-author-exports-v2.json',
                 'evidence/preparation/hf-parquet-structure.json',
                 'evidence/preparation/original-qa-zip-structure.json',
-                'evidence/preparation/wiki2017-mirror-format.json']
+                'evidence/preparation/wiki2017-mirror-format.json',
+                'evidence/preparation/alfred-7z-headers.json',
+                'evidence/preparation/metadata-input-lineage-v2.json']
     if lock['diagnostic_fixture']:
         metadata = ['manifests/webshop-image-acquisition-v2-fixture.json']
     for name in metadata:
