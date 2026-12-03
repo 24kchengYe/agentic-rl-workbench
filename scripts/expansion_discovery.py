@@ -263,9 +263,11 @@ def probe_sources(tag, output):
 
 
 def mirror(index, tag, output):
-    if index == 0:
+    plan = read_json(repository_root() / 'manifests' / (tag + '.json'))
+    job = plan['jobs'][index]
+    if job == 'urls':
         probe_sources(tag, output)
-    elif index == 1:
+    elif job == 'webshop-images':
         enumerate_webshop(tag, output)
     else:
         raise ValueError('Discovery job is outside frozen enumeration')
@@ -274,6 +276,8 @@ def mirror(index, tag, output):
 def finalize(tag, output):
     release = release_info(tag)
     names = {x['name'] for x in release['assets'] if x['state'] == 'uploaded'}
-    if not {'expanded-source-discovery.json', 'webshop-image-inventory.json'}.issubset(names):
+    plan = read_json(repository_root() / 'manifests' / (tag + '.json'))
+    expected = {'urls': 'expanded-source-discovery.json', 'webshop-images': 'webshop-image-inventory.json'}
+    if not {expected[job] for job in plan['jobs']}.issubset(names):
         raise ValueError('Discovery outputs are incomplete')
     print(json.dumps({'discovery_complete': True, 'release': tag}), flush=True)

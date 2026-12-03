@@ -88,7 +88,9 @@ class ExpansionTests(unittest.TestCase):
         payload = b'original public benchmark source bytes\n' * 100
         digest = hashlib.sha256(payload).hexdigest()
         asset = {'id': 'fixture', 'path': 'original/fixture.bin', 'url': 'https://upstream/fixture',
-                 'bytes': len(payload), 'md5': hashlib.md5(payload).hexdigest()}
+                 'bytes': len(payload), 'md5': hashlib.md5(payload).hexdigest(),
+                 'source_sha1': hashlib.sha1(payload).hexdigest(),
+                 'checksum_origin': 'observed_from_pinned_commit_during_inventory'}
         entry = {'name': 'expanded.fixture.part-00000', 'size': len(payload), 'state': 'uploaded',
                  'digest': 'sha256:' + digest, 'label': release.raw_label(asset, 0) + digest}
         fake = {'created_at': '2026-12-03T00:00:00Z', 'assets': [entry]}
@@ -105,6 +107,8 @@ class ExpansionTests(unittest.TestCase):
             release.finalize_raw('expanded-raw-fixture', output)
         result = json.loads(written['expanded-release-index.json'])
         self.assertEqual(result['assets'][0]['sha256'], digest)
+        self.assertEqual(result['assets'][0]['checksum_origin'], 'observed_from_pinned_commit_during_inventory')
+        self.assertEqual(result['assets'][0]['observed_sha1'], asset['source_sha1'])
         self.assertTrue(result['verified'])
         written.clear()
         with patch.object(release, 'load_plan', return_value={'assets': [asset]}), \

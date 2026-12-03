@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "release_tag": "expanded-raw-v2c",
+  "kind": "raw",
+  "group_small_assets": true,
+  "frozen_at": "2026-12-03T10:54:54.167136+00:00",
+  "assets": [
+    {
+      "id": "hotpot-wiki-mirror-.gitattributes",
+      "path": "downloads/original-qa/hotpotqa/wiki-2017-mirror/.gitattributes",
+      "url": "https://huggingface.co/datasets/LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts/resolve/dd8699459339f9a9c9fd4e4d47d181fb70392ce6/.gitattributes",
+      "bytes": 2556,
+      "source_repository": "LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts",
+      "source_commit": "dd8699459339f9a9c9fd4e4d47d181fb70392ce6",
+      "role": "Public alternate corpus representation",
+      "license": "Wikipedia-derived text retains CC-BY-SA-4.0; mirror card Apache label does not replace underlying rights",
+      "sha256": "2fbb1181448b09263f00694de8dbe948f755288ae55ce423f7e0a29e02cc3459",
+      "checksum_origin": "observed_from_pinned_commit_during_inventory"
+    },
+    {
+      "id": "hotpot-wiki-mirror-README.md",
+      "path": "downloads/original-qa/hotpotqa/wiki-2017-mirror/README.md",
+      "url": "https://huggingface.co/datasets/LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts/resolve/dd8699459339f9a9c9fd4e4d47d181fb70392ce6/README.md",
+      "bytes": 31,
+      "source_repository": "LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts",
+      "source_commit": "dd8699459339f9a9c9fd4e4d47d181fb70392ce6",
+      "role": "Public alternate corpus representation",
+      "license": "Wikipedia-derived text retains CC-BY-SA-4.0; mirror card Apache label does not replace underlying rights",
+      "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7",
+      "checksum_origin": "observed_from_pinned_commit_during_inventory"
+    },
+    {
+      "id": "hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv",
+      "path": "downloads/original-qa/hotpotqa/wiki-2017-mirror/enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv",
+      "url": "https://huggingface.co/datasets/LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts/resolve/dd8699459339f9a9c9fd4e4d47d181fb70392ce6/enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv",
+      "bytes": 11513319796,
+      "source_repository": "LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts",
+      "source_commit": "dd8699459339f9a9c9fd4e4d47d181fb70392ce6",
+      "role": "Public alternate corpus representation",
+      "license": "Wikipedia-derived text retains CC-BY-SA-4.0; mirror card Apache label does not replace underlying rights",
+      "sha256": "6b6cf0949c19bd7a3dc3bf9367bc214e95c047648c00194e67af9b2462d02b80"
+    },
+    {
+      "id": "hotpot-glove-.gitattributes",
+      "path": "downloads/original-qa/hotpotqa/glove/.gitattributes",
+      "url": "https://huggingface.co/stanfordnlp/glove/resolve/1db2080b2d94def6e5b0386a523102f9d8849e9d/.gitattributes",
+      "bytes": 779,
+      "source_repository": "stanfordnlp/glove",
+      "source_commit": "1db2080b2d94def6e5b0386a523102f9d8849e9d",
+      "role": "Exact GloVe artifact referenced by upstream HotpotQA download.sh",
+      "license": "Retain original Stanford GloVe model card and underlying license",
+      "sha256": "88b654f2546f20305a4b409c6c7cc25822099941f015101cc3039317d6d0fbde",
+      "checksum_origin": "observed_from_pinned_commit_during_inventory"
+    },
+    {
+      "id": "hotpot-glove-README.md",
+      "path": "downloads/original-qa/hotpotqa/glove/README.md",
+      "url": "https://huggingface.co/stanfordnlp/glove/resolve/1db2080b2d94def6e5b0386a523102f9d8849e9d/README.md",
+      "bytes": 84,
+      "source_repository": "stanfordnlp/glove",
+      "source_commit": "1db2080b2d94def6e5b0386a523102f9d8849e9d",
+      "role": "Exact GloVe artifact referenced by upstream HotpotQA download.sh",
+      "license": "Retain original Stanford GloVe model card and underlying license",
+      "sha256": "9c57050bd327e363d68dcaf8b24d707d29b6f4be8a6b128d717db626cf5b08f1",
+      "checksum_origin": "observed_from_pinned_commit_during_inventory"
+    },
+    {
+      "id": "hotpot-glove-glove.840B.300d.zip",
+      "path": "downloads/original-qa/hotpotqa/glove/glove.840B.300d.zip",
+      "url": "https://huggingface.co/stanfordnlp/glove/resolve/1db2080b2d94def6e5b0386a523102f9d8849e9d/glove.840B.300d.zip",
+      "bytes": 2176768976,
+      "source_repository": "stanfordnlp/glove",
+      "source_commit": "1db2080b2d94def6e5b0386a523102f9d8849e9d",
+      "role": "Exact GloVe artifact referenced by upstream HotpotQA download.sh",
+      "license": "Retain original Stanford GloVe model card and underlying license",
+      "sha256": "f47355dd5b267bd10f08671e513790690233c76a9ffd73aa915d78f894a8912e"
+    },
+    {
+      "id": "wiki-2017-original-xml-archive",
+      "path": "downloads/original-qa/hotpotqa/wiki-2017-archive/enwiki-20171001-pages-meta-current.xml.bz2",
+      "url": "https://ia600106.us.archive.org/19/items/enwiki-20171001/enwiki-20171001-pages-meta-current.xml.bz2",
+      "bytes": 27991685710,
+      "md5": "b9134e2ce6bb59eaa2bb6f8d57016408",
+      "source_sha1": "8efa99b694caa709a255ba8c414282c64f899c10",
+      "role": "Dated Wikimedia XML public archive; independent mirror version",
+      "source_metadata": "https://archive.org/metadata/enwiki-20171001",
+      "source_note": "Same dated filename and byte size as the Stanford documentation; Internet Archive MD5 differs from the Stanford listed MD5 4daab7303ea57b6f40cd139b3a640d0d. Do not claim byte identity between these copies.",
+      "license": "Wikipedia CC-BY-SA-3.0 and retained article attribution"
+    }
+  ],
+  "scope": "Additional accessible original-corpus representations and upstream baseline embedding; version differences remain explicit"
+}

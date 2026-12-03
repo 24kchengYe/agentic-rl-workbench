@@ -87,3 +87,10 @@ Windows 真实网络 fixture 通过：从本仓库公开 Release 获取 39,523,7
 WebShop 全量商品原文件 SHA-256 再次核验通过；扫描 1,181,436 件商品、10,425,203 次图像引用，记录 663,309 次无效引用；按规范化 URL 去重得到 6,456,155 个候选、198 个固定输入分片。清单 `manifests/webshop-image-inputs-v2.json` 的状态是枚举完成，不能当作图片下载完成。完整采集计划为 `manifests/expanded-images-v2.json`，先以独立 64 链接公共网络 fixture 检查传输。成功图像不重下；中断恢复只处理未完成 URL，最多三轮、每轮至多三次技术请求，永久 HTTP 状态与网络重试结果分开。每个图包内保存逐图 SHA-256、来源和排除记录，最终统一包必须验证这些嵌套图包。
 
 本机图像校验依赖准备首次使用 python -m pip 因 venv 未含 pip 而终止，未触及数据；随后用 uv 在该项目 venv 安装固定 Pillow 12.0.0。图像归档的真实本地 HTTP、损坏拒绝、中断后仅恢复未完成 URL 三项闸门通过。Guide: no material change。
+
+
+补充作者原始 Bamboogle 工作表：匿名导出 CSV 与完整 XLSX，CSV 有 125 条非空问题；XLSX ZIP CRC 通过。字节、哈希、原链接及公开发布地址见 `evidence/preparation/bamboogle-author-exports-v2.json`，原始导出不改写。第三批补充语料冻结为 `manifests/expanded-raw-v2c.json`，收录可访问的 Wiki-2017 抽取语料镜像、独立 Wikimedia XML 存档及 HotpotQA 原始 download.sh 指定的 GloVe 840B 文件。存档 XML 的 MD5 与 Stanford 文档列值不同，不能冒充逐字节相同的原副本；版本差异和原始数据许可分别保留。
+
+校验和血缘元数据修正：B 批次初版发布索引把固定提交小型 Git 文件的实测 SHA-256 统一标为了 publisher，原冻结输入已明确这些为 observed。保留原发布索引，另用 `expanded-checksum-provenance-amendment-v2.json` 指明受影响 ID，并修正后续生成器；数据字节、哈希数值和传输核验结论均不变。
+
+研究范围澄清：核对 ReAct（https://arxiv.org/pdf/2210.03629）、Search-R1（https://arxiv.org/html/2503.09516v5）与 GiGPO（https://papers.neurips.cc/paper_files/paper/2025/file/420c9f777c0b4f78d515e53cf74d58b2-Paper-Conference.pdf）。ReAct 在 ALFWorld 的 134 个 unseen 游戏及 WebShop 的 500 条测试指令评测；Search-R1 合并 NQ/HotpotQA 训练，在七类 QA 的验证/测试集评测，以 Wiki-2018/E5 检索。完整资料库不等于标准文字实验的必需输入，因此新增原始/视觉资源保留为扩展，不自动改写既有文字实验的数据版本或划分。用户仍授权继续收全可访问资源，并指定本地大文件放数据盘；未启动正式训练。Guide: no material change。

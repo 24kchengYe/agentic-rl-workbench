@@ -1,0 +1,30 @@
+{
+  "assets": [
+    {
+      "id": "bamboogle-author-csv",
+      "name": "bamboogle-author-export.csv",
+      "path": "downloads/original-qa/bamboogle/bamboogle-author-export.csv",
+      "bytes": 10900,
+      "sha256": "3cfe5ebb8e2b615c5ef6f9b5956d5f3f08c3d5144a1cd72447bdbdf036490443",
+      "upstream_url": "https://docs.google.com/spreadsheets/d/1jwcsA5kE4TObr9YHn9Gc-wQHYjTbLhDGx6tmIzMhl_U/export?format=csv",
+      "format": "csv",
+      "license": "MIT per author datasets/bamboogle.md",
+      "rows_after_header": 125,
+      "nonempty_questions": 125,
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/bamboogle-author-export.csv"
+    },
+    {
+      "id": "bamboogle-author-xlsx",
+      "name": "bamboogle-author-export.xlsx",
+      "path": "downloads/original-qa/bamboogle/bamboogle-author-export.xlsx",
+      "bytes": 13219,
+      "sha256": "21addf9ae421cac8de2df03c9e15471c8fca65349f5922d8197225c94f6ebd89",
+      "upstream_url": "https://docs.google.com/spreadsheets/d/1jwcsA5kE4TObr9YHn9Gc-wQHYjTbLhDGx6tmIzMhl_U/export?format=xlsx",
+      "format": "xlsx",
+      "license": "MIT per author datasets/bamboogle.md",
+      "zip_crc_verified": true,
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/bamboogle-author-export.xlsx"
+    }
+  ],
+  "scope": "Unmodified anonymous author-linked Google Sheets exports"
+}

@@ -67,7 +67,7 @@ def load_plan(tag):
     if tag.startswith("expanded-raw-"):
         return read_json(repository_root() / "manifests" / (tag + ".json"))
     if tag.startswith("expanded-probe-"):
-        return {"release_tag": tag, "kind": "discovery", "jobs": ["urls", "webshop-images"]}
+        return read_json(repository_root() / 'manifests' / (tag + '.json'))
     if tag.startswith('expanded-images-'):
         return read_json(repository_root() / 'manifests' / (tag + '.json'))
     raise ValueError("No frozen acquisition plan for this tag")
@@ -218,9 +218,12 @@ def finalize_raw(tag, output):
                           "url": base + found["name"], "sha256": found["digest"].removeprefix("sha256:")})
         raw = VerifiedVolumeReader(parts, RangeTransport(), workers=4)
         md5 = hashlib.md5()
+        source_sha1 = hashlib.sha1() if asset.get('source_sha1') else None
         with io.BufferedReader(raw, 4 * 1024 * 1024) as reader:
             for block in iter(lambda: reader.read(16 * 1024 * 1024), b""):
                 md5.update(block)
+                if source_sha1 is not None:
+                    source_sha1.update(block)
         checksum = raw.archive_digest.hexdigest()
         if raw.position != asset["bytes"] or raw.part_index != len(parts):
             raise ValueError("Raw artifact coverage is incomplete")
@@ -228,8 +231,13 @@ def finalize_raw(tag, output):
             raise ValueError("Source SHA-256 differs: " + asset["id"])
         if asset.get("md5") and md5.hexdigest() != asset["md5"]:
             raise ValueError("Source MD5 differs: " + asset["id"])
+        if source_sha1 is not None and source_sha1.hexdigest() != asset['source_sha1']:
+            raise ValueError('Source SHA-1 differs: ' + asset['id'])
         row = {**asset, "sha256": checksum, "observed_md5": md5.hexdigest(), "parts": parts,
-               "verified": True, "checksum_origin": "publisher" if asset.get("sha256") else "observed_during_acquisition"}
+               "verified": True, "checksum_origin": asset.get('checksum_origin') or
+                   ("publisher" if asset.get("sha256") else "observed_during_acquisition")}
+        if source_sha1 is not None:
+            row['observed_sha1'] = source_sha1.hexdigest()
         print(json.dumps({"audited": asset["id"], "bytes": asset["bytes"], "sha256": checksum}), flush=True)
         return row
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
