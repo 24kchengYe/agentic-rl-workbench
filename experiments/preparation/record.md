@@ -63,3 +63,12 @@ Windows 真实网络 fixture 通过：从本仓库公开 Release 获取 39,523,7
 
 
 统一发布完成：程序状态 completed；证据结果 passed；主张资格 engineering artifact verification，Guide: no material change。公开执行成功后对完整 86,554,910,720 字节重新读取，69 个 TAR 成员与 44 个分卷的 SHA-256 全部通过，随后才发布总清单和下载器。整个归档 SHA-256 为 `7f28d9867d98d7634efab43b604b976c75440d0d1e97c3306d286b4f86095c88`。原始冻结布局证据保持不变；完成证据另存 `evidence/preparation/unified-published.json`，发布后的原始总清单逐字节保存在 `manifests/unified-release.json`。wolf 只执行了上文真实 39.5 MB 续传 fixture，未声称在 wolf 又下载了一遍整个归档。
+
+
+## 追加：原始全集与视觉资源扩充 v2
+
+用户明确要求收集全部可匿名访问的原始公开数据和视觉资源，无法匿名访问的资源除外。现有固定源码、FlashRAG 数据、Releases 和 v1 总包保持不可变。新增版本独立登记，保留原始划分，不将新增原版数据自动混入既有训练或验证配置。
+
+程序状态 preparing；证据结果 not_analyzed；主张资格 engineering artifact preparation。Guide: no material change；未开展正式训练或性能评测。来源首先固定作者仓库提交、下载 URL、字节数及上游 ETag/校验和。每个登记资源必须有成功哈希与发布位置，或明确的不可匿名访问证据。临时网络失败不能自动算作访问权限限制；保留全部失败尝试并按技术重试策略恢复。
+
+首批冻结清单 `manifests/expanded-raw-v2a.json` 共 8 项、138,130,155,123 字节，包含 ALFRED 完整视觉包、JSON/特征版本、官方 baseline，以及 2Wiki 的原版、实体 ID、句子修正版和超链接语料。上传按固定顺序分片，发布后回读逐片及整文件，有官方 SHA-256/MD5 时同时核验；否则将实测 SHA-256 明确标记为采集观察值。

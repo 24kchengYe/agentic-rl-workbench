@@ -182,6 +182,15 @@ def main():
         if command == "mirror":
             p.add_argument("--index", type=int, required=True)
     args = parser.parse_args()
+    from scripts import expanded_release
+    if expanded_release.handles(getattr(args, "tag", None)):
+        if args.command == "plan":
+            print(json.dumps({"index": expanded_release.indices()}))
+        elif args.command == "mirror":
+            expanded_release.mirror(args.index, args.tag, args.output)
+        else:
+            expanded_release.finalize(args.tag, args.output)
+        return
     # Reuse the existing publishing workflow for a unified package. The event
     # input is available to the plan job before matrix jobs receive --tag.
     from scripts import unified_release

@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "release_tag": "expanded-raw-v2a",
+  "kind": "raw",
+  "frozen_at": "2026-12-03T09:21:31.222347+00:00",
+  "assets": [
+    {
+      "id": "alfred-full",
+      "path": "downloads/visual/alfred/full_2.1.0.7z",
+      "url": "https://ai2-vision-alfred.s3-us-west-2.amazonaws.com/full_2.1.0.7z",
+      "bytes": 116073781310,
+      "etag": "\"a0e8e84041b967dc4fe67bc4f240627e-23\"",
+      "source_repository": "askforalfred/alfred",
+      "source_commit": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "role": "ALFRED original full RGB/videos/PDDL/features release",
+      "license": "Retain upstream license and original dataset/content rights"
+    },
+    {
+      "id": "alfred-json-features",
+      "path": "downloads/visual/alfred/json_feat_2.1.0.7z",
+      "url": "https://ai2-vision-alfred.s3-us-west-2.amazonaws.com/json_feat_2.1.0.7z",
+      "bytes": 17835841659,
+      "etag": "\"6e12d7b44fad111813c71bbbdf43030b-1134\"",
+      "source_repository": "askforalfred/alfred",
+      "source_commit": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "role": "ALFRED modeling quickstart, updated stop frames",
+      "license": "Retain upstream license and original dataset/content rights"
+    },
+    {
+      "id": "alfred-json",
+      "path": "downloads/visual/alfred/json_2.1.0.7z",
+      "url": "https://ai2-vision-alfred.s3-us-west-2.amazonaws.com/json_2.1.0.7z",
+      "bytes": 35748602,
+      "etag": "\"f3daa9cede5458b5a26769bf2237e02a-3\"",
+      "source_repository": "askforalfred/alfred",
+      "source_commit": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "role": "ALFRED original trajectory JSON release",
+      "license": "Retain upstream license and original dataset/content rights"
+    },
+    {
+      "id": "alfred-baseline",
+      "path": "downloads/visual/alfred/seq2seq_pm_chkpt.zip",
+      "url": "https://ai2-vision-alfred.s3-us-west-2.amazonaws.com/seq2seq_pm_chkpt.zip",
+      "bytes": 1519722665,
+      "etag": "\"20355b96bb403d941f627a7dc6d07074-97\"",
+      "source_repository": "askforalfred/alfred",
+      "source_commit": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "role": "ALFRED official seq2seq progress-monitor baseline",
+      "license": "Retain upstream license and original dataset/content rights"
+    },
+    {
+      "id": "2wiki-original",
+      "path": "downloads/original-qa/2wiki/data.zip",
+      "url": "https://dl.dropboxusercontent.com/s/npidmtadreo6df2/data.zip",
+      "bytes": 246135840,
+      "etag": "1603958128823738n",
+      "source_repository": "Alab-NII/2wikimultihop",
+      "source_commit": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "role": "Original full train/dev/public unlabeled test",
+      "license": "Retain upstream license and original dataset/content rights"
+    },
+    {
+      "id": "2wiki-entity-ids",
+      "path": "downloads/original-qa/2wiki/data_ids.zip",
+      "url": "https://dl.dropboxusercontent.com/s/7ep3h8unu2njfxv/data_ids.zip",
+      "bytes": 259216602,
+      "etag": "1607522485443626n",
+      "source_repository": "Alab-NII/2wikimultihop",
+      "source_commit": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "role": "Original entity-ID augmented release",
+      "license": "Retain upstream license and original dataset/content rights"
+    },
+    {
+      "id": "2wiki-april7",
+      "path": "downloads/original-qa/2wiki/data_ids_april7.zip",
+      "url": "https://dl.dropboxusercontent.com/s/ms2m13252h6xubs/data_ids_april7.zip",
+      "bytes": 258968175,
+      "etag": "1617786972150635n",
+      "source_repository": "Alab-NII/2wikimultihop",
+      "source_commit": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "role": "April 7 sentence segmentation correction",
+      "license": "Retain upstream license and original dataset/content rights"
+    },
+    {
+      "id": "2wiki-hyperlinks",
+      "path": "downloads/original-qa/2wiki/para_with_hyperlink.zip",
+      "url": "https://dl.dropboxusercontent.com/s/wlhw26kik59wbh8/para_with_hyperlink.zip",
+      "bytes": 1900740270,
+      "etag": "1617786395556455n",
+      "source_repository": "Alab-NII/2wikimultihop",
+      "source_commit": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "role": "Original Wikipedia paragraphs with hyperlinks",
+      "license": "Retain upstream license and original dataset/content rights"
+    }
+  ],
+  "scope": "First frozen additional acquisition batch; not a claim that the whole expanded collection is complete"
+}
