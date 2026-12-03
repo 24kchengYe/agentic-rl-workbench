@@ -1,0 +1,10 @@
+{
+  "status": "frozen_layout",
+  "original_files_accounted_for": 55,
+  "original_bytes_accounted_for": 78396752127,
+  "archive_members": 69,
+  "archive_bytes": 86554910720,
+  "volumes": 44,
+  "plan_sha256": "0d9f6c994d7e6f726a07194dd91289f96d8bfc06db715950b74b468bc7795ce1",
+  "full_published_archive_audit": "pending"
+}
