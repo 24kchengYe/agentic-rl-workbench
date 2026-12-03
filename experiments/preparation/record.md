@@ -124,3 +124,6 @@ ALFRED 三份 7z 目录头经 py7zr 1.0.0 和公开 Release Range 读取解析�
 
 
 全资料载荷冻结为 manifests/expanded-assets.lock.json，规范哈希 ae18484f837a1abaf5d647bf3e0a04c156385109566e46e981dbfb0258523e80，1583 个成员、596385802325 字节。逐字段比对确认旧 v1 的 66 个数据/依赖成员完全守恒，替换项仅为总包入口说明、准备脚本与源码 bundle；新增对象逐路径去重且原始版本分开放置。完整守恒审计见 evidence/preparation/full-library-inventory-v2.json。此时尚未完成最终 TAR 的整包回读。Guide: no material change。
+
+
+统一完整库源码固定为 e3e261aaed789489cb85da905b163afb1c3cdba5，Git bundle 为 41214036 字节、SHA-256 29ee59306bbc3eb33f2823f3011982e4f14d1f7490d26abc6f580539bf987a43；独立 Windows 克隆与 843 个上游文件/模式核验通过。原包发布于 kit-code-v2，保留 v1。最终布局冻结为 manifests/full-kit-plan-v2.json，规范哈希 09a9b33638d8b030594613e6166af1db64eb6d9c30c6a8e8859abd6fd56c489e，1599 个成员、596434411520 字节、3290 个拼装段。全部待回读的源对象已有 SHA-256，TAR 头与小型元数据嵌入清单，用户下载无需重新上传第二份全部大文件。完整发布后回读尚待执行。Guide: no material change。

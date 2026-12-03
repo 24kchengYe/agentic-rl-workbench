@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "kind": "frozen_full_kit_layout",
+  "plan_sha256": "09a9b33638d8b030594613e6166af1db64eb6d9c30c6a8e8859abd6fd56c489e",
+  "code_commit": "e3e261aaed789489cb85da905b163afb1c3cdba5",
+  "members": 1599,
+  "archive_bytes": 596434411520,
+  "segments": 3290,
+  "remote_segments": 1709,
+  "embedded_segments": 1581,
+  "segment_manifest_bytes": 10783088,
+  "image_coverage": {
+    "input_urls": 6456155,
+    "downloaded": 6453887,
+    "usable_images": 6453887,
+    "statuses": {
+      "downloaded": 6453887,
+      "unavailable_http": 2268
+    },
+    "unavailable": 2268,
+    "archive_files": 789,
+    "image_bytes": 222733216891
+  },
+  "scope": "Frozen layout/source identities; full archive byte audit remains pending"
+}

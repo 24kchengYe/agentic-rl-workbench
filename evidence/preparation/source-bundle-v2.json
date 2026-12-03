@@ -1,0 +1,9 @@
+{
+  "filename": "agentic-rl-workbench-kit-v2.bundle",
+  "bytes": 41214036,
+  "sha256": "29ee59306bbc3eb33f2823f3011982e4f14d1f7490d26abc6f580539bf987a43",
+  "commit": "e3e261aaed789489cb85da905b163afb1c3cdba5",
+  "fresh_clone_verified": true,
+  "upstream_files_verified": 843,
+  "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/kit-code-v2/agentic-rl-workbench-kit-v2.bundle"
+}
