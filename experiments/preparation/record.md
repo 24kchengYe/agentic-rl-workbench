@@ -44,3 +44,13 @@ WebShop 原始主要 Drive 数据链接无法匿名下载，因此采用两个�
 ALFWorld 在 train、valid_seen、valid_unseen 各 reset 并执行一次真实 `look` 动作，环境列出 3,553 / 140 / 134 个游戏。WebShop 在明确的 1,000 商品预览中执行真实 Lucene 搜索、点击商品和终止购买；预览匹配 13 个人工目标。Search-QA 使用真实本地 E5、FAISS 与 HTTP 接口，在 3 条诊断语料上完成搜索和原始 EM 评分，并检查原始 Bamboogle 的 125 条记录。
 
 完整 WebShop 商品库和完整 Wiki/E5 索引均作为原始资源提供；没有在这些诊断测试中执行全量模型评测。正式 Agentic RL 实验仍需选择并冻结 LLM、算法、GPU/CUDA 栈、种子、数据划分和评估协议。当前不建立研究 Guide 或出版叙事，工程准备不产生模型性能结论。
+
+## 追加：统一总包发布
+
+用户要求将零散附件整合，并提供下载命令。新增统一 TAR 布局：55 个已登记原始文件逐字节保留，加入固定源码 Git bundle、三个原样 wheel bundle、WebShop 原样额外资源 bundle 和离线准备入口。原资源发布保留，不删除既有文件。
+
+程序状态：preparing。证据结果：技术 fixture 通过；完整公开归档尚待生成和回读。主张资格：diagnostic，仅涉及传输与打包，不产生模型性能结论。Guide: no material change。
+
+技术闸门新增五项：真实 HTTP Range 下载、任意分卷/源文件交界上的标准 TAR 解析、超过 8 GiB 索引的 PAX 大文件头、中断续传与已有用户文件保护、损坏分卷恢复。与既有十项测试合计十五项通过。另以实际 GitHub Release 的源 bundle 验证了首尾 Range 读取。
+
+冻结入口为 `scripts/build_unified_plan.py`，输出 `manifests/unified-plan.json`。各分卷独立按相同冻结布局生成，上传后须回读整个归档、核对全部原始文件及每个分卷的 SHA-256，才能发布总清单与下载器。客户端直接写一个 TAR 并维护只追加的续传日志，保留已有不同文件。
