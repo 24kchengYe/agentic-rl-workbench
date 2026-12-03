@@ -1,0 +1,38 @@
+{
+  "archive_bytes": 596434411520,
+  "archive_sha256": "1945eae406570848727d30f088248bd1cfd672e158aba2648675a2dea0eaf757",
+  "members_verified": 1599,
+  "parts_verified": 3290,
+  "image_archives_verified": 789,
+  "image_files_verified": 6453887,
+  "image_receipts_verified": 6456155,
+  "image_unavailable_records": 2268,
+  "producer_commit": "a25ee311a8243ecb5b0b5d7851cbe2b5a86dddf6",
+  "producer_run_id": "47107654460",
+  "code_commit": "e3e261aaed789489cb85da905b163afb1c3cdba5",
+  "plan_sha256": "09a9b33638d8b030594613e6166af1db64eb6d9c30c6a8e8859abd6fd56c489e",
+  "image_coverage": {
+    "input_urls": 6456155,
+    "downloaded": 6453887,
+    "usable_images": 6453887,
+    "statuses": {
+      "downloaded": 6453887,
+      "unavailable_http": 2268
+    },
+    "unavailable": 2268,
+    "archive_files": 789,
+    "image_bytes": 222733216891
+  },
+  "schema_version": 1,
+  "kind": "full_library_publication_audit",
+  "passed": true,
+  "run_url": "https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47107654460",
+  "manifest_url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v2/manifest.json",
+  "manifest_bytes": 11335507,
+  "manifest_sha256": "2799b41e977a628f9908263dbae77853678d050116994f0d430fa10766aed1f8",
+  "downloader_sha256": "d9b3be9b53a38cf6f729c7bc021c28e4d16fbbf6a78f803df2baaf0adcf77f5e",
+  "anonymous_controls_verified": true,
+  "stdlib_only_script_validation_passed": true,
+  "full_archive_downloaded_on_wolf": false,
+  "local_scope": "Control files saved on J; full payload was streamed and audited on GitHub"
+}

@@ -127,3 +127,8 @@ ALFRED 三份 7z 目录头经 py7zr 1.0.0 和公开 Release Range 读取解析�
 
 
 统一完整库源码固定为 e3e261aaed789489cb85da905b163afb1c3cdba5，Git bundle 为 41214036 字节、SHA-256 29ee59306bbc3eb33f2823f3011982e4f14d1f7490d26abc6f580539bf987a43；独立 Windows 克隆与 843 个上游文件/模式核验通过。原包发布于 kit-code-v2，保留 v1。最终布局冻结为 manifests/full-kit-plan-v2.json，规范哈希 09a9b33638d8b030594613e6166af1db64eb6d9c30c6a8e8859abd6fd56c489e，1599 个成员、596434411520 字节、3290 个拼装段。全部待回读的源对象已有 SHA-256，TAR 头与小型元数据嵌入清单，用户下载无需重新上传第二份全部大文件。完整发布后回读尚待执行。Guide: no material change。
+
+
+统一完整库最终审计通过：Actions 47107654460，执行代码 a25ee311a8243ecb5b0b5d7851cbe2b5a86dddf6。发布对象实际流式回读 596434411520 字节，1599 个外层成员、3290 个拼装段全部 SHA-256 通过；789 份嵌套图片包逐张核对 6453887 个图像文件及 6456155 条收据，2268 个 HTTP 404 结果保留。整包 SHA-256 1945eae406570848727d30f088248bd1cfd672e158aba2648675a2dea0eaf757。原始最终清单逐字节保存为 manifests/full-kit-release-v2.json，简要证据为 evidence/preparation/full-kit-audit-v2.json。
+
+Wolf 匿名下载了实际发布的清单和独立下载器，均与服务端 SHA-256 一致；以 Python -S（禁用 site-packages）验证下载器 --help 和完整清单校验。控制文件保存到 J 盘，本机未下载完整 596.43 GB 数据负载。此前真实 42.496 MB 公共 fixture 已验证中断续传和逐成员/逐图校验。源采集清单中的 Pending 字段保留原采集阶段事实，当前完成状态以本次最终审计为准。程序状态：complete（已登记可获取资源与声明排除）；证据结果：工程传输/完整性通过；主张资格：技术准备，不产生模型训练或性能结论。Guide: no material change。

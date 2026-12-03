@@ -51,3 +51,27 @@ ALFRED 的 `full_2.1.0.7z` 本身为 116.07 GB，目录头登记 2,144,217 个�
 本次固定图片输入为 6,456,155 个有效 URL，成功保存并可解码 6,453,887 个，另 2,268 个为 HTTP 404；没有其余网络重试失败项。原始图片字节约 222.73 GB，含逐链接收据的 789 份图片 TAR 约 228.39 GB。整个资料载荷约 596.39 GB，源码和总包元数据另计。固定清单为 manifests/expanded-assets.lock.json；正式总包下载器以最终回读清单为发布门槛。
 
 workbench CLI 的默认数据目录由 ARW_ASSET_ROOT 指定，显式 --asset-root 参数优先；独立总包下载器用 --output 指定 TAR 文件。Wolf 已将前者配置到 J 盘，最终总包命令也显式使用 J 盘路径。
+
+
+完整资料库最终归档为 **596,434,411,520 字节（约 596.43 GB）**，
+1,599 个成员和全部 6,453,887 个下载图像文件均经发布后 SHA-256 回读。
+原采集索引的 Pending 字段是阶段快照，最终完成状态以
+[总包清单](https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v2/manifest.json)
+和 `evidence/preparation/full-kit-audit-v2.json` 为准。
+
+在 wolf 的 PowerShell 中，下载器已保存到 J 盘，可直接运行：
+
+```powershell
+python J:\agentic-rl-workbench-assets\download_full_kit_v2.py --output J:\agentic-rl-workbench-assets\agentic-rl-offline-kit-v2.tar --proxy http://127.0.0.1:2080
+```
+
+在其他联网机器上先获取独立下载器（仅需 Python 标准库）：
+
+```bash
+curl -fL --retry 5 https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v2/download_kit.py -o download_full_kit_v2.py
+python3 download_full_kit_v2.py --output agentic-rl-offline-kit-v2.tar
+```
+
+中断后重复同一命令；已有不同文件会被保留。下载完成后可用普通 TAR
+工具解压，根目录为 `agentic-rl-offline-kit-v2/`。代码和依赖准备仍由
+`python prepare.py` 完成。常规文字实验的 v1 总包继续保留。

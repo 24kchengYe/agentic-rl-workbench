@@ -19,3 +19,8 @@
 原始 JSON 位于 `evidence/preparation/` 和 `evidence/published-audit/`。公开执行版本、状态及链接位于 `evidence/preparation/actions-runs.json`，完整事实记录见 `experiments/preparation/record.md`。失败尝试保留，修正后的成功运行单独登记。
 
 这些检查验证数据传输和环境基本可运行性；未运行正式全量模型训练或性能评测。ALFWorld 的 Unity/视觉运行、训练 LLM 和目标 GPU/CUDA 栈需按后续实验配置单独准备。
+
+
+## 完整资料库 v2
+
+[Actions 47107654460](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47107654460) 对 596,434,411,520 字节的最终 TAR 完成逐段、逐成员 SHA-256 回读，并核验 789 个图片 TAR 内的 6,453,887 个图像文件及全部 6,456,155 条来源收据。2,268 个 404 结果记录在包内。全部 1,599 个外层成员守恒，原 v1 的 66 个数据/依赖成员原样保留。原始最终结果为 manifests/full-kit-release-v2.json；控制文件真实匿名下载、标准库校验及审计摘要见 evidence/preparation/full-kit-audit-v2.json。新增视觉/原始资源只证明采集与完整性，不把它们记为已执行的视觉训练或模型评测。
