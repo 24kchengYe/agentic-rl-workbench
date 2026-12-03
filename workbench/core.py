@@ -8,7 +8,14 @@ from pathlib import Path, PurePosixPath
 
 
 def repository_root():
-    return Path(__file__).resolve().parent.parent
+    configured = os.environ.get("ARW_REPO_ROOT")
+    candidates = [Path(configured)] if configured else []
+    module_root = Path(__file__).resolve().parent.parent
+    candidates += [module_root, Path.cwd(), *Path.cwd().parents]
+    for candidate in candidates:
+        if (candidate / "manifests/sources.lock.json").is_file():
+            return candidate.resolve()
+    raise RuntimeError("Run inside the cloned workbench repository, or set ARW_REPO_ROOT to its path")
 
 
 def utc_now():

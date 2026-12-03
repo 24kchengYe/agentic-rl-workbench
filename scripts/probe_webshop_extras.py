@@ -28,20 +28,24 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--tag", required=True)
+    parser.add_argument("--only-role", choices=list(FOLDERS))
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     inventory = {"captured_at": utc_now(), "folders": [], "scope": "Optional WebShop upstream resources; separate from the text benchmark profile"}
     acquired = []
     for role, drive_id in FOLDERS.items():
+        if args.only_role and role != args.only_role:
+            continue
         record = {"role": role, "url": "https://drive.google.com/drive/folders/" + drive_id,
                   "status": "not_acquired", "files": []}
         try:
             files = gdown.download_folder(id=drive_id, output=str(args.output / "webshop-extras" / role),
                                           quiet=True, use_cookies=False, skip_download=True,
-                                          remaining_ok=False)
+                                          remaining_ok=(role == "sample-human-trajectories"))
             if files is None:
                 raise RuntimeError("The public folder cannot be listed anonymously")
             record["status"] = "listed"
+            record["listing_policy"] = "Upstream setup.sh remaining_ok=True (50-example sample)" if role == "sample-human-trajectories" else "Require an exhaustive folder listing"
             for file in files:
                 # Treat returned paths as untrusted archive names.
                 relative = "webshop-extras/" + role + "/" + file.path.replace("\\", "/")
@@ -65,12 +69,13 @@ def main():
                           reason="Anonymous public listing failed; no credentials or bypass were used")
         inventory["folders"].append(record)
         print(json.dumps(record), flush=True)
-    inventory_path = args.output / "webshop-extras-inventory.json"
+    inventory_path = args.output / ("webshop-" + args.only_role + "-inventory.json" if args.only_role else "webshop-extras-inventory.json")
     write_json(inventory_path, inventory)
     subprocess.run(["gh", "release", "upload", args.tag, str(inventory_path)], check=True)
     if acquired:
         acquired.append({"path": inventory_path.name, "bytes": inventory_path.stat().st_size, "sha256": sha256(inventory_path)})
-        manifest = Path(pack(args.output, acquired, args.output / "packages", "webshop-optional-upstream-extras"))
+        prefix = "webshop-" + args.only_role if args.only_role else "webshop-optional-upstream-extras"
+        manifest = Path(pack(args.output, acquired, args.output / "packages", prefix))
         parts = json.loads(manifest.read_text())["parts"]
         for path in [manifest] + [manifest.parent / p["name"] for p in parts]:
             subprocess.run(["gh", "release", "upload", args.tag, str(path)], check=True)

@@ -10,6 +10,8 @@ __pycache__/
 *.key
 .workbench-local.json
 .audit/
+/build/
+/dist/
 data/
 !data/
 data/*
