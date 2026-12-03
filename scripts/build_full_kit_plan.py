@@ -139,7 +139,10 @@ def freeze_plan(root, lock, code, release):
                 'evidence/preparation/expanded-exclusions-v2.json',
                 'evidence/preparation/expanded-checksum-provenance-amendment-v2.json',
                 'evidence/preparation/expanded-source-discovery-v2.json',
-                'evidence/preparation/bamboogle-author-exports-v2.json']
+                'evidence/preparation/bamboogle-author-exports-v2.json',
+                'evidence/preparation/hf-parquet-structure.json',
+                'evidence/preparation/original-qa-zip-structure.json',
+                'evidence/preparation/wiki2017-mirror-format.json']
     if lock['diagnostic_fixture']:
         metadata = ['manifests/webshop-image-acquisition-v2-fixture.json']
     for name in metadata:
@@ -152,7 +155,9 @@ def freeze_plan(root, lock, code, release):
                               'agentic-rl-offline-kit-v2.tar'),
                 diagnostic_fixture=lock['diagnostic_fixture'], remote_sha256=checksums,
                 image_coverage=lock['image_coverage'], scope=lock['scope'])
-    segments_for_plan(plan, checksums)
+    parts = segments_for_plan(plan, checksums)
+    if len(json.dumps(parts).encode()) > 14 * 1024 * 1024:
+        raise ValueError('The frozen segments exceed the downloader manifest budget')
     return plan
 
 

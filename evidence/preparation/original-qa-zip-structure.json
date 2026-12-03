@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "kind": "original_qa_zip_structure_audit",
+  "passed": true,
+  "ijson_version": "3.3.0",
+  "archives": [
+    {
+      "id": "2wiki-original",
+      "bytes": 246135840,
+      "sha256": "e8e57c0aafc4a26d41131e320ebb5afb6f2aca86b8a6e6611b08f52033cb7d04",
+      "whole_archive_sha256_verified": true,
+      "members": [
+        {
+          "path": "__MACOSX/._data",
+          "bytes": 178,
+          "compressed_bytes": 96,
+          "crc_verified": true
+        },
+        {
+          "path": "data/test.json",
+          "bytes": 53146143,
+          "compressed_bytes": 17979102,
+          "crc_verified": true,
+          "rows": 12576,
+          "unique_ids": 12576,
+          "duplicate_id_records": 0,
+          "answer_field_records": 12576,
+          "empty_answer_records": 12576,
+          "fields": [
+            "_id",
+            "answer",
+            "context",
+            "evidences",
+            "question",
+            "supporting_facts",
+            "type"
+          ]
+        },
+        {
+          "path": "__MACOSX/data/._test.json",
+          "bytes": 178,
+          "compressed_bytes": 96,
+          "crc_verified": true
+        },
+        {
+          "path": "data/dev.json",
+          "bytes": 55934464,
+          "compressed_bytes": 18599261,
+          "crc_verified": true,
+          "rows": 12576,
+          "unique_ids": 12576,
+          "duplicate_id_records": 0,
+          "answer_field_records": 12576,
+          "empty_answer_records": 0,
+          "fields": [
+            "_id",
+            "answer",
+            "context",
+            "evidences",
+            "question",
+            "supporting_facts",
+            "type"
+          ]
+        },
+        {
+          "path": "__MACOSX/data/._dev.json",
+          "bytes": 178,
+          "compressed_bytes": 96,
+          "crc_verified": true
+        },
+        {
+          "path": "data/train.json",
+          "bytes": 681705246,
+          "compressed_bytes": 209555565,
+          "crc_verified": true,
+          "rows": 167454,
+          "unique_ids": 167454,
+          "duplicate_id_records": 0,
+          "answer_field_records": 167454,
+          "empty_answer_records": 0,
+          "fields": [
+            "_id",
+            "answer",
+            "context",
+            "evidences",
+            "question",
+            "supporting_facts",
+            "type"
+          ]
+        },
+        {
+          "path": "__MACOSX/data/._train.json",
+          "bytes": 178,
+          "compressed_bytes": 96,
+          "crc_verified": true
+        }
+      ]
+    },
+    {
+      "id": "2wiki-entity-ids",
+      "bytes": 259216602,
+      "sha256": "664013d34f169ed5223aedde0c8f013ac6be9568426966319240f722867c5b2d",
+      "whole_archive_sha256_verified": true,
+      "members": [
+        {
+          "path": "__MACOSX/._data_ids",
+          "bytes": 178,
+          "compressed_bytes": 96,
+          "crc_verified": true
+        },
+        {
+          "path": "data_ids/.DS_Store",
+          "bytes": 6148,
+          "compressed_bytes": 178,
+          "crc_verified": true
+        },
+        {
+          "path": "__MACOSX/data_ids/._.DS_Store",
+          "bytes": 120,
+          "compressed_bytes": 53,
+          "crc_verified": true
+        },
+        {
+          "path": "data_ids/test.json",
+          "bytes": 53837823,
+          "compressed_bytes": 18011291,
+          "crc_verified": true,
+          "rows": 12576,
+          "unique_ids": 12576,
+          "duplicate_id_records": 0,
+          "answer_field_records": 12576,
+          "empty_answer_records": 12576,
+          "fields": [
+            "_id",
+            "answer",
+            "answer_id",
+            "context",
+            "entity_ids",
+            "evidences",
+            "evidences_id",
+            "question",
+            "supporting_facts",
+            "type"
+          ]
+        },
+        {
+          "path": "__MACOSX/data_ids/._test.json",
+          "bytes": 178,
+          "compressed_bytes": 96,
+          "crc_verified": true
+        },
+        {
+          "path": "data_ids/dev.json",
+          "bytes": 57613717,
+          "compressed_bytes": 19149307,
+          "crc_verified": true,
+          "rows": 12576,
+          "unique_ids": 12576,
+          "duplicate_id_records": 0,
+          "answer_field_records": 12576,
+          "empty_answer_records": 0,
+          "fields": [
+            "_id",
+            "answer",
+            "answer_id",
+            "context",
+            "entity_ids",
+            "evidences",
+            "evidences_id",
+            "question",
+            "supporting_facts",
+            "type"
+          ]
+        },
+        {
+          "path": "__MACOSX/data_ids/._dev.json",
+          "bytes": 178,
+          "compressed_bytes": 96,
+          "crc_verified": true
+        },
+        {
+          "path": "data_ids/train.json",
+          "bytes": 707811331,
+          "compressed_bytes": 217535761,
+          "crc_verified": true,
+          "rows": 167454,
+          "unique_ids": 167454,
+          "duplicate_id_records": 0,
+          "answer_field_records": 167454,
+          "empty_answer_records": 0,
+          "fields": [
+            "_id",
+            "answer",
+            "answer_id",
+            "context",
+            "entity_ids",
+            "evidences",
+            "evidences_id",
+            "question",
+            "supporting_facts",
+            "type"
+          ]
+        },
+        {
+          "path": "__MACOSX/data_ids/._train.json",
+          "bytes": 178,
+          "compressed_bytes": 96,
+          "crc_verified": true
+        },
+        {
+          "path": "data_ids/id_aliases.json",
+          "bytes": 17501406,
+          "compressed_bytes": 4517058,
+          "crc_verified": true
+        },
+        {
+          "path": "__MACOSX/data_ids/._id_aliases.json",
+          "bytes": 234,
+          "compressed_bytes": 142,
+          "crc_verified": true
+        }
+      ]
+    },
+    {
+      "id": "2wiki-april7",
+      "bytes": 258968175,
+      "sha256": "95df2bf56fdabe034e27aebc580e02264232203cf52552f9efe8a919e5529eef",
+      "whole_archive_sha256_verified": true,
+      "members": [
+        {
+          "path": "test.json",
+          "bytes": 53838398,
+          "compressed_bytes": 17992753,
+          "crc_verified": true,
+          "rows": 12576,
+          "unique_ids": 12576,
+          "duplicate_id_records": 0,
+          "answer_field_records": 12576,
+          "empty_answer_records": 12576,
+          "fields": [
+            "_id",
+            "answer",
+            "answer_id",
+            "context",
+            "entity_ids",
+            "evidences",
+            "evidences_id",
+            "question",
+            "supporting_facts",
+            "type"
+          ]
+        },
+        {
+          "path": "dev.json",
+          "bytes": 57614142,
+          "compressed_bytes": 19134946,
+          "crc_verified": true,
+          "rows": 12576,
+          "unique_ids": 12576,
+          "duplicate_id_records": 0,
+          "answer_field_records": 12576,
+          "empty_answer_records": 0,
+          "fields": [
+            "_id",
+            "answer",
+            "answer_id",
+            "context",
+            "entity_ids",
+            "evidences",
+            "evidences_id",
+            "question",
+            "supporting_facts",
+            "type"
+          ]
+        },
+        {
+          "path": "train.json",
+          "bytes": 707810660,
+          "compressed_bytes": 217287204,
+          "crc_verified": true,
+          "rows": 167454,
+          "unique_ids": 167454,
+          "duplicate_id_records": 0,
+          "answer_field_records": 167454,
+          "empty_answer_records": 0,
+          "fields": [
+            "_id",
+            "answer",
+            "answer_id",
+            "context",
+            "entity_ids",
+            "evidences",
+            "evidences_id",
+            "question",
+            "supporting_facts",
+            "type"
+          ]
+        },
+        {
+          "path": "id_aliases.json",
+          "bytes": 17501406,
+          "compressed_bytes": 4552654,
+          "crc_verified": true
+        }
+      ]
+    },
+    {
+      "id": "musique-official-data",
+      "bytes": 272049578,
+      "sha256": "98f839bf2fd5319f5c688aed77901a6d5c30b3b9f9f691ab9a8ecafb045ee0cd",
+      "whole_archive_sha256_verified": true,
+      "members": [
+        {
+          "path": "data/.DS_Store",
+          "bytes": 6148,
+          "compressed_bytes": 178,
+          "crc_verified": true
+        },
+        {
+          "path": "data/musique_full_v1.0_train.jsonl",
+          "bytes": 476696984,
+          "compressed_bytes": 160252086,
+          "crc_verified": true,
+          "rows": 39876,
+          "unique_ids": 19938,
+          "duplicate_id_records": 19938,
+          "answer_field_records": 39876,
+          "empty_answer_records": 0,
+          "fields": [
+            "answer",
+            "answer_aliases",
+            "answerable",
+            "id",
+            "paragraphs",
+            "question",
+            "question_decomposition"
+          ]
+        },
+        {
+          "path": "data/dev_test_singlehop_questions_v1.0.json",
+          "bytes": 915921,
+          "compressed_bytes": 239614,
+          "crc_verified": true
+        },
+        {
+          "path": "data/musique_ans_v1.0_test.jsonl",
+          "bytes": 28366572,
+          "compressed_bytes": 8265905,
+          "crc_verified": true,
+          "rows": 2459,
+          "unique_ids": 2459,
+          "duplicate_id_records": 0,
+          "answer_field_records": 0,
+          "empty_answer_records": 0,
+          "fields": [
+            "id",
+            "paragraphs",
+            "question"
+          ]
+        },
+        {
+          "path": "data/musique_full_v1.0_dev.jsonl",
+          "bytes": 59422562,
+          "compressed_bytes": 20105825,
+          "crc_verified": true,
+          "rows": 4834,
+          "unique_ids": 2417,
+          "duplicate_id_records": 2417,
+          "answer_field_records": 4834,
+          "empty_answer_records": 0,
+          "fields": [
+            "answer",
+            "answer_aliases",
+            "answerable",
+            "id",
+            "paragraphs",
+            "question",
+            "question_decomposition"
+          ]
+        },
+        {
+          "path": "data/musique_ans_v1.0_train.jsonl",
+          "bytes": 241046755,
+          "compressed_bytes": 56046094,
+          "crc_verified": true,
+          "rows": 19938,
+          "unique_ids": 19938,
+          "duplicate_id_records": 0,
+          "answer_field_records": 19938,
+          "empty_answer_records": 0,
+          "fields": [
+            "answer",
+            "answer_aliases",
+            "answerable",
+            "id",
+            "paragraphs",
+            "question",
+            "question_decomposition"
+          ]
+        },
+        {
+          "path": "data/musique_full_v1.0_test.jsonl",
+          "bytes": 55558292,
+          "compressed_bytes": 19711560,
+          "crc_verified": true,
+          "rows": 4918,
+          "unique_ids": 2459,
+          "duplicate_id_records": 2459,
+          "answer_field_records": 0,
+          "empty_answer_records": 0,
+          "fields": [
+            "id",
+            "paragraphs",
+            "question"
+          ]
+        },
+        {
+          "path": "data/musique_ans_v1.0_dev.jsonl",
+          "bytes": 30439728,
+          "compressed_bytes": 7426628,
+          "crc_verified": true,
+          "rows": 2417,
+          "unique_ids": 2417,
+          "duplicate_id_records": 0,
+          "answer_field_records": 2417,
+          "empty_answer_records": 0,
+          "fields": [
+            "answer",
+            "answer_aliases",
+            "answerable",
+            "id",
+            "paragraphs",
+            "question",
+            "question_decomposition"
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Whole archive SHA-256, ZIP metadata and streamed original split parsing/CRC; versions are retained separately"
+}

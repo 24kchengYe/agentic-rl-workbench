@@ -99,3 +99,13 @@ WebShop 全量商品原文件 SHA-256 再次核验通过；扫描 1,181,436 件�
 本地存储约定核验：大型下载及后续统一 TAR 目标统一为 J 盘；当前大型新镜像位于公开 Release，不能记成已在 Wolf 本地下载。原有缓存目录 J:/agentic-rl-workbench-assets 测得 25,904,104,482 字节，C 盘代码及技术 fixture 目录测得 548,756,488 字节。
 
 新增 v2 单 TAR 传输格式：复用已发布的完整源对象，嵌入确定性 TAR 文件头，客户端直接拼成单个 TAR，保留逐段、整包校验与断点续传。发布前必须流式回读所有成员及嵌套逐图收据；fixture 与全量分母分别冻结，原 v1 清单与下载器不修改。新增真实 HTTP、嵌套图像损坏拒绝及发布分母闸门，26 项唯一测试通过；843 个上游已跟踪文件核验通过。Guide: no material change。
+
+
+第三批补充语料在 Actions 47091810330（执行代码 45568eec5d7637fddcb94dea23d15608352ef753）完成发布后全字节回读，7 个文件、41,681,777,932 字节，逐片/整文件 SHA-256 通过，XML 同时核验存档公布的 MD5 与 SHA1。原始发布索引保存为 manifests/expanded-raw-v2c.release.json。
+
+公开 v2 单 TAR fixture 在 Actions 47094806616 完成，使用与最终方案相同的对象复用和嵌套图片审计路径。Wolf 随后匿名下载实际发布的下载器/清单，32 MiB 后受控中断并成功续传；42,496,000 字节归档、27 个成员、64 张嵌套图像均核验，证据为 evidence/preparation/v2-public-client-fixture.json。fixture 不能代替全量发布审计。Guide: no material change。
+
+
+扩充数据结构审计：451 个公开 Parquet 文件全部读取 footer，核对 schema/行组/行数及 47 个配置划分记录；其中 12 条为 TriviaQA 数据卡残留、没有发布文件或行数的旧配置，单独标注，余下按作者卡或原始 2Wiki 分母比较。原始 2Wiki 三份 ZIP 和 MuSiQue 官方数据 ZIP 共四份，整文件 SHA-256、全部 ZIP CRC 与 QA 划分流式解析通过。2Wiki 三版各为 train=167454/dev=12576/test=12576，test 的答案原样为空；MuSiQue ans 为 19938/2417/2459，full 为 39876/4834/4918，full 同 ID 两条均保留，不执行去重。证据为 hf-parquet-structure.json、original-qa-zip-structure.json。
+
+审计技术失败保留：首轮 Parquet footer 因网络请求失败中止，后续加入逐文件身份检查点续读；早期检查器将 Mac AppleDouble 资源叉误当 JSON，及将 MuSiQue full 的同 ID 样本误判为异常；均修正检查器解释，不改写原始数据。数据卡缺少行数的旧条目未按零行伪造，而独立标记无已发布文件。原始日志保留于本地 .audit/expanded-*-audit*.log；复核脚本公开为 scripts/audit_expanded_parquet.py 与 audit_expanded_qa_zips.py。另经实际字节探测确认 Wiki-2017 镜像为 JSONL 而非文件名所示 TSV，字段及输入身份见 wiki2017-mirror-format.json。Guide: no material change。

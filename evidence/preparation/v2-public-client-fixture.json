@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "kind": "public_v2_downloader_windows_fixture",
+  "passed": true,
+  "release": "offline-kit-v2-fixture",
+  "producer_commit": "e6dca1250e6cb4f0f7c0db9d6972f2837b4cce97",
+  "anonymous_https": true,
+  "controlled_interruption_after_network_bytes": 33554432,
+  "resumed": true,
+  "archive_bytes": 42496000,
+  "archive_sha256": "69d027602584d13adbfea3063351a2ae5244c955d06410a8879a04dc31fee329",
+  "manifest_sha256": "ad122364c231044391b1b5f50d18259feb9575c3dccea048c77b3d35fcd0915b",
+  "downloader_sha256": "82b525a3e68c67f551043a02f9e12cea23f739aef312c5863afbff900a44c914",
+  "members_verified": 27,
+  "nested_images_verified": 64,
+  "scope": "Actual public download, controlled interruption, resume, complete TAR and all member/image checks; diagnostic fixture only"
+}

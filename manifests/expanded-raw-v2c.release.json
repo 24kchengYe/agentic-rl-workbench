@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "format": "expanded-raw-v1",
+  "release": "expanded-raw-v2c",
+  "plan_sha256": "5d021dab1cc0e6c56134879790db38142ea99dce6af0ad016418a1b1c5480022",
+  "producer_commit": "45568eec5d7637fddcb94dea23d15608352ef753",
+  "created_at": "2026-12-03T10:56:24Z",
+  "verified": true,
+  "assets": [
+    {
+      "id": "hotpot-wiki-mirror-.gitattributes",
+      "path": "downloads/original-qa/hotpotqa/wiki-2017-mirror/.gitattributes",
+      "url": "https://huggingface.co/datasets/LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts/resolve/dd8699459339f9a9c9fd4e4d47d181fb70392ce6/.gitattributes",
+      "bytes": 2556,
+      "source_repository": "LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts",
+      "source_commit": "dd8699459339f9a9c9fd4e4d47d181fb70392ce6",
+      "role": "Public alternate corpus representation",
+      "license": "Wikipedia-derived text retains CC-BY-SA-4.0; mirror card Apache label does not replace underlying rights",
+      "sha256": "2fbb1181448b09263f00694de8dbe948f755288ae55ce423f7e0a29e02cc3459",
+      "checksum_origin": "observed_from_pinned_commit_during_inventory",
+      "observed_md5": "c11049b30585b7fbe0332f9169ebed55",
+      "parts": [
+        {
+          "name": "expanded.hotpot-wiki-mirror-.gitattributes.part-00000",
+          "offset": 0,
+          "bytes": 2556,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-wiki-mirror-.gitattributes.part-00000",
+          "sha256": "2fbb1181448b09263f00694de8dbe948f755288ae55ce423f7e0a29e02cc3459"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "id": "hotpot-wiki-mirror-README.md",
+      "path": "downloads/original-qa/hotpotqa/wiki-2017-mirror/README.md",
+      "url": "https://huggingface.co/datasets/LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts/resolve/dd8699459339f9a9c9fd4e4d47d181fb70392ce6/README.md",
+      "bytes": 31,
+      "source_repository": "LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts",
+      "source_commit": "dd8699459339f9a9c9fd4e4d47d181fb70392ce6",
+      "role": "Public alternate corpus representation",
+      "license": "Wikipedia-derived text retains CC-BY-SA-4.0; mirror card Apache label does not replace underlying rights",
+      "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7",
+      "checksum_origin": "observed_from_pinned_commit_during_inventory",
+      "observed_md5": "49e7a1f17da51f0715fbb6b8ea414d57",
+      "parts": [
+        {
+          "name": "expanded.hotpot-wiki-mirror-README.md.part-00000",
+          "offset": 0,
+          "bytes": 31,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-wiki-mirror-README.md.part-00000",
+          "sha256": "4bcf87ecfbbb8e07a01b21415a970c8b53a5283bf6872b657040d3f45c9241f7"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "id": "hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv",
+      "path": "downloads/original-qa/hotpotqa/wiki-2017-mirror/enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv",
+      "url": "https://huggingface.co/datasets/LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts/resolve/dd8699459339f9a9c9fd4e4d47d181fb70392ce6/enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv",
+      "bytes": 11513319796,
+      "source_repository": "LovinYou/enwiki-20171001-pages-meta-current-withlinks-abstracts",
+      "source_commit": "dd8699459339f9a9c9fd4e4d47d181fb70392ce6",
+      "role": "Public alternate corpus representation",
+      "license": "Wikipedia-derived text retains CC-BY-SA-4.0; mirror card Apache label does not replace underlying rights",
+      "sha256": "6b6cf0949c19bd7a3dc3bf9367bc214e95c047648c00194e67af9b2462d02b80",
+      "observed_md5": "5159fed3e2bbfdfe7b875aaa80295f55",
+      "parts": [
+        {
+          "name": "expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00000",
+          "offset": 0,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00000",
+          "sha256": "83ec806d657cec00f2625329c73bc2b94c2ac39a381fb8c775d791262446eabf"
+        },
+        {
+          "name": "expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00001",
+          "offset": 1879048192,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00001",
+          "sha256": "fd05fd798082ae83984be4e5bd6f69ef2e0b29faa4f55e7970d6e0406f5c3de9"
+        },
+        {
+          "name": "expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00002",
+          "offset": 3758096384,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00002",
+          "sha256": "4160b1cdbd5717a4556442e4cfd26cee96a1a87abf4b079fef3aa6e42fd58560"
+        },
+        {
+          "name": "expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00003",
+          "offset": 5637144576,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00003",
+          "sha256": "771a224c8b33f915428e10a04f72bfe3fee4f91e86fb28c666ff7c7a8d31648c"
+        },
+        {
+          "name": "expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00004",
+          "offset": 7516192768,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00004",
+          "sha256": "b294cd6fe86ce37c68fe90933adf8a01dc607b8f23eedd2a847618d01b0f2228"
+        },
+        {
+          "name": "expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00005",
+          "offset": 9395240960,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00005",
+          "sha256": "1b41473494bba16514547ecfe145eb728ab488b488a0d9c17d2ddd8004f5963c"
+        },
+        {
+          "name": "expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00006",
+          "offset": 11274289152,
+          "bytes": 239030644,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv.part-00006",
+          "sha256": "864ca92d2d3e03a52a408f3052b08888460776d71f224e36cdfa32e6af45e436"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "publisher"
+    },
+    {
+      "id": "hotpot-glove-.gitattributes",
+      "path": "downloads/original-qa/hotpotqa/glove/.gitattributes",
+      "url": "https://huggingface.co/stanfordnlp/glove/resolve/1db2080b2d94def6e5b0386a523102f9d8849e9d/.gitattributes",
+      "bytes": 779,
+      "source_repository": "stanfordnlp/glove",
+      "source_commit": "1db2080b2d94def6e5b0386a523102f9d8849e9d",
+      "role": "Exact GloVe artifact referenced by upstream HotpotQA download.sh",
+      "license": "Retain original Stanford GloVe model card and underlying license",
+      "sha256": "88b654f2546f20305a4b409c6c7cc25822099941f015101cc3039317d6d0fbde",
+      "checksum_origin": "observed_from_pinned_commit_during_inventory",
+      "observed_md5": "28a60a5a957607814b8cbb4ad80f26ac",
+      "parts": [
+        {
+          "name": "expanded.hotpot-glove-.gitattributes.part-00000",
+          "offset": 0,
+          "bytes": 779,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-glove-.gitattributes.part-00000",
+          "sha256": "88b654f2546f20305a4b409c6c7cc25822099941f015101cc3039317d6d0fbde"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "id": "hotpot-glove-README.md",
+      "path": "downloads/original-qa/hotpotqa/glove/README.md",
+      "url": "https://huggingface.co/stanfordnlp/glove/resolve/1db2080b2d94def6e5b0386a523102f9d8849e9d/README.md",
+      "bytes": 84,
+      "source_repository": "stanfordnlp/glove",
+      "source_commit": "1db2080b2d94def6e5b0386a523102f9d8849e9d",
+      "role": "Exact GloVe artifact referenced by upstream HotpotQA download.sh",
+      "license": "Retain original Stanford GloVe model card and underlying license",
+      "sha256": "9c57050bd327e363d68dcaf8b24d707d29b6f4be8a6b128d717db626cf5b08f1",
+      "checksum_origin": "observed_from_pinned_commit_during_inventory",
+      "observed_md5": "7b9ab66e000be5beca95b6470a8db3b7",
+      "parts": [
+        {
+          "name": "expanded.hotpot-glove-README.md.part-00000",
+          "offset": 0,
+          "bytes": 84,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-glove-README.md.part-00000",
+          "sha256": "9c57050bd327e363d68dcaf8b24d707d29b6f4be8a6b128d717db626cf5b08f1"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "id": "hotpot-glove-glove.840B.300d.zip",
+      "path": "downloads/original-qa/hotpotqa/glove/glove.840B.300d.zip",
+      "url": "https://huggingface.co/stanfordnlp/glove/resolve/1db2080b2d94def6e5b0386a523102f9d8849e9d/glove.840B.300d.zip",
+      "bytes": 2176768976,
+      "source_repository": "stanfordnlp/glove",
+      "source_commit": "1db2080b2d94def6e5b0386a523102f9d8849e9d",
+      "role": "Exact GloVe artifact referenced by upstream HotpotQA download.sh",
+      "license": "Retain original Stanford GloVe model card and underlying license",
+      "sha256": "f47355dd5b267bd10f08671e513790690233c76a9ffd73aa915d78f894a8912e",
+      "observed_md5": "313d432da12af70755766ba6dc47f491",
+      "parts": [
+        {
+          "name": "expanded.hotpot-glove-glove.840B.300d.zip.part-00000",
+          "offset": 0,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-glove-glove.840B.300d.zip.part-00000",
+          "sha256": "7d12ed0564cd27906fd9ccaecef474f80883f871271919803e195c2dc1c17089"
+        },
+        {
+          "name": "expanded.hotpot-glove-glove.840B.300d.zip.part-00001",
+          "offset": 1879048192,
+          "bytes": 297720784,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.hotpot-glove-glove.840B.300d.zip.part-00001",
+          "sha256": "5e7cb94b6354f16841cf8c7c7447ab6a2fb84fb8cc2633615bdc901c7b1eb6ef"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "publisher"
+    },
+    {
+      "id": "wiki-2017-original-xml-archive",
+      "path": "downloads/original-qa/hotpotqa/wiki-2017-archive/enwiki-20171001-pages-meta-current.xml.bz2",
+      "url": "https://ia600106.us.archive.org/19/items/enwiki-20171001/enwiki-20171001-pages-meta-current.xml.bz2",
+      "bytes": 27991685710,
+      "md5": "b9134e2ce6bb59eaa2bb6f8d57016408",
+      "source_sha1": "8efa99b694caa709a255ba8c414282c64f899c10",
+      "role": "Dated Wikimedia XML public archive; independent mirror version",
+      "source_metadata": "https://archive.org/metadata/enwiki-20171001",
+      "source_note": "Same dated filename and byte size as the Stanford documentation; Internet Archive MD5 differs from the Stanford listed MD5 4daab7303ea57b6f40cd139b3a640d0d. Do not claim byte identity between these copies.",
+      "license": "Wikipedia CC-BY-SA-3.0 and retained article attribution",
+      "sha256": "b2a223bc37f92553ff257d45f78f8d41714aa6f4fb2fc925b1f8d1959521439e",
+      "observed_md5": "b9134e2ce6bb59eaa2bb6f8d57016408",
+      "parts": [
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00000",
+          "offset": 0,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00000",
+          "sha256": "9b67952403be541507d1b590fec3a5264acdcd80fe6c35bc4525205e4056b0f1"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00001",
+          "offset": 1879048192,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00001",
+          "sha256": "0219db44af3cd7b6b364679cd8af3eb8ef77b871a8f8091356134da75d7afb54"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00002",
+          "offset": 3758096384,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00002",
+          "sha256": "4bc7a8938cf4a239ff3da502d73b76468dbc378e0e53625784ba60436888f9d8"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00003",
+          "offset": 5637144576,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00003",
+          "sha256": "2cc0e8c29edab484bbf3b96fb140dd5abde6095186fa548a7528e530078d4101"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00004",
+          "offset": 7516192768,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00004",
+          "sha256": "2503e31a9e2397f9e375b189f2c9f767fb13b019321c803cc15f92c008b83109"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00005",
+          "offset": 9395240960,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00005",
+          "sha256": "e14ebcd87acbe492de343a9b0968c1e2f3bca2be244691e28fbe3921360f5cfe"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00006",
+          "offset": 11274289152,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00006",
+          "sha256": "5817cbb7233f63149a1fa9daa9c8cb31f60bcb72954c998a6b13d8c7334e919c"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00007",
+          "offset": 13153337344,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00007",
+          "sha256": "7348c6c86d7697cece7fe4aa741942055b4143b76d7ba4327ea5b3f6855c2a90"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00008",
+          "offset": 15032385536,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00008",
+          "sha256": "ad68086c73fcfa651f8b77b7bab951a8532389e1bac28897a3ba68096882fe9b"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00009",
+          "offset": 16911433728,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00009",
+          "sha256": "b652b5e1e403ad5ed3ec0dcb200b82bbe2a84432e5fcd6799d6307135a003480"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00010",
+          "offset": 18790481920,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00010",
+          "sha256": "02a771c61dc17fe0c26c8de0aa39e40b3d3a20c815306d8acf38dad209de2590"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00011",
+          "offset": 20669530112,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00011",
+          "sha256": "67f874672caa09f5c454dcccf9392ae62edef3d20f39f1e0fbef72dcb15d09be"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00012",
+          "offset": 22548578304,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00012",
+          "sha256": "2bd2516bfbb8da7649d273f95406707392a73f76c0b960145890725d118d4a18"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00013",
+          "offset": 24427626496,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00013",
+          "sha256": "c95a1f33a06898fc330e823c4ed5bbc61ebbc6741e301b0ca67110ffd10dc3ac"
+        },
+        {
+          "name": "expanded.wiki-2017-original-xml-archive.part-00014",
+          "offset": 26306674688,
+          "bytes": 1685011022,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2c/expanded.wiki-2017-original-xml-archive.part-00014",
+          "sha256": "b5c97e030c83b2034ca880d11c45dc0fa5088df95fd16e47aa13ce9ddd544786"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "observed_during_acquisition",
+      "observed_sha1": "8efa99b694caa709a255ba8c414282c64f899c10"
+    }
+  ],
+  "scope": "Additional original datasets and visual resources; earlier fixed versions are preserved"
+}

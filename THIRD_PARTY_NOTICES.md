@@ -19,3 +19,14 @@ WebShop product descriptions, images and other third-party content are not
 relicensed by this workbench. Pinned mirror identities and original Google Drive
 file IDs are recorded in `manifests/assets.lock.json`. Derived artifacts must keep
 this provenance when copied to the internal network.
+
+
+Expanded v2 resources retain the licenses and source rights recorded in the
+pinned author repositories, dataset/model cards and raw-acquisition manifests.
+Author source ZIPs are verified against every tracked Git blob. NQ, TriviaQA,
+HotpotQA, PopQA, 2Wiki, MuSiQue and Bamboogle are separately attributed; an
+upstream card with unknown terms is not replaced by the workbench MIT license.
+Wikipedia-2017 mirrors retain the underlying Wikipedia attribution/share-alike
+terms even when a mirror card declares Apache. ALFRED/AI2-THOR, GloVe and 7-Zip
+retain their original bundled notices and component terms. The full WebShop
+image collection does not grant a blanket license to product content.

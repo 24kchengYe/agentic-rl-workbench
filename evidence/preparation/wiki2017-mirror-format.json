@@ -1,0 +1,16 @@
+{
+  "detected_format": "jsonl",
+  "first_record_fields": [
+    "id",
+    "url",
+    "title",
+    "text",
+    "charoffset",
+    "text_with_links",
+    "charoffset_with_links"
+  ],
+  "first_line_bytes": 2476,
+  "asset_id": "hotpot-wiki-mirror-enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv",
+  "sha256": "6b6cf0949c19bd7a3dc3bf9367bc214e95c047648c00194e67af9b2462d02b80",
+  "declared_filename": "enwiki-20171001-pages-meta-current-withlinks-abstracts.tsv"
+}

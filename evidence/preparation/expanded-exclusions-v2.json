@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "scope": "Remaining original-source access/version boundaries; failed URL probes remain in the discovery record",
+  "entries": [
+    {
+      "resource": "webshop-50-example-browser-logs",
+      "status": "not_anonymously_listable",
+      "url": "https://drive.google.com/drive/folders/16H7LZe2otq4qGnKw_Ic1dkt-o3U9Zsto",
+      "evidence": "Two independent upstream gdown folder attempts, including remaining_ok=True",
+      "included_related_resource": "Official independent il_trajs_finalized_images.zip is included; it is not these 50 logs"
+    },
+    {
+      "resource": "nq-original-gcs-jsonl",
+      "status": "anonymous_http_403",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-00.jsonl.gz",
+      "evidence": "Frozen anonymous probes from Wolf and GitHub runner",
+      "included_alternate": "Complete pinned google-research-datasets/natural_questions Parquet snapshot with original HTML/token/annotation fields",
+      "byte_identical_to_original_archive": false
+    },
+    {
+      "resource": "hotpot-original-json-files",
+      "status": "original_host_connection_failure",
+      "url": "http://curtis.ml.cmu.edu/datasets/hotpot/",
+      "evidence": "Repeated HTTP/HTTPS connection failures from independent hosts; not classified as authentication restriction",
+      "included_alternate": "Complete pinned author hotpotqa/hotpot_qa Parquet configs and public splits",
+      "byte_identical_to_original_archive": false
+    },
+    {
+      "resource": "triviaqa-original-tar-files",
+      "status": "original_host_connection_failure",
+      "urls": [
+        "https://nlp.cs.washington.edu/triviaqa/data/triviaqa-rc.tar.gz",
+        "https://nlp.cs.washington.edu/triviaqa/data/triviaqa-unfiltered.tar.gz"
+      ],
+      "evidence": "Repeated HTTP/HTTPS connection failures from independent hosts; not classified as authentication restriction",
+      "included_alternate": "Complete pinned mandarjoshi/trivia_qa snapshot of all published configurations and splits",
+      "byte_identical_to_original_archive": false
+    },
+    {
+      "resource": "hotpot-wiki-2017-processed-and-abstracts-original-tar",
+      "status": "original_host_unreachable_and_no_exact_public_mirror_found",
+      "url": "https://nlp.stanford.edu/projects/hotpotqa/",
+      "evidence": "Original HTTP/HTTPS timeout; modern Stanford download prefixes failed; exact-name archive search found no processed TAR",
+      "included_alternate": "Pinned 11,513,319,796-byte Wikipedia-2017 abstracts representation plus independent XML snapshot",
+      "byte_identical_to_original_archive": false
+    },
+    {
+      "resource": "hotpot-wiki-2017-original-xml",
+      "status": "independent_mirror_retained_as_distinct_version",
+      "included_url": "https://ia600106.us.archive.org/19/items/enwiki-20171001/enwiki-20171001-pages-meta-current.xml.bz2",
+      "bytes": 27991685710,
+      "included_md5": "b9134e2ce6bb59eaa2bb6f8d57016408",
+      "stanford_documented_md5": "4daab7303ea57b6f40cd139b3a640d0d",
+      "byte_identical_to_stanford_copy": false,
+      "interpretation": "Same dump date/name/size does not establish identical compressed bytes"
+    },
+    {
+      "resource": "private_or_unpublished_test_labels",
+      "status": "not_publicly_released",
+      "interpretation": "Public unlabeled test inputs are retained as published; no test answers are fabricated or copied from training splits"
+    },
+    {
+      "resource": "webshop-live-image-http-failures",
+      "status": "per_url_outcomes_in_acquisition_index",
+      "evidence": "manifests/webshop-image-acquisition-v2.json and embedded per-URL retry/status receipts",
+      "interpretation": "All valid catalog URL candidates are attempted anonymously; unavailable outcomes do not become downloaded images"
+    },
+    {
+      "resource": "webshop-invalid-image-references",
+      "status": "invalid_source_references_retained",
+      "references": 663309,
+      "evidence": "webshop-invalid-image-references.jsonl.gz with frozen source catalog and inventory hashes"
+    },
+    {
+      "resource": "triviaqa-card-only-legacy-configurations",
+      "status": "card_entries_without_published_files_or_row_counts",
+      "configs": [
+        "unfiltered.web",
+        "unfiltered.web.nocontext",
+        "unfiltered.wikipedia",
+        "unfiltered.wikipedia.nocontext"
+      ],
+      "source_repository": "mandarjoshi/trivia_qa",
+      "source_commit": "0f7faf33a3908546c6fd5b73a660e0f8ff173c2f",
+      "evidence": "hf-parquet-structure.json records 12 card-only split entries separately; every actually published sibling file is retained",
+      "included_related_resource": "Published merged unfiltered and unfiltered.nocontext configurations are included; missing legacy views are not fabricated"
+    }
+  ]
+}
