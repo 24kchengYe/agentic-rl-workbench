@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "scope": "Real public GitHub 39.5 MB source-bundle transport fixture, intentionally interrupted after 32 MiB and resumed; not the full 87 GB archive",
+  "bytes": 39523766,
+  "sha256": "b690a32deac22a7845e8905211d842aca98628d59d81e333e4a81514b15247d2",
+  "interruption_after_bytes": 33554432,
+  "standard_library_only": true,
+  "platform": "Windows"
+}

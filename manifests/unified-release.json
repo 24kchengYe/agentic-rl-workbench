@@ -1,0 +1,674 @@
+{
+  "schema_version": 1,
+  "format": "single-tar-split-v1",
+  "archive_name": "agentic-rl-offline-kit.tar",
+  "part_bytes": 1992294400,
+  "parts": [
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00001",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00001",
+      "offset": 0,
+      "bytes": 1992294400,
+      "sha256": "ce9518c28a736bfe3279b70574d50308487776837d2ebe427c6a0d421b459ace"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00002",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00002",
+      "offset": 1992294400,
+      "bytes": 1992294400,
+      "sha256": "2f0515bd90047af5fdc4b8b51836607d895eaf3fad0f1fc84e6f37d654d9fc9c"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00003",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00003",
+      "offset": 3984588800,
+      "bytes": 1992294400,
+      "sha256": "8406e976d9ec13ac5247ccb3b6405e4b559cba14c27d0f74af06c85812872a7c"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00004",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00004",
+      "offset": 5976883200,
+      "bytes": 1992294400,
+      "sha256": "8771353e8e9784ead3169196333d07c2cfff6c53bd040f6aeec04398440b5655"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00005",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00005",
+      "offset": 7969177600,
+      "bytes": 1992294400,
+      "sha256": "19e9235bf314e2b4defb5ce1740719a586668531253171651abf381f721825b4"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00006",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00006",
+      "offset": 9961472000,
+      "bytes": 1992294400,
+      "sha256": "4bde588c63d1cc08a6384e915cea181dfa15743c1090b9be4179942affd0b43e"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00007",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00007",
+      "offset": 11953766400,
+      "bytes": 1992294400,
+      "sha256": "18bab5f0e81a42ba30bcec8b2ec9c5b22f34bd6eb343acdf86fd1627505938c1"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00008",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00008",
+      "offset": 13946060800,
+      "bytes": 1992294400,
+      "sha256": "395e0275eb671c1bf57f65a9ea0aecd817cad23405e065d31530f24d4aefd3da"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00009",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00009",
+      "offset": 15938355200,
+      "bytes": 1992294400,
+      "sha256": "a3b71bb3a705440a836f13e03c3490529455a933f67e09bee44224531f87d0d3"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00010",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00010",
+      "offset": 17930649600,
+      "bytes": 1992294400,
+      "sha256": "ca5d67d69b36a76f1e45c11b4d39fcaf1c959ce2025c77ec64540bfef216d572"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00011",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00011",
+      "offset": 19922944000,
+      "bytes": 1992294400,
+      "sha256": "3d9bb71ef1275586f3bdf9b7c4b095194051a3b4a6ac7692f27c65049c564bdc"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00012",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00012",
+      "offset": 21915238400,
+      "bytes": 1992294400,
+      "sha256": "94a9a19e241e0d46d4700ac149a639498091cde288ba1f4ab96d23b297b0158f"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00013",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00013",
+      "offset": 23907532800,
+      "bytes": 1992294400,
+      "sha256": "493ae7f04a7569599a63c9f02bac30c3f57e8e0bc74b7b6961db701e63fd68e4"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00014",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00014",
+      "offset": 25899827200,
+      "bytes": 1992294400,
+      "sha256": "8c8131a1a2873c534c7e71d9b6ca7192f8d9e21013c4cca91a355bd150a06688"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00015",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00015",
+      "offset": 27892121600,
+      "bytes": 1992294400,
+      "sha256": "61fdb7af4e72781f737c5c08f9d937152fa9cea054701d56cd3a7f1f7f18e3b6"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00016",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00016",
+      "offset": 29884416000,
+      "bytes": 1992294400,
+      "sha256": "d3b8a8c18d0f850c998823ee6bcf3a420206d14b36a1f1a33a0a450a338b834a"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00017",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00017",
+      "offset": 31876710400,
+      "bytes": 1992294400,
+      "sha256": "c24407fcfc3347db6e6cf2c8596d7b47190f9545172c43fc78e0ad52ab7ea7c7"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00018",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00018",
+      "offset": 33869004800,
+      "bytes": 1992294400,
+      "sha256": "28fcd8f818e5b484c3dad48f7a24bf2552e201ca31d35d5cb5865cad329e8946"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00019",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00019",
+      "offset": 35861299200,
+      "bytes": 1992294400,
+      "sha256": "2f7ea49b56b19948b6c76cd4c3edd3309a62a945acd6cb00811a9f818b7a8355"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00020",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00020",
+      "offset": 37853593600,
+      "bytes": 1992294400,
+      "sha256": "266f8bdba64fc2a9b28d1e41d3822ee3fe6f77e544e6ab718eb93c13c1ab755d"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00021",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00021",
+      "offset": 39845888000,
+      "bytes": 1992294400,
+      "sha256": "529f79b2fc81ece03326d7ab7f73c08fdea8ea66b1d555b587a03c7667e98fb8"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00022",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00022",
+      "offset": 41838182400,
+      "bytes": 1992294400,
+      "sha256": "55acbcd6f672a7f9031276f4b8773506119594a3dbd1a70fbc19dfde91d72d03"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00023",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00023",
+      "offset": 43830476800,
+      "bytes": 1992294400,
+      "sha256": "e5a4c6005d44cbf95028f90b6193bfad7fdef53c14622de9be027de90de1e6a0"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00024",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00024",
+      "offset": 45822771200,
+      "bytes": 1992294400,
+      "sha256": "ae3e6834107771790aca476b4af6fa654dd95963db3c424b18f201208631eab1"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00025",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00025",
+      "offset": 47815065600,
+      "bytes": 1992294400,
+      "sha256": "a923f95b3ffdbb48ef1da63e085e0b9a6c78183348f0958d16dd0d192e823a4b"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00026",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00026",
+      "offset": 49807360000,
+      "bytes": 1992294400,
+      "sha256": "40d513348fdf1537a50be4cad94b61dc8f8a589976703d0f5798e4f1d73c22c7"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00027",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00027",
+      "offset": 51799654400,
+      "bytes": 1992294400,
+      "sha256": "24b9e1987296c8a5c8711e5b851691f501d17c82688929ff3d42b56f998bc0fb"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00028",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00028",
+      "offset": 53791948800,
+      "bytes": 1992294400,
+      "sha256": "cd063cb36ebee5ad4ada0abaca099c2295178d3cdc809b332132e0b1f7ea017b"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00029",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00029",
+      "offset": 55784243200,
+      "bytes": 1992294400,
+      "sha256": "ce3b518ce557d1886f7c1726cf924694b9081e28c01a7411b41cce7b742a5bca"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00030",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00030",
+      "offset": 57776537600,
+      "bytes": 1992294400,
+      "sha256": "bf3f8aa6583983aa4e37a0d623aaf4d7eb2367c21fe91b89f94839e8d2e34bb7"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00031",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00031",
+      "offset": 59768832000,
+      "bytes": 1992294400,
+      "sha256": "add370b7ae6dd60f7bff25ca71fd20c653809a01e20df43819c6fbe6c7f3c020"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00032",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00032",
+      "offset": 61761126400,
+      "bytes": 1992294400,
+      "sha256": "792f8361e254f216d2cfe95e9b6b87e159e9c5c89ee5f437f57756b54ccca556"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00033",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00033",
+      "offset": 63753420800,
+      "bytes": 1992294400,
+      "sha256": "1b555a7483d63b7fe098576d55e164b7b75882616673c16903f07ce93ce51654"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00034",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00034",
+      "offset": 65745715200,
+      "bytes": 1992294400,
+      "sha256": "02f95b96150cea37ae6ddf332f7adb7a03ea6f42229365ac90614673fea75503"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00035",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00035",
+      "offset": 67738009600,
+      "bytes": 1992294400,
+      "sha256": "3f15bd9850f70e5693358ea71c4bcd67f0dffa9349a71ab234c69264317f8f32"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00036",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00036",
+      "offset": 69730304000,
+      "bytes": 1992294400,
+      "sha256": "9fc20a9c326504ce5d5aa70714b4f4f481a973b6dd3d264f42f746765d478681"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00037",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00037",
+      "offset": 71722598400,
+      "bytes": 1992294400,
+      "sha256": "d0364e2263a3da04cc6338de211db898ec42d08870c6c5b9f9c7e12c191ab4e2"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00038",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00038",
+      "offset": 73714892800,
+      "bytes": 1992294400,
+      "sha256": "8e293ccb3fe53a14b3e8524dc3ddfb0184847183cfec0107eb28053f8b9dd461"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00039",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00039",
+      "offset": 75707187200,
+      "bytes": 1992294400,
+      "sha256": "4531cb92a3868cb839a3e53f8195ddb90556d906fa55b789bcdd85466061ccfb"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00040",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00040",
+      "offset": 77699481600,
+      "bytes": 1992294400,
+      "sha256": "72ea3fba35238553f4c890568cf8a54ba34a6c1e7ee8fc2f87e1437b71cc5612"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00041",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00041",
+      "offset": 79691776000,
+      "bytes": 1992294400,
+      "sha256": "338b9308d33eabc44bc441ace9e9de090b8f1acc73c78181ed281d3b1d1eb2a3"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00042",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00042",
+      "offset": 81684070400,
+      "bytes": 1992294400,
+      "sha256": "ae289e2f2148825f3df111143ff7617a08b3e2db366a0fb8ac4c4f0d448763ef"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00043",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00043",
+      "offset": 83676364800,
+      "bytes": 1992294400,
+      "sha256": "542c12f2b27d9e8d647f7082d66e780ed96bebc21d71bd74931d98cf436d8fe7"
+    },
+    {
+      "name": "agentic-rl-offline-kit.tar.part-00044",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/agentic-rl-offline-kit.tar.part-00044",
+      "offset": 85668659200,
+      "bytes": 886251520,
+      "sha256": "42502341c0d84b1e90b856b5b0236f8b7405d099c46856018c742c62062566da"
+    }
+  ],
+  "release": "offline-kit-v1",
+  "source_release": "assets-2026-12-02",
+  "code_commit": "753506611085c0b6b21a0a8d71fac78d3a8fb971",
+  "plan_sha256": "0d9f6c994d7e6f726a07194dd91289f96d8bfc06db715950b74b468bc7795ce1",
+  "created_at": "2026-12-03T03:41:53Z",
+  "members": [
+    {
+      "path": "agentic-rl-offline-kit/README.txt",
+      "bytes": 1166,
+      "sha256": "fbbad4c6ec680b036076cf298e0ebb8d5380f1cb53ec3206241b4c78267baf33"
+    },
+    {
+      "path": "agentic-rl-offline-kit/prepare.py",
+      "bytes": 1936,
+      "sha256": "b30bae04a3a627b83fe900d44bc9743a2d20e2bba0b3a102f80ea733335d5871"
+    },
+    {
+      "path": "agentic-rl-offline-kit/source/project.bundle",
+      "bytes": 39523766,
+      "sha256": "b690a32deac22a7845e8905211d842aca98628d59d81e333e4a81514b15247d2"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/alfworld/json_2.1.3_tw-pddl.zip",
+      "bytes": 36507267,
+      "sha256": "5df77ea759f2211a4106082839ddbbb790f1ba4e7d097ed732cf453f72aa36cf"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/alfworld/json_2.1.1_json.zip",
+      "bytes": 72018818,
+      "sha256": "25171f16e20ad7b048c47275c45b0babf3aa1cbab29cec97387922350a9844bc"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/alfworld/json_2.1.1_pddl.zip",
+      "bytes": 34881784,
+      "sha256": "913942ebed06659ea0da2f8122512d98bc6add30d84961ca803132d8fbcad585"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/alfworld/mrcnn_alfred_objects_sep13_004.pth",
+      "bytes": 177877450,
+      "sha256": "a12d1789a76164a2735e372ff86b2f618813fd5ad673f420a30652652583f6b4"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/alfworld/pretrained_checkpoints.zip",
+      "bytes": 170871393,
+      "sha256": "59943b74bd41ba84fd69a4e69a13c30a633ac2b77b70fb368eaa16a0fb081c17"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/alfworld/seq2seq_data.zip",
+      "bytes": 2124844,
+      "sha256": "6f6159a668648443c29151053dd3ec05b51123a44f3f4ace019a5d699fe10b06"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/items_shuffle.json",
+      "bytes": 5479720229,
+      "sha256": "2ef591d65df3af89e972ab72468eb82cbf124d876552d9f3678667edd620a6c8"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/items_ins_v2.json",
+      "bytes": 186295270,
+      "sha256": "1d36af476bdb8f82a5da62bd8acdabe54cd8de2fa84010d37da5c4890feb447e"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/items_human_ins.json",
+      "bytes": 5137548,
+      "sha256": "cf78667548a71786e1d9049c24b802e48e1084ad4bb021cae56ce1f6d96954a3"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/items_shuffle_1000.json",
+      "bytes": 4467013,
+      "sha256": "30a4765c3a327af72d9a9a95a6b2486d516f0fa1d3ecd83681901ce82a21b269"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/items_ins_v2_1000.json",
+      "bytes": 147099,
+      "sha256": "f88a36314a397b53b3d9c3fa5878e5f7b26d35019a51ec83fbedeca61a948f6f"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/il_trajs_finalized_images.zip",
+      "bytes": 2079814,
+      "sha256": "346af5cf6b26cc218d5fe21058d0294c103022180510a3d999c34a37f84bc32f"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/spacy-sm/LICENSE",
+      "bytes": 1056,
+      "sha256": "3933c176979b68bc6d0bcc902c7d6c130f1d127f476f17ba5cdba8d99cfd0012"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/spacy-sm/LICENSES_SOURCES",
+      "bytes": 2347,
+      "sha256": "20d9dfacd215112251f15341edd1a47b1f98bf393a212f10f194ffdc7ee98a90"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/spacy-sm/README.md",
+      "bytes": 3648,
+      "sha256": "23caf4a06c2db12c5bd34a60cf28628bcf1baf3a89e2caad6af78c25070b9ab9"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/spacy-sm/en_core_web_sm-any-py3-none-any.whl",
+      "bytes": 12803381,
+      "sha256": "86cc141f63942d4b2c5fcee06630fd6f904788d2f0ab005cce45aadb8fb73889"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/spacy-lg/LICENSE",
+      "bytes": 1056,
+      "sha256": "3933c176979b68bc6d0bcc902c7d6c130f1d127f476f17ba5cdba8d99cfd0012"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/spacy-lg/LICENSES_SOURCES",
+      "bytes": 8847,
+      "sha256": "ea21333cecd2593c1fea842e9362bedf7b556abfb97cd08ce0650f2228b2eb58"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/spacy-lg/README.md",
+      "bytes": 3810,
+      "sha256": "d9cc86977f8e3cac6bdaf662b892a093d27c70e8b68ead2f38de2a9a4a93e73d"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/webshop/spacy-lg/en_core_web_lg-any-py3-none-any.whl",
+      "bytes": 587689537,
+      "sha256": "ab70aeb6172cde82508f7739f35ebc9918a3d07debeed637403c8f794ba3d3dc"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/.gitattributes",
+      "bytes": 2800,
+      "sha256": "aa56c71f628d99fcb3ab1275aee8e3f810ef22547aaa9c8e40c75ecf1e297125"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/2wikimultihopqa/dev.jsonl",
+      "bytes": 54682944,
+      "sha256": "b4d74d73d1cb3c0632c665a85e1e5060e3411968b807721618cfd2464fc905e3"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/2wikimultihopqa/train.jsonl",
+      "bytes": 59582879,
+      "sha256": "978d313681dbf7163232909cccc260660825d02f1e8769a093d763f1eef85ac3"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/README.md",
+      "bytes": 11310,
+      "sha256": "21e67b5749299326c2fbf7a016ba14eff2c895f7acd7a01885191936cf0dc5a2"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/bamboogle/test.jsonl",
+      "bytes": 17031,
+      "sha256": "c9703dae6bb1ceb9e2df77be45da28cb12aa040d2f471507890a461296968f3f"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/hotpotqa/dev.jsonl",
+      "bytes": 48191374,
+      "sha256": "434ec155867019396312f3d466ce3406c71fe8a2917f49f63bb646ec5ad2ff52"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/hotpotqa/train.jsonl",
+      "bytes": 569520788,
+      "sha256": "a81274abafa899ec0ee073102edbe6bb694a8a1174201b4e43e2bc6c98964d1a"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/musique/dev.jsonl",
+      "bytes": 5620439,
+      "sha256": "d1cc08bcc91b060ba67c1e12881789e1315fb9f85d46f03a3413dd5e0f2ed02c"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/musique/train.jsonl",
+      "bytes": 40062828,
+      "sha256": "f8a2f40e487f3c62460c6a9ddb122a0dfe5bd56dfe2bf5b0c96a51471b433a9d"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/nq/dev.jsonl",
+      "bytes": 1073443,
+      "sha256": "10d5ee25e813f3e2092247a5d2797793dd47ef5853959989cb34bf80a110d607"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/nq/test.jsonl",
+      "bytes": 487676,
+      "sha256": "843bebb083064abb6eb23751f2c8c187e5c448c23900b42ca92f91502a9b7488"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/nq/train.jsonl",
+      "bytes": 9960189,
+      "sha256": "572685d3f384d9c37479b1fb14232984c85ff13b58923c0c9442232bd5d5647b"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/popqa/test.jsonl",
+      "bytes": 8526089,
+      "sha256": "f976372fce3d7fe01b070357040391f10bd2710eeaa7c40d21c6574ffcad6cb8"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/triviaqa/dev.jsonl",
+      "bytes": 3714793,
+      "sha256": "3d787844fe0faed97ba4f75e0abd1d6f5c2d5231672f3c673d5e3a5d5b55fd15"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/triviaqa/test.jsonl",
+      "bytes": 4797585,
+      "sha256": "8f0891dece17a6a6472c87bf0e8c555c80673853d8dc7780be4d47158ec85290"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/qa/triviaqa/train.jsonl",
+      "bytes": 32952174,
+      "sha256": "5790963942305e78c6927fed8e6aa38e5a2bb9beb27b583ce811adb7faffa8e4"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/corpus/.gitattributes",
+      "bytes": 2461,
+      "sha256": "e7a120ab07b1bc5b486be249e9fc6c83d59448d0093e1dfebe95d1566d9cafc0"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/corpus/wiki-18.jsonl.gz",
+      "bytes": 5123307260,
+      "sha256": "7abd929223399cd63c52b499f289bf4f9039be1e9f8c43e1cb3938305b2317db"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-index/.gitattributes",
+      "bytes": 2549,
+      "sha256": "2a82947710cae43d189b6bee8a64fac97f0289f215ddaaccf4d32f175508311e"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-index/part_aa",
+      "bytes": 42949672960,
+      "sha256": "a8a6a246951da4bbc8771a223283ef61963882a32864d9044ec00abb90fc3023"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-index/part_ab",
+      "bytes": 21609402413,
+      "sha256": "b6d9bc943626fe7cb44de4c849e9379e7f272ab216c0552acbcf2390cc033c11"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/.gitattributes",
+      "bytes": 1477,
+      "sha256": "db7c0371f46f0840b8f25794c1e3321c9b5820a8cb6ba9694a46fc64b8fae5a6"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/1_Pooling/config.json",
+      "bytes": 200,
+      "sha256": "f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/README.md",
+      "bytes": 67561,
+      "sha256": "127d92b493963c5e7f74fcad5190546e19e404e5ff5b5c0c606dbcda57ca530e"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/config.json",
+      "bytes": 650,
+      "sha256": "01cc39aa39538a8179aa131c8a16adc03b506c92009f091502e4eb0c702f5f78"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/model.safetensors",
+      "bytes": 437955512,
+      "sha256": "d0d559c47d5f71b1d280b13b62a2657f3e3bc70c0786f9ab91a36545e6a8f693"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/modules.json",
+      "bytes": 387,
+      "sha256": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/pytorch_model.bin",
+      "bytes": 437997357,
+      "sha256": "5b119cd34c663c26fcd8bbe82e9873e9a16c6588b9817a4243947a6de478c273"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/sentence_bert_config.json",
+      "bytes": 57,
+      "sha256": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/special_tokens_map.json",
+      "bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/tokenizer.json",
+      "bytes": 711396,
+      "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/tokenizer_config.json",
+      "bytes": 314,
+      "sha256": "ae83fa6ca0333117ff12606020af925d648667ef70d92ff7f27d781ba0ca4544"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/search-qa/e5-model/vocab.txt",
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/runtime/python-3.10.20-linux-x64.tar.gz",
+      "bytes": 29794592,
+      "sha256": "fcfe28cf359a1767e2b2d6ac0575ba77d8e2e390d6f3128c9aa3bc1f06e7e5d6"
+    },
+    {
+      "path": "agentic-rl-offline-kit/assets/downloads/runtime/OpenJDK11U-jdk_x64_linux_hotspot_11.0.33.1_1.tar.gz",
+      "bytes": 195756795,
+      "sha256": "3119b6dd17543e8e61fd0186f9325414bf2601270bf1edf8a314b9a51c5fb89d"
+    },
+    {
+      "path": "agentic-rl-offline-kit/offline-bundles/wheelhouse-alfworld-ubuntu22-x86_64-cp310.bundle.json",
+      "bytes": 12953,
+      "sha256": "c51c658628882fd23c41dd6b3c983153a74c81a9057e97bc428681b4d200e19c"
+    },
+    {
+      "path": "agentic-rl-offline-kit/offline-bundles/wheelhouse-alfworld-ubuntu22-x86_64-cp310.tar.part-00001",
+      "bytes": 104570880,
+      "sha256": "fca0a34bca2519b6b2b2d549b16c39c6e7076f235fd7b37e8cb10f9f651daa77"
+    },
+    {
+      "path": "agentic-rl-offline-kit/offline-bundles/wheelhouse-retriever-ubuntu22-x86_64-cp310.bundle.json",
+      "bytes": 12647,
+      "sha256": "2f5f1bcf6e5588757b648021fc5cffbd643f38b6f58dd230562ed254a29bf11d"
+    },
+    {
+      "path": "agentic-rl-offline-kit/offline-bundles/wheelhouse-retriever-ubuntu22-x86_64-cp310.tar.part-00001",
+      "bytes": 344606720,
+      "sha256": "43175266bbc88809825d37d8847577093e9f0ad00ece05a73c8c07ae70f8af2e"
+    },
+    {
+      "path": "agentic-rl-offline-kit/offline-bundles/wheelhouse-webshop-ubuntu22-x86_64-cp310.bundle.json",
+      "bytes": 21560,
+      "sha256": "25c9abc4cfaa8787fdfab688695c7c64a9ea8f501916289eb51936cbdb71d0fe"
+    },
+    {
+      "path": "agentic-rl-offline-kit/offline-bundles/wheelhouse-webshop-ubuntu22-x86_64-cp310.tar.part-00001",
+      "bytes": 519557120,
+      "sha256": "e09d3d227e26c1f42cccbfb0e731faf9e3109276b8e538666c5c9d98a918aa74"
+    },
+    {
+      "path": "agentic-rl-offline-kit/extras-bundles/webshop-optional-upstream-extras.bundle.json",
+      "bytes": 1880,
+      "sha256": "06ecb58fd3e1087efc05d73202e6a5c2b05c21f3eac4f219ab6d3ee56461ae6c"
+    },
+    {
+      "path": "agentic-rl-offline-kit/extras-bundles/webshop-optional-upstream-extras.tar.part-00001",
+      "bytes": 1992294400,
+      "sha256": "31ba8d62837504779d2b90977d68e9578ea8d9193eb6dd3f8d41ad76b715c311"
+    },
+    {
+      "path": "agentic-rl-offline-kit/extras-bundles/webshop-optional-upstream-extras.tar.part-00002",
+      "bytes": 1992294400,
+      "sha256": "e61fad490fabc4f59370de4c02ea65776a4f8142a4e9d5ad66b5352f1553df1a"
+    },
+    {
+      "path": "agentic-rl-offline-kit/extras-bundles/webshop-optional-upstream-extras.tar.part-00003",
+      "bytes": 1992294400,
+      "sha256": "ccbf3f89f5b8f2541ae9676ea4a0a8079ed48190191e0820a0338368f9e9328c"
+    },
+    {
+      "path": "agentic-rl-offline-kit/extras-bundles/webshop-optional-upstream-extras.tar.part-00004",
+      "bytes": 1172910080,
+      "sha256": "2c167db4ac5b8983a1c58c909bc26db9f836eb2fccb99bbef4931b282aee3898"
+    }
+  ],
+  "audit_scope": "Every published volume and every original TAR member was streamed and SHA-256 checked",
+  "verified": true,
+  "archive_sha256": "7f28d9867d98d7634efab43b604b976c75440d0d1e97c3306d286b4f86095c88",
+  "members_verified": 69,
+  "archive_bytes": 86554910720,
+  "parts_verified": 44
+}

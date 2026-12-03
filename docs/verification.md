@@ -13,7 +13,8 @@
 | WebShop 索引构建 | 真实 1,000 商品的流式 id/contents 投影与执行固定上游代码的结果逐项一致；完整索引由提供的脚本在目标机生成 |
 | 额外资源 | 两份 ResNet 特征、两份旧 baseline 检查点全部收录，共 7,149,771,170 字节；50 条示例浏览日志原链接无法匿名获取，缺口已登记 |
 | 离线安装 | 三个环境使用打包 CPython 3.10/JDK 11，在禁止外网的独立网络命名空间内通过安装、pip check 与真实交互；Search-QA HTTP 测试仅启用本地 loopback |
-| 工具测试 | 10 项测试通过：真实 HTTP Range、两种分片恢复、损坏、覆盖/路径安全、流式 JSON 与原始 QA 评分等 |
+| 工具测试 | 15 项测试通过，另有真实 GitHub 39.5 MB 传输与 32 MiB 中断后续传 fixture；覆盖 HTTP Range、恢复、损坏、已有文件保护、TAR/PAX 大文件与原始 QA 评分 |
+| 统一离线总包 | 86,554,910,720 字节；44 卷发布后完整回读，69 个成员及各卷 SHA-256 全部通过，随后发布下载入口；原始总清单见 `manifests/unified-release.json`，完成证据见 `evidence/preparation/unified-published.json` |
 
 原始 JSON 位于 `evidence/preparation/` 和 `evidence/published-audit/`。公开执行版本、状态及链接位于 `evidence/preparation/actions-runs.json`，完整事实记录见 `experiments/preparation/record.md`。失败尝试保留，修正后的成功运行单独登记。
 

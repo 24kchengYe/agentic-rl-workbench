@@ -16,6 +16,15 @@ Search-QA 在本仓库指 Agentic RL 常用的 Search-R1 搜索问答设置。�
 
 ## 资源获取与检查
 
+推荐使用[统一离线总包](https://github.com/24kchengYe/agentic-rl-workbench/releases/tag/offline-kit-v1)：44 个分卷由下载器自动写成一个约 **86.55 GB** 的 TAR，包含源码、全部已登记数据/模型、Python/JDK、离线依赖和 WebShop 额外资源。支持断点续传，下载器只使用 Python 标准库。
+
+```bash
+curl -fL --retry 5 https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/download_kit.py -o download_kit.py
+python3 download_kit.py --output agentic-rl-offline-kit.tar
+```
+
+Windows PowerShell 使用 `curl.exe` 和 `python`；可通过 `--proxy http://127.0.0.1:2080` 指定本机代理。完整命令、解包和离线准备见[单文件总包说明](docs/single-archive.md)。原来的逐文件资源发布保留作为可追溯来源，也可以继续使用下列入口。
+
 ```bash
 git clone --config core.autocrlf=false --config core.eol=lf https://github.com/24kchengYe/agentic-rl-workbench.git
 cd agentic-rl-workbench

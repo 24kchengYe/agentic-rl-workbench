@@ -6,7 +6,23 @@ GitHub 保存一套顺序分卷和一份总清单。标准库 Python 下载器�
 
 发布完整性闸门：只有所有分卷上传成功，且发布后完整回读、逐个原始文件校验通过，才发布 `manifest.json` 和 `download_kit.py`。尚未通过时不将下载入口标为可用。
 
-发布完成后的入口位于本仓库 `offline-kit-v1` Release。下载器使用 Python 3.10+，无第三方 Python 依赖。可选 `--proxy http://127.0.0.1:2080` 使用准备机自己的 HTTP 代理。
+入口位于本仓库 [offline-kit-v1 Release](https://github.com/24kchengYe/agentic-rl-workbench/releases/tag/offline-kit-v1)。下载器使用 Python 3.10+，无第三方 Python 依赖。发布页保留 44 个数据分卷、一份总清单和一个下载器。
+
+wolf 的 PowerShell 示例（使用本机 2080 HTTP 代理）：
+
+```powershell
+curl.exe -fL --retry 5 --proxy http://127.0.0.1:2080 "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/download_kit.py" -o "$env:TEMP\download_agentic_kit_v1.py"
+python "$env:TEMP\download_agentic_kit_v1.py" --output "J:\agentic-rl-offline-kit.tar" --proxy http://127.0.0.1:2080
+```
+
+Linux/macOS 的联网准备机示例：
+
+```bash
+curl -fL --retry 5 https://github.com/24kchengYe/agentic-rl-workbench/releases/download/offline-kit-v1/download_kit.py -o download_kit.py
+python3 download_kit.py --output /data/agentic-rl-offline-kit.tar
+```
+
+有需要时加 `--proxy http://准备机代理地址:端口`。输出路径可自行修改。下载期间的 `.downloading` 文件在全部校验通过后改名为指定的 `.tar`。
 
 下载目标需要约 87 GB 空间；解包和环境准备另外需要空间。小型 `.resume.jsonl` 和 `.lock` 文件用于恢复与并发保护；中断后重复相同命令即可续传，已有不同输出不会被覆盖。
 

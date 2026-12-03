@@ -54,3 +54,12 @@ ALFWorld 在 train、valid_seen、valid_unseen 各 reset 并执行一次真实 `
 技术闸门新增五项：真实 HTTP Range 下载、任意分卷/源文件交界上的标准 TAR 解析、超过 8 GiB 索引的 PAX 大文件头、中断续传与已有用户文件保护、损坏分卷恢复。与既有十项测试合计十五项通过。另以实际 GitHub Release 的源 bundle 验证了首尾 Range 读取。
 
 冻结入口为 `scripts/build_unified_plan.py`，输出 `manifests/unified-plan.json`。各分卷独立按相同冻结布局生成，上传后须回读整个归档、核对全部原始文件及每个分卷的 SHA-256，才能发布总清单与下载器。客户端直接写一个 TAR 并维护只追加的续传日志，保留已有不同文件。
+
+冻结布局的原始文件守恒检查通过：55 个原始文件合计 78,396,752,127 字节，均保持原哈希；加入源码和原样嵌套依赖/额外资源包后，共 69 个 TAR 成员、86,554,910,720 字节，分为 44 卷。计划 SHA-256 为 `0d9f6c994d7e6f726a07194dd91289f96d8bfc06db715950b74b468bc7795ce1`。布局证据为 `evidence/preparation/unified-layout.json`。
+
+源码输入固定为 `753506611085c0b6b21a0a8d71fac78d3a8fb971`，Git bundle 已经独立 Windows 克隆并核验全部 843 个上游文件；发布执行代码为 `75b66b9cbab68a8aaa7f1249c72048820beb53de`，运行 [Actions 47029933192](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47029933192)。
+
+Windows 真实网络 fixture 通过：从本仓库公开 Release 获取 39,523,766 字节的实际源码 bundle，在已写入 32 MiB 后人为中断，重复调用后续传并通过整文件 SHA-256。此测试仅验证真实 GitHub 传输与恢复，不替代完整 87 GB 归档的发布后回读。初次 fixture 包装器在网络调用前因缺少脚本搜索路径终止，补充包装器路径后完成验证；生产下载器未因此改变。
+
+
+统一发布完成：程序状态 completed；证据结果 passed；主张资格 engineering artifact verification，Guide: no material change。公开执行成功后对完整 86,554,910,720 字节重新读取，69 个 TAR 成员与 44 个分卷的 SHA-256 全部通过，随后才发布总清单和下载器。整个归档 SHA-256 为 `7f28d9867d98d7634efab43b604b976c75440d0d1e97c3306d286b4f86095c88`。原始冻结布局证据保持不变；完成证据另存 `evidence/preparation/unified-published.json`，发布后的原始总清单逐字节保存在 `manifests/unified-release.json`。wolf 只执行了上文真实 39.5 MB 续传 fixture，未声称在 wolf 又下载了一遍整个归档。
