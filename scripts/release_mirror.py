@@ -191,6 +191,15 @@ def main():
         else:
             expanded_release.finalize(args.tag, args.output)
         return
+    from scripts import full_kit_release
+    if full_kit_release.handles(getattr(args, "tag", None)):
+        if args.command == "plan":
+            print(json.dumps({"index": full_kit_release.indices()}))
+        elif args.command == "mirror":
+            full_kit_release.mirror(args.index, args.tag)
+        else:
+            full_kit_release.finalize(args.tag, args.output)
+        return
     # Reuse the existing publishing workflow for a unified package. The event
     # input is available to the plan job before matrix jobs receive --tag.
     from scripts import unified_release

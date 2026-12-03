@@ -54,6 +54,45 @@ def plan_digest(plan):
     return hashlib.sha256(json.dumps(plan, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
 
 
+def segments_for_plan(plan, remote_checksums):
+    """Reuse existing verified objects; embed only deterministic TAR framing."""
+    parts, literal, literal_offset = [], bytearray(), 0
+    def flush():
+        if literal:
+            data = bytes(literal)
+            parts.append({'name': 'layout-' + str(len(parts)).zfill(5), 'offset': literal_offset,
+                          'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest(),
+                          'data': base64.b64encode(data).decode()})
+            literal.clear()
+    for span in plan['spans']:
+        if span['kind'] == 'literal':
+            if not literal:
+                literal_offset = span['offset']
+            decoded = base64.b64decode(span['data'], validate=True)
+            if len(decoded) != span['bytes']:
+                raise ValueError('Literal TAR span has a different size')
+            literal.extend(decoded)
+        else:
+            flush()
+            if span['source_offset'] != 0 or span['source_bytes'] != span['bytes']:
+                raise ValueError('Whole-object source checksums cannot validate a sliced span')
+            digest = remote_checksums.get(span['url'])
+            if not digest or len(digest) != 64:
+                raise ValueError('A published source object is missing its SHA-256')
+            parts.append({'name': 'source-' + str(len(parts)).zfill(5),
+                          'display_name': span['url'].rsplit('/', 1)[-1], 'url': span['url'],
+                          'offset': span['offset'], 'bytes': span['bytes'], 'sha256': digest})
+    flush()
+    offset = 0
+    for part in parts:
+        if part['offset'] != offset:
+            raise ValueError('TAR framing leaves a gap or overlap')
+        offset += part['bytes']
+    if offset != plan['archive_bytes']:
+        raise ValueError('TAR framing is incomplete')
+    return parts
+
+
 def windows(plan, start, length, block_bytes):
     end, position = start + length, start
     if start < 0 or length < 0 or end > plan["archive_bytes"]:
@@ -102,8 +141,11 @@ class VerifiedVolumeReader(io.RawIOBase):
         for part in parts:
             if part["offset"] != offset:
                 raise ValueError("Volume coverage has a gap or overlap")
-            spans.append({"kind": "remote", "offset": offset, "bytes": part["bytes"], "url": part["url"],
-                          "source_offset": 0, "source_bytes": part["bytes"]})
+            if 'data' in part:
+                spans.append({'kind': 'literal', 'offset': offset, 'bytes': part['bytes'], 'data': part['data']})
+            else:
+                spans.append({"kind": "remote", "offset": offset, "bytes": part["bytes"], "url": part["url"],
+                              "source_offset": part.get('source_offset', 0), "source_bytes": part.get('source_bytes', part['bytes'])})
             offset += part["bytes"]
         self.total = offset
         self.blocks = iter(iter_window({"spans": spans, "archive_bytes": offset}, 0, offset,
@@ -141,6 +183,7 @@ class VerifiedVolumeReader(io.RawIOBase):
 
 def audit_archive(plan, parts, transport, workers=4, block_bytes=32 * 1024 * 1024):
     expected, seen = {m["path"]: m for m in plan["members"]}, set()
+    image_archives = image_files = image_receipts = unavailable_records = 0
     raw = VerifiedVolumeReader(parts, transport, workers, block_bytes)
     with io.BufferedReader(raw, 4 * 1024 * 1024) as reader:
         with tarfile.open(fileobj=reader, mode="r|", bufsize=4 * 1024 * 1024) as archive:
@@ -152,8 +195,16 @@ def audit_archive(plan, parts, transport, workers=4, block_bytes=32 * 1024 * 102
                     raise ValueError("TAR member size mismatch")
                 digest = hashlib.sha256()
                 with archive.extractfile(member) as source:
-                    for block in iter(lambda: source.read(4 * 1024 * 1024), b""):
-                        digest.update(block)
+                    if reference.get('kind') == 'image_archive':
+                        from .image_archive import audit_image_tar
+                        nested = audit_image_tar(source, digest)
+                        image_archives += 1
+                        image_files += nested['downloaded']
+                        image_receipts += nested['records']
+                        unavailable_records += nested['unavailable']
+                    else:
+                        for block in iter(lambda: source.read(4 * 1024 * 1024), b""):
+                            digest.update(block)
                 if digest.hexdigest() != reference["sha256"]:
                     raise ValueError("Original file checksum mismatch: " + member.name)
                 seen.add(member.name)
@@ -164,4 +215,6 @@ def audit_archive(plan, parts, transport, workers=4, block_bytes=32 * 1024 * 102
             raise ValueError("The published archive is incomplete")
         digest = raw.archive_digest.hexdigest()
     return {"verified": True, "archive_sha256": digest, "members_verified": len(seen),
-            "archive_bytes": plan["archive_bytes"], "parts_verified": len(parts)}
+            "archive_bytes": plan["archive_bytes"], "parts_verified": len(parts),
+            'image_archives_verified': image_archives, 'image_files_verified': image_files,
+            'image_receipts_verified': image_receipts, 'image_unavailable_records': unavailable_records}

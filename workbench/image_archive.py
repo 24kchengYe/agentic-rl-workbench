@@ -12,6 +12,7 @@ import threading
 import time
 from urllib.parse import urljoin, urlsplit
 import xml.etree.ElementTree as ET
+from .core import safe_path
 
 
 class ImageFetcher:
@@ -207,6 +208,7 @@ def audit_image_tar(source, parent_digest=None):
             for member in archive:
                 if not member.isfile():
                     raise ValueError('Nonregular member in image archive')
+                safe_path('.', member.name)
                 with archive.extractfile(member) as item:
                     if member.name == '.image-receipts.jsonl.gz':
                         if records is not None:

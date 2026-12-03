@@ -1,0 +1,871 @@
+{
+  "format": "virtual-tar-v1",
+  "archive_bytes": 42496000,
+  "part_bytes": 1992294400,
+  "members": [
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/README.txt",
+      "bytes": 941,
+      "sha256": "af24923a05e151461287c3a3d3be9b13724777a902025635b0c031a3dbbc802f",
+      "mode": 420,
+      "data": "QWdlbnRpYyBSTCBmdWxsIG9mZmxpbmUgbGlicmFyeTogQUxGV29ybGQsIFNlYXJjaC1RQSAoU2VhcmNoLVIxKSwgV2ViU2hvcAoKVGhpcyBpcyB0aGUgb3B0aW9uYWwgZnVsbCByZXNlYXJjaCBsaWJyYXJ5LCBpbmNsdWRpbmcgbGFyZ2Ugb3JpZ2luYWwvdmlzdWFsIHJlc291cmNlcy4KTm9ybWFsIHRleHQgQWdlbnRpYyBSTCBleHBlcmltZW50cyBkbyBub3QgcmVxdWlyZSBhbGwgdGhlc2UgZmlsZXMgb3IgYWxsIHByb2R1Y3QgaW1hZ2VzLgpWZXJzaW9ucywgc291cmNlIFVSTHMsIGxpY2Vuc2VzIGFuZCB0ZXJtaW5hbCBpbWFnZSBvdXRjb21lcyByZW1haW4gZXhwbGljaXQuCgpBZnRlciBleHRyYWN0aW5nIHRoaXMgVEFSLCBydW46IHB5dGhvbiBwcmVwYXJlLnB5Ck9uIFVidW50dSAyMi4wNCB4ODZfNjQ6IHB5dGhvbiBwcmVwYXJlLnB5IC0taW5zdGFsbC1lbnZpcm9ubWVudHMKTm8gSW50ZXJuZXQgYWNjZXNzIGlzIHVzZWQgYnkgcHJlcGFyZS5weS4gVGhlIHRocmVlIHN1cHBsaWVkIGVudmlyb25tZW50cyB0YXJnZXQKdGV4dCBpbnRlcmFjdGlvbi4gRm9sbG93IGFnZW50aWMtcmwtd29ya2JlbmNoL2RvY3Mvb2ZmbGluZS5tZCBmb3IgbWF0ZXJpYWxpemF0aW9uLgpTZWUgZG9jcy9mdWxsLWxpYnJhcnkubWQgZm9yIG9wdGlvbmFsIG9yaWdpbmFsIFFBLCA3LVppcCwgc2ltdWxhdG9yIGFuZCBpbWFnZSBhc3NldHMuCkltYWdlIFRBUnMgY29udGFpbiBvcmlnaW5hbCBieXRlcyBhbmQgY29tcHJlc3NlZCBwZXItVVJMIHJlY2VpcHRzOyByYXcgSFRNTC9pbWFnZXMKYW5kIHVuZGVybHlpbmcgV2lraXBlZGlhL3Byb2R1Y3QgY29udGVudCByZXRhaW4gdGhlaXIgb3JpZ2luYWwgcmlnaHRzLgpTZWUgbWV0YWRhdGEvZXhwYW5kZWQtZXhjbHVzaW9ucy12Mi5qc29uIGZvciBpbmFjY2Vzc2libGUgb3JpZ2luYWxzIGFuZCB2ZXJzaW9uIGRpZmZlcmVuY2VzLgo="
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/prepare.py",
+      "bytes": 1936,
+      "sha256": "b30bae04a3a627b83fe900d44bc9743a2d20e2bba0b3a102f80ea733335d5871",
+      "mode": 493,
+      "data": "IiIiUnVuIGFmdGVyIGV4dHJhY3RpbmcgdGhlIHVuaWZpZWQgYXJjaGl2ZTsgYWxsIG9wZXJhdGlvbnMgYXJlIG9mZmxpbmUuIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKQ09ERV9DT01NSVQgPSAiNzUzNTA2NjExMDg1YzBiNmIyMWEwYThkNzFmYWM3OGQzYThmYjk3MSIKCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IlByZXBhcmUgdGhlIGV4dHJhY3RlZCBvZmZsaW5lIGJlbmNobWFyayBraXQiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1pbnN0YWxsLWVudmlyb25tZW50cyIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgcm9vdCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQKICAgIHJlcG8gPSByb290IC8gImFnZW50aWMtcmwtd29ya2JlbmNoIgogICAgaWYgbm90IHJlcG8uZXhpc3RzKCk6CiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWyJnaXQiLCAiY2xvbmUiLCAiLS1jb25maWciLCAiY29yZS5hdXRvY3JsZj1mYWxzZSIsICItLWNvbmZpZyIsICJjb3JlLmVvbD1sZiIsCiAgICAgICAgICAgICAgICAgICAgICAgICItLWJyYW5jaCIsICJtYWluIiwgc3RyKHJvb3QgLyAic291cmNlL3Byb2plY3QuYnVuZGxlIiksIHN0cihyZXBvKV0sIGNoZWNrPVRydWUpCiAgICBjb21taXQgPSBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbImdpdCIsICJyZXYtcGFyc2UiLCAiSEVBRCJdLCBjd2Q9cmVwbywgdGV4dD1UcnVlKS5zdHJpcCgpCiAgICBpZiBjb21taXQgIT0gQ09ERV9DT01NSVQ6CiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCJBbiBleGlzdGluZyBjb2RlIGNoZWNrb3V0IGRpZmZlcnM7IGl0IGhhcyBiZWVuIHByZXNlcnZlZCIpCiAgICBzeXMucGF0aC5pbnNlcnQoMCwgc3RyKHJlcG8pKQogICAgZnJvbSB3b3JrYmVuY2guYnVuZGxlIGltcG9ydCB1bnBhY2sKICAgIGZvciBtYW5pZmVzdCBpbiBzb3J0ZWQoKHJvb3QgLyAib2ZmbGluZS1idW5kbGVzIikuZ2xvYigiKi5idW5kbGUuanNvbiIpKToKICAgICAgICB1bnBhY2sobWFuaWZlc3QsIHJvb3QgLyAiYXNzZXRzL29mZmxpbmUiKQogICAgZm9yIG1hbmlmZXN0IGluIHNvcnRlZCgocm9vdCAvICJleHRyYXMtYnVuZGxlcyIpLmdsb2IoIiouYnVuZGxlLmpzb24iKSk6CiAgICAgICAgdW5wYWNrKG1hbmlmZXN0LCByb290IC8gImFzc2V0cyIpCiAgICBpZiBhcmdzLmluc3RhbGxfZW52aXJvbm1lbnRzOgogICAgICAgIGlmIG5vdCBzeXMucGxhdGZvcm0uc3RhcnRzd2l0aCgibGludXgiKToKICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCJUaGUgc3VwcGxpZWQgcnVudGltZSBlbnZpcm9ubWVudHMgdGFyZ2V0IFVidW50dSAyMi4wNCB4ODZfNjQiKQogICAgICAgIGZvciBlbnZpcm9ubWVudCBpbiAoImFsZndvcmxkIiwgIndlYnNob3AiLCAicmV0cmlldmVyIik6CiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFsiYmFzaCIsIHN0cihyZXBvIC8gInNjcmlwdHMvaW5zdGFsbF9saW51eF9vZmZsaW5lLnNoIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHIocm9vdCAvICJhc3NldHMiKSwgZW52aXJvbm1lbnRdLCBjaGVjaz1UcnVlKQogICAgcHJpbnQoIk9mZmxpbmUgY29kZSBhbmQgYXNzZXRzIHByZXBhcmVkLiIpCiAgICBwcmludCgiQ29kZTogIiArIHN0cihyZXBvKSkKICAgIHByaW50KCJBc3NldHM6ICIgKyBzdHIocm9vdCAvICJhc3NldHMiKSkKICAgIHByaW50KCJOZXh0OiBmb2xsb3cgYWdlbnRpYy1ybC13b3JrYmVuY2gvZG9jcy9vZmZsaW5lLm1kIGZvciBtYXRlcmlhbGl6YXRpb24gYW5kIGZ1bGwgaW5kZXhpbmcuIikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg=="
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/source/project.bundle",
+      "bytes": 39523766,
+      "sha256": "b690a32deac22a7845e8905211d842aca98628d59d81e333e4a81514b15247d2",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/kit-code-v1/agentic-rl-workbench-kit-v1.bundle",
+          "bytes": 39523766
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/webshop/items_ins_v2_1000.json",
+      "bytes": 147099,
+      "sha256": "f88a36314a397b53b3d9c3fa5878e5f7b26d35019a51ec83fbedeca61a948f6f",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-attributes-1000.part0000",
+          "bytes": 147099
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/webshop/spacy-sm/LICENSE",
+      "bytes": 1056,
+      "sha256": "3933c176979b68bc6d0bcc902c7d6c130f1d127f476f17ba5cdba8d99cfd0012",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-sm-LICENSE.part0000",
+          "bytes": 1056
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/webshop/spacy-sm/LICENSES_SOURCES",
+      "bytes": 2347,
+      "sha256": "20d9dfacd215112251f15341edd1a47b1f98bf393a212f10f194ffdc7ee98a90",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-sm-LICENSES_SOURCES.part0000",
+          "bytes": 2347
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/webshop/spacy-sm/README.md",
+      "bytes": 3648,
+      "sha256": "23caf4a06c2db12c5bd34a60cf28628bcf1baf3a89e2caad6af78c25070b9ab9",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-sm-README.md.part0000",
+          "bytes": 3648
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/webshop/spacy-lg/LICENSE",
+      "bytes": 1056,
+      "sha256": "3933c176979b68bc6d0bcc902c7d6c130f1d127f476f17ba5cdba8d99cfd0012",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-lg-LICENSE.part0000",
+          "bytes": 1056
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/webshop/spacy-lg/LICENSES_SOURCES",
+      "bytes": 8847,
+      "sha256": "ea21333cecd2593c1fea842e9362bedf7b556abfb97cd08ce0650f2228b2eb58",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-lg-LICENSES_SOURCES.part0000",
+          "bytes": 8847
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/webshop/spacy-lg/README.md",
+      "bytes": 3810,
+      "sha256": "d9cc86977f8e3cac6bdaf662b892a093d27c70e8b68ead2f38de2a9a4a93e73d",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-lg-README.md.part0000",
+          "bytes": 3810
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/qa/.gitattributes",
+      "bytes": 2800,
+      "sha256": "aa56c71f628d99fcb3ab1275aee8e3f810ef22547aaa9c8e40c75ecf1e297125",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-.gitattributes.part0000",
+          "bytes": 2800
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/qa/README.md",
+      "bytes": 11310,
+      "sha256": "21e67b5749299326c2fbf7a016ba14eff2c895f7acd7a01885191936cf0dc5a2",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-README.md.part0000",
+          "bytes": 11310
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/qa/bamboogle/test.jsonl",
+      "bytes": 17031,
+      "sha256": "c9703dae6bb1ceb9e2df77be45da28cb12aa040d2f471507890a461296968f3f",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-bamboogle--test.jsonl.part0000",
+          "bytes": 17031
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/qa/nq/test.jsonl",
+      "bytes": 487676,
+      "sha256": "843bebb083064abb6eb23751f2c8c187e5c448c23900b42ca92f91502a9b7488",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-nq--test.jsonl.part0000",
+          "bytes": 487676
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/corpus/.gitattributes",
+      "bytes": 2461,
+      "sha256": "e7a120ab07b1bc5b486be249e9fc6c83d59448d0093e1dfebe95d1566d9cafc0",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-corpus-.gitattributes.part0000",
+          "bytes": 2461
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-index/.gitattributes",
+      "bytes": 2549,
+      "sha256": "2a82947710cae43d189b6bee8a64fac97f0289f215ddaaccf4d32f175508311e",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-index-.gitattributes.part0000",
+          "bytes": 2549
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-model/.gitattributes",
+      "bytes": 1477,
+      "sha256": "db7c0371f46f0840b8f25794c1e3321c9b5820a8cb6ba9694a46fc64b8fae5a6",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-.gitattributes.part0000",
+          "bytes": 1477
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-model/1_Pooling/config.json",
+      "bytes": 200,
+      "sha256": "f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-1_Pooling--config.json.part0000",
+          "bytes": 200
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-model/README.md",
+      "bytes": 67561,
+      "sha256": "127d92b493963c5e7f74fcad5190546e19e404e5ff5b5c0c606dbcda57ca530e",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-README.md.part0000",
+          "bytes": 67561
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-model/config.json",
+      "bytes": 650,
+      "sha256": "01cc39aa39538a8179aa131c8a16adc03b506c92009f091502e4eb0c702f5f78",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-config.json.part0000",
+          "bytes": 650
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-model/modules.json",
+      "bytes": 387,
+      "sha256": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-modules.json.part0000",
+          "bytes": 387
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-model/sentence_bert_config.json",
+      "bytes": 57,
+      "sha256": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-sentence_bert_config.json.part0000",
+          "bytes": 57
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-model/special_tokens_map.json",
+      "bytes": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-special_tokens_map.json.part0000",
+          "bytes": 125
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-model/tokenizer_config.json",
+      "bytes": 314,
+      "sha256": "ae83fa6ca0333117ff12606020af925d648667ef70d92ff7f27d781ba0ca4544",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-tokenizer_config.json.part0000",
+          "bytes": 314
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/search-qa/e5-model/vocab.txt",
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-vocab.txt.part0000",
+          "bytes": 231508
+        }
+      ]
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/assets/downloads/webshop/images/archives/webshop-images-batch-00000-a0-p000.tar",
+      "bytes": 1945600,
+      "sha256": "bfe524c0b4bbcfe5899cd6edab92bbd7fd16a821ac988e3062a8caeadfdf0719",
+      "sources": [
+        {
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/webshop-images-fixture-v2-000/webshop-images-batch-00000-a0-p000.tar",
+          "bytes": 1945600
+        }
+      ],
+      "kind": "image_archive"
+    },
+    {
+      "path": "agentic-rl-offline-kit-v2-fixture/metadata/webshop-image-acquisition-v2-fixture.json",
+      "bytes": 1778,
+      "sha256": "f038b94d4a10f1da6d583104ba40f17a03de5ed801302e400ba38526f830e958",
+      "mode": 420,
+      "data": "ewogICJzY2hlbWFfdmVyc2lvbiI6IDEsCiAgImZvcm1hdCI6ICJ3ZWJzaG9wLWltYWdlLWFyY2hpdmVzLXYxIiwKICAiY29tcGxldGVfaW5wdXRfYWNjb3VudGluZyI6IHRydWUsCiAgImRpYWdub3N0aWNfZml4dHVyZSI6IHRydWUsCiAgInBsYW5fc2hhMjU2IjogIjBmNmZjNjdlNmQxNTA5NjBlMjBhZjExOWJkYWI1OTg4MmE2NjJkYTkyYWNmMmVhNjI1ZmZiNjdlZmVmZTIxNGIiLAogICJzb3VyY2VfY2F0YWxvZ19zaGEyNTYiOiAiMmVmNTkxZDY1ZGYzYWY4OWU5NzJhYjcyNDY4ZWI4MmNiZjEyNGQ4NzY1NTJkOWYzNjc4NjY3ZWRkNjIwYTZjOCIsCiAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMi0wM1QxMDoyMDowNVoiLAogICJpbnB1dF91cmxzIjogNjQsCiAgImRvd25sb2FkZWQiOiA2NCwKICAidXNhYmxlX2ltYWdlcyI6IDY0LAogICJzdGF0dXNlcyI6IHsKICAgICJkb3dubG9hZGVkIjogNjQKICB9LAogICJodHRwX2ZhaWx1cmVzIjoge30sCiAgImJhdGNoZXMiOiBbCiAgICB7CiAgICAgICJiYXRjaCI6IDAsCiAgICAgICJpbnB1dF9zaGEyNTYiOiAiM2M5YjUwZWM5ZmQ0YWY3ZmY4NDBiYTAxMzM5YWIxNTQ0MTY5ZDVkMGQ5MzI0NmFmNjVkOWM2NTViMjhlZDVjYiIsCiAgICAgICJpbnB1dF91cmxzIjogNjQsCiAgICAgICJ0ZXJtaW5hbF91cmxzIjogNjQsCiAgICAgICJpbnB1dF9rZXlfc2hhMjU2IjogIjQ4ODkwMjUwMzFiNWUxYWQ0ODhlODkyMTY2YzI1Y2U1MjhlY2E3Y2IzYWYxZGZjNzEzNjA1OTY0NDc5NTkwZDUiLAogICAgICAidGVybWluYWxfa2V5X3NoYTI1NiI6ICI0ODg5MDI1MDMxYjVlMWFkNDg4ZTg5MjE2NmMyNWNlNTI4ZWNhN2NiM2FmMWRmYzcxMzYwNTk2NDQ3OTU5MGQ1IiwKICAgICAgImRvd25sb2FkZWQiOiA2NCwKICAgICAgInVzYWJsZV9pbWFnZXMiOiA2NCwKICAgICAgInN0YXR1c2VzIjogewogICAgICAgICJkb3dubG9hZGVkIjogNjQKICAgICAgfSwKICAgICAgImh0dHBfZmFpbHVyZXMiOiB7fSwKICAgICAgImRvd25sb2FkZWRfaW1hZ2VfYnl0ZXMiOiAxODc5NjkzLAogICAgICAicGFydHMiOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAid2Vic2hvcC1pbWFnZXMtYmF0Y2gtMDAwMDAtYTAtcDAwMC50YXIiLAogICAgICAgICAgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vMjRrY2hlbmdZZS9hZ2VudGljLXJsLXdvcmtiZW5jaC9yZWxlYXNlcy9kb3dubG9hZC93ZWJzaG9wLWltYWdlcy1maXh0dXJlLXYyLTAwMC93ZWJzaG9wLWltYWdlcy1iYXRjaC0wMDAwMC1hMC1wMDAwLnRhciIsCiAgICAgICAgICAiYnl0ZXMiOiAxOTQ1NjAwLAogICAgICAgICAgInNoYTI1NiI6ICJiZmU1MjRjMGI0YmJjZmU1ODk5Y2Q2ZWRhYjkyYmJkN2ZkMTZhODIxYWM5ODhlMzA2MmE4Y2FlYWRmZGYwNzE5IiwKICAgICAgICAgICJsYWJlbCI6ICJpbWFnZS12MTtpbnB1dD0zYzliNTBlYzlmZDRhZjdmZjg0MGJhMDEzMzlhYjE1NDQxNjlkNWQwZDkzMjQ2YWY2NWQ5YzY1NWIyOGVkNWNiO2JhdGNoPTA7YT0wO3A9MDttZXRhPTE5MjgxOTI6NzMxNztycz05NWVhYWIzMzcwZGJiMmYzYWU4NGJiZTJiYWNiNDMyZDIwZGYxZDQ0ZTE0MjlkNGNlOWMzOGI1YmUwZTQzM2YzIgogICAgICAgIH0KICAgICAgXQogICAgfQogIF0sCiAgImltYWdlX2J5dGVzIjogMTg3OTY5MywKICAicG9zdF9wdWJsaWNhdGlvbl9ieXRlX2F1ZGl0IjogIlBlbmRpbmcgd2hvbGUta2l0IHJlYWRiYWNrOyB0aGlzIGluZGV4IGZpcnN0IHZlcmlmaWVzIHNvdXJjZSBhY2NvdW50aW5nIGFuZCBzZXJ2ZXIgYXNzZXQgZGlnZXN0cyIKfQo="
+    }
+  ],
+  "spans": [
+    {
+      "offset": 0,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL1JFQURNRS50eHQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAxNjU1ADAwMDAwMDAwMDAwADAxNTcxNQAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 512,
+      "bytes": 941,
+      "kind": "literal",
+      "data": "QWdlbnRpYyBSTCBmdWxsIG9mZmxpbmUgbGlicmFyeTogQUxGV29ybGQsIFNlYXJjaC1RQSAoU2VhcmNoLVIxKSwgV2ViU2hvcAoKVGhpcyBpcyB0aGUgb3B0aW9uYWwgZnVsbCByZXNlYXJjaCBsaWJyYXJ5LCBpbmNsdWRpbmcgbGFyZ2Ugb3JpZ2luYWwvdmlzdWFsIHJlc291cmNlcy4KTm9ybWFsIHRleHQgQWdlbnRpYyBSTCBleHBlcmltZW50cyBkbyBub3QgcmVxdWlyZSBhbGwgdGhlc2UgZmlsZXMgb3IgYWxsIHByb2R1Y3QgaW1hZ2VzLgpWZXJzaW9ucywgc291cmNlIFVSTHMsIGxpY2Vuc2VzIGFuZCB0ZXJtaW5hbCBpbWFnZSBvdXRjb21lcyByZW1haW4gZXhwbGljaXQuCgpBZnRlciBleHRyYWN0aW5nIHRoaXMgVEFSLCBydW46IHB5dGhvbiBwcmVwYXJlLnB5Ck9uIFVidW50dSAyMi4wNCB4ODZfNjQ6IHB5dGhvbiBwcmVwYXJlLnB5IC0taW5zdGFsbC1lbnZpcm9ubWVudHMKTm8gSW50ZXJuZXQgYWNjZXNzIGlzIHVzZWQgYnkgcHJlcGFyZS5weS4gVGhlIHRocmVlIHN1cHBsaWVkIGVudmlyb25tZW50cyB0YXJnZXQKdGV4dCBpbnRlcmFjdGlvbi4gRm9sbG93IGFnZW50aWMtcmwtd29ya2JlbmNoL2RvY3Mvb2ZmbGluZS5tZCBmb3IgbWF0ZXJpYWxpemF0aW9uLgpTZWUgZG9jcy9mdWxsLWxpYnJhcnkubWQgZm9yIG9wdGlvbmFsIG9yaWdpbmFsIFFBLCA3LVppcCwgc2ltdWxhdG9yIGFuZCBpbWFnZSBhc3NldHMuCkltYWdlIFRBUnMgY29udGFpbiBvcmlnaW5hbCBieXRlcyBhbmQgY29tcHJlc3NlZCBwZXItVVJMIHJlY2VpcHRzOyByYXcgSFRNTC9pbWFnZXMKYW5kIHVuZGVybHlpbmcgV2lraXBlZGlhL3Byb2R1Y3QgY29udGVudCByZXRhaW4gdGhlaXIgb3JpZ2luYWwgcmlnaHRzLgpTZWUgbWV0YWRhdGEvZXhwYW5kZWQtZXhjbHVzaW9ucy12Mi5qc29uIGZvciBpbmFjY2Vzc2libGUgb3JpZ2luYWxzIGFuZCB2ZXJzaW9uIGRpZmZlcmVuY2VzLgo="
+    },
+    {
+      "offset": 1453,
+      "bytes": 83,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 1536,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL3ByZXBhcmUucHkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA3NTUAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAzNjIwADAwMDAwMDAwMDAwADAxNjIyNAAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 2048,
+      "bytes": 1936,
+      "kind": "literal",
+      "data": "IiIiUnVuIGFmdGVyIGV4dHJhY3RpbmcgdGhlIHVuaWZpZWQgYXJjaGl2ZTsgYWxsIG9wZXJhdGlvbnMgYXJlIG9mZmxpbmUuIiIiCmltcG9ydCBhcmdwYXJzZQppbXBvcnQgc3VicHJvY2VzcwppbXBvcnQgc3lzCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKQ09ERV9DT01NSVQgPSAiNzUzNTA2NjExMDg1YzBiNmIyMWEwYThkNzFmYWM3OGQzYThmYjk3MSIKCgpkZWYgbWFpbigpOgogICAgcGFyc2VyID0gYXJncGFyc2UuQXJndW1lbnRQYXJzZXIoZGVzY3JpcHRpb249IlByZXBhcmUgdGhlIGV4dHJhY3RlZCBvZmZsaW5lIGJlbmNobWFyayBraXQiKQogICAgcGFyc2VyLmFkZF9hcmd1bWVudCgiLS1pbnN0YWxsLWVudmlyb25tZW50cyIsIGFjdGlvbj0ic3RvcmVfdHJ1ZSIpCiAgICBhcmdzID0gcGFyc2VyLnBhcnNlX2FyZ3MoKQogICAgcm9vdCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQKICAgIHJlcG8gPSByb290IC8gImFnZW50aWMtcmwtd29ya2JlbmNoIgogICAgaWYgbm90IHJlcG8uZXhpc3RzKCk6CiAgICAgICAgc3VicHJvY2Vzcy5ydW4oWyJnaXQiLCAiY2xvbmUiLCAiLS1jb25maWciLCAiY29yZS5hdXRvY3JsZj1mYWxzZSIsICItLWNvbmZpZyIsICJjb3JlLmVvbD1sZiIsCiAgICAgICAgICAgICAgICAgICAgICAgICItLWJyYW5jaCIsICJtYWluIiwgc3RyKHJvb3QgLyAic291cmNlL3Byb2plY3QuYnVuZGxlIiksIHN0cihyZXBvKV0sIGNoZWNrPVRydWUpCiAgICBjb21taXQgPSBzdWJwcm9jZXNzLmNoZWNrX291dHB1dChbImdpdCIsICJyZXYtcGFyc2UiLCAiSEVBRCJdLCBjd2Q9cmVwbywgdGV4dD1UcnVlKS5zdHJpcCgpCiAgICBpZiBjb21taXQgIT0gQ09ERV9DT01NSVQ6CiAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCJBbiBleGlzdGluZyBjb2RlIGNoZWNrb3V0IGRpZmZlcnM7IGl0IGhhcyBiZWVuIHByZXNlcnZlZCIpCiAgICBzeXMucGF0aC5pbnNlcnQoMCwgc3RyKHJlcG8pKQogICAgZnJvbSB3b3JrYmVuY2guYnVuZGxlIGltcG9ydCB1bnBhY2sKICAgIGZvciBtYW5pZmVzdCBpbiBzb3J0ZWQoKHJvb3QgLyAib2ZmbGluZS1idW5kbGVzIikuZ2xvYigiKi5idW5kbGUuanNvbiIpKToKICAgICAgICB1bnBhY2sobWFuaWZlc3QsIHJvb3QgLyAiYXNzZXRzL29mZmxpbmUiKQogICAgZm9yIG1hbmlmZXN0IGluIHNvcnRlZCgocm9vdCAvICJleHRyYXMtYnVuZGxlcyIpLmdsb2IoIiouYnVuZGxlLmpzb24iKSk6CiAgICAgICAgdW5wYWNrKG1hbmlmZXN0LCByb290IC8gImFzc2V0cyIpCiAgICBpZiBhcmdzLmluc3RhbGxfZW52aXJvbm1lbnRzOgogICAgICAgIGlmIG5vdCBzeXMucGxhdGZvcm0uc3RhcnRzd2l0aCgibGludXgiKToKICAgICAgICAgICAgcmFpc2UgUnVudGltZUVycm9yKCJUaGUgc3VwcGxpZWQgcnVudGltZSBlbnZpcm9ubWVudHMgdGFyZ2V0IFVidW50dSAyMi4wNCB4ODZfNjQiKQogICAgICAgIGZvciBlbnZpcm9ubWVudCBpbiAoImFsZndvcmxkIiwgIndlYnNob3AiLCAicmV0cmlldmVyIik6CiAgICAgICAgICAgIHN1YnByb2Nlc3MucnVuKFsiYmFzaCIsIHN0cihyZXBvIC8gInNjcmlwdHMvaW5zdGFsbF9saW51eF9vZmZsaW5lLnNoIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHIocm9vdCAvICJhc3NldHMiKSwgZW52aXJvbm1lbnRdLCBjaGVjaz1UcnVlKQogICAgcHJpbnQoIk9mZmxpbmUgY29kZSBhbmQgYXNzZXRzIHByZXBhcmVkLiIpCiAgICBwcmludCgiQ29kZTogIiArIHN0cihyZXBvKSkKICAgIHByaW50KCJBc3NldHM6ICIgKyBzdHIocm9vdCAvICJhc3NldHMiKSkKICAgIHByaW50KCJOZXh0OiBmb2xsb3cgYWdlbnRpYy1ybC13b3JrYmVuY2gvZG9jcy9vZmZsaW5lLm1kIGZvciBtYXRlcmlhbGl6YXRpb24gYW5kIGZ1bGwgaW5kZXhpbmcuIikKCgppZiBfX25hbWVfXyA9PSAiX19tYWluX18iOgogICAgbWFpbigpCg=="
+    },
+    {
+      "offset": 3984,
+      "bytes": 112,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "offset": 4096,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL3NvdXJjZS9wcm9qZWN0LmJ1bmRsZQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMjI2NjEyNjY2ADAwMDAwMDAwMDAwADAyMDQwNAAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 4608,
+      "bytes": 39523766,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/kit-code-v1/agentic-rl-workbench-kit-v1.bundle",
+      "source_offset": 0,
+      "source_bytes": 39523766
+    },
+    {
+      "offset": 39528374,
+      "bytes": 74,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39528448,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvd2Vic2hvcC9pdGVtc19pbnNfdjJfMTAwMC5qc29uAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwNDM3MjMzADAwMDAwMDAwMDAwADAyNTEyMwAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39528960,
+      "bytes": 147099,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-attributes-1000.part0000",
+      "source_offset": 0,
+      "source_bytes": 147099
+    },
+    {
+      "offset": 39676059,
+      "bytes": 357,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 39676416,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvd2Vic2hvcC9zcGFjeS1zbS9MSUNFTlNFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAyMDQwADAwMDAwMDAwMDAwADAyMzcxMAAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39676928,
+      "bytes": 1056,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-sm-LICENSE.part0000",
+      "source_offset": 0,
+      "source_bytes": 1056
+    },
+    {
+      "offset": 39677984,
+      "bytes": 480,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 39678464,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvd2Vic2hvcC9zcGFjeS1zbS9MSUNFTlNFU19TT1VSQ0VTAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDA0NDUzADAwMDAwMDAwMDAwADAyNTI1MAAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39678976,
+      "bytes": 2347,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-sm-LICENSES_SOURCES.part0000",
+      "source_offset": 0,
+      "source_bytes": 2347
+    },
+    {
+      "offset": 39681323,
+      "bytes": 213,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 39681536,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvd2Vic2hvcC9zcGFjeS1zbS9SRUFETUUubWQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDA3MTAwADAwMDAwMDAwMDAwADAyNDE2NAAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39682048,
+      "bytes": 3648,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-sm-README.md.part0000",
+      "source_offset": 0,
+      "source_bytes": 3648
+    },
+    {
+      "offset": 39685696,
+      "bytes": 448,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "offset": 39686144,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvd2Vic2hvcC9zcGFjeS1sZy9MSUNFTlNFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAyMDQwADAwMDAwMDAwMDAwADAyMzY3MwAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39686656,
+      "bytes": 1056,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-lg-LICENSE.part0000",
+      "source_offset": 0,
+      "source_bytes": 1056
+    },
+    {
+      "offset": 39687712,
+      "bytes": 480,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 39688192,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvd2Vic2hvcC9zcGFjeS1sZy9MSUNFTlNFU19TT1VSQ0VTAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDIxMjE3ADAwMDAwMDAwMDAwADAyNTIzMAAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39688704,
+      "bytes": 8847,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-lg-LICENSES_SOURCES.part0000",
+      "source_offset": 0,
+      "source_bytes": 8847
+    },
+    {
+      "offset": 39697551,
+      "bytes": 369,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 39697920,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvd2Vic2hvcC9zcGFjeS1sZy9SRUFETUUubWQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDA3MzQyADAwMDAwMDAwMDAwADAyNDE1NwAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39698432,
+      "bytes": 3810,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-lg-README.md.part0000",
+      "source_offset": 0,
+      "source_bytes": 3810
+    },
+    {
+      "offset": 39702242,
+      "bytes": 286,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "offset": 39702528,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL3FhLy5naXRhdHRyaWJ1dGVzAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDA1MzYwADAwMDAwMDAwMDAwADAyNDY1MAAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39703040,
+      "bytes": 2800,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-.gitattributes.part0000",
+      "source_offset": 0,
+      "source_bytes": 2800
+    },
+    {
+      "offset": 39705840,
+      "bytes": 272,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39706112,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL3FhL1JFQURNRS5tZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDI2MDU2ADAwMDAwMDAwMDAwADAyMzI0MQAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39706624,
+      "bytes": 11310,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-README.md.part0000",
+      "source_offset": 0,
+      "source_bytes": 11310
+    },
+    {
+      "offset": 39717934,
+      "bytes": 466,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+    },
+    {
+      "offset": 39718400,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL3FhL2JhbWJvb2dsZS90ZXN0Lmpzb25sAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDQxMjA3ADAwMDAwMDAwMDAwADAyNTczMgAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39718912,
+      "bytes": 17031,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-bamboogle--test.jsonl.part0000",
+      "source_offset": 0,
+      "source_bytes": 17031
+    },
+    {
+      "offset": 39735943,
+      "bytes": 377,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39736320,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL3FhL25xL3Rlc3QuanNvbmwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAxNjcwMzc0ADAwMDAwMDAwMDAwADAyNDQzNwAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 39736832,
+      "bytes": 487676,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-nq--test.jsonl.part0000",
+      "source_offset": 0,
+      "source_bytes": 487676
+    },
+    {
+      "offset": 40224508,
+      "bytes": 260,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40224768,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2NvcnB1cy8uZ2l0YXR0cmlidXRlcwAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDA0NjM1ADAwMDAwMDAwMDAwADAyNTU2NgAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40225280,
+      "bytes": 2461,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-corpus-.gitattributes.part0000",
+      "source_offset": 0,
+      "source_bytes": 2461
+    },
+    {
+      "offset": 40227741,
+      "bytes": 99,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 40227840,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LWluZGV4Ly5naXRhdHRyaWJ1dGVzAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDA0NzY1ADAwMDAwMDAwMDAwADAyNTY3NQAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40228352,
+      "bytes": 2549,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-index-.gitattributes.part0000",
+      "source_offset": 0,
+      "source_bytes": 2549
+    },
+    {
+      "offset": 40230901,
+      "bytes": 11,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40230912,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LW1vZGVsLy5naXRhdHRyaWJ1dGVzAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAyNzA1ADAwMDAwMDAwMDAwADAyNTY1NgAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40231424,
+      "bytes": 1477,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-.gitattributes.part0000",
+      "source_offset": 0,
+      "source_bytes": 1477
+    },
+    {
+      "offset": 40232901,
+      "bytes": 59,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40232960,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LW1vZGVsLzFfUG9vbGluZy9jb25maWcuanNvbgAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAwMzEwADAwMDAwMDAwMDAwADAyNjc0MAAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40233472,
+      "bytes": 200,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-1_Pooling--config.json.part0000",
+      "source_offset": 0,
+      "source_bytes": 200
+    },
+    {
+      "offset": 40233672,
+      "bytes": 312,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 40233984,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LW1vZGVsL1JFQURNRS5tZAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMjAzNzUxADAwMDAwMDAwMDAwADAyNDI0NgAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40234496,
+      "bytes": 67561,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-README.md.part0000",
+      "source_offset": 0,
+      "source_bytes": 67561
+    },
+    {
+      "offset": 40302057,
+      "bytes": 23,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40302080,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LW1vZGVsL2NvbmZpZy5qc29uAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAxMjEyADAwMDAwMDAwMDAwADAyNTExMwAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40302592,
+      "bytes": 650,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-config.json.part0000",
+      "source_offset": 0,
+      "source_bytes": 650
+    },
+    {
+      "offset": 40303242,
+      "bytes": 374,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40303616,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LW1vZGVsL21vZHVsZXMuanNvbgAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAwNjAzADAwMDAwMDAwMDAwADAyNTMyMQAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40304128,
+      "bytes": 387,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-modules.json.part0000",
+      "source_offset": 0,
+      "source_bytes": 387
+    },
+    {
+      "offset": 40304515,
+      "bytes": 125,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40304640,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LW1vZGVsL3NlbnRlbmNlX2JlcnRfY29uZmlnLmpzb24AAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAwMDcxADAwMDAwMDAwMDAwADAzMDAxNQAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40305152,
+      "bytes": 57,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-sentence_bert_config.json.part0000",
+      "source_offset": 0,
+      "source_bytes": 57
+    },
+    {
+      "offset": 40305209,
+      "bytes": 455,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40305664,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LW1vZGVsL3NwZWNpYWxfdG9rZW5zX21hcC5qc29uAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAwMTc1ADAwMDAwMDAwMDAwADAyNzUxNQAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40306176,
+      "bytes": 125,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-special_tokens_map.json.part0000",
+      "source_offset": 0,
+      "source_bytes": 125
+    },
+    {
+      "offset": 40306301,
+      "bytes": 387,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 40306688,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LW1vZGVsL3Rva2VuaXplcl9jb25maWcuanNvbgAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAwNDcyADAwMDAwMDAwMDAwADAyNzIxNAAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40307200,
+      "bytes": 314,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-tokenizer_config.json.part0000",
+      "source_offset": 0,
+      "source_bytes": 314
+    },
+    {
+      "offset": 40307514,
+      "bytes": 198,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 40307712,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL2Fzc2V0cy9kb3dubG9hZHMvc2VhcmNoLXFhL2U1LW1vZGVsL3ZvY2FiLnR4dAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwNzA0MTI0ADAwMDAwMDAwMDAwADAyNDYyMgAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40308224,
+      "bytes": 231508,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-vocab.txt.part0000",
+      "source_offset": 0,
+      "source_bytes": 231508
+    },
+    {
+      "offset": 40539732,
+      "bytes": 428,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 40540160,
+      "bytes": 1536,
+      "kind": "literal",
+      "data": "Li8uL0BQYXhIZWFkZXIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAwMDAwMDAAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAwMTczADAwMDAwMDAwMDAwADAxMDIxNgAgeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAxMjMgcGF0aD1hZ2VudGljLXJsLW9mZmxpbmUta2l0LXYyLWZpeHR1cmUvYXNzZXRzL2Rvd25sb2Fkcy93ZWJzaG9wL2ltYWdlcy9hcmNoaXZlcy93ZWJzaG9wLWltYWdlcy1iYXRjaC0wMDAwMC1hMC1wMDAwLnRhcgoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGFnZW50aWMtcmwtb2ZmbGluZS1raXQtdjItZml4dHVyZS9hc3NldHMvZG93bmxvYWRzL3dlYnNob3AvaW1hZ2VzL2FyY2hpdmVzL3dlYnNob3AtaW1hZ2VzLWJhdGNoLTAwMDAwMDAwNjQ0ADAwMDAwMDAAMDAwMDAwMAAwMDAwNzMzMDAwMAAwMDAwMDAwMDAwMAAwMzA1MjAAIDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdXN0YXIAMDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 40541696,
+      "bytes": 1945600,
+      "kind": "remote",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/webshop-images-fixture-v2-000/webshop-images-batch-00000-a0-p000.tar",
+      "source_offset": 0,
+      "source_bytes": 1945600
+    },
+    {
+      "offset": 42487296,
+      "bytes": 512,
+      "kind": "literal",
+      "data": "YWdlbnRpYy1ybC1vZmZsaW5lLWtpdC12Mi1maXh0dXJlL21ldGFkYXRhL3dlYnNob3AtaW1hZ2UtYWNxdWlzaXRpb24tdjItZml4dHVyZS5qc29uAAAAAAAAAAAAAAAAAAAAADAwMDA2NDQAMDAwMDAwMAAwMDAwMDAwADAwMDAwMDAzMzYyADAwMDAwMDAwMDAwADAyNTc1NQAgMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RhcgAwMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+    },
+    {
+      "offset": 42487808,
+      "bytes": 1778,
+      "kind": "literal",
+      "data": "ewogICJzY2hlbWFfdmVyc2lvbiI6IDEsCiAgImZvcm1hdCI6ICJ3ZWJzaG9wLWltYWdlLWFyY2hpdmVzLXYxIiwKICAiY29tcGxldGVfaW5wdXRfYWNjb3VudGluZyI6IHRydWUsCiAgImRpYWdub3N0aWNfZml4dHVyZSI6IHRydWUsCiAgInBsYW5fc2hhMjU2IjogIjBmNmZjNjdlNmQxNTA5NjBlMjBhZjExOWJkYWI1OTg4MmE2NjJkYTkyYWNmMmVhNjI1ZmZiNjdlZmVmZTIxNGIiLAogICJzb3VyY2VfY2F0YWxvZ19zaGEyNTYiOiAiMmVmNTkxZDY1ZGYzYWY4OWU5NzJhYjcyNDY4ZWI4MmNiZjEyNGQ4NzY1NTJkOWYzNjc4NjY3ZWRkNjIwYTZjOCIsCiAgImNyZWF0ZWRfYXQiOiAiMjAyNi0xMi0wM1QxMDoyMDowNVoiLAogICJpbnB1dF91cmxzIjogNjQsCiAgImRvd25sb2FkZWQiOiA2NCwKICAidXNhYmxlX2ltYWdlcyI6IDY0LAogICJzdGF0dXNlcyI6IHsKICAgICJkb3dubG9hZGVkIjogNjQKICB9LAogICJodHRwX2ZhaWx1cmVzIjoge30sCiAgImJhdGNoZXMiOiBbCiAgICB7CiAgICAgICJiYXRjaCI6IDAsCiAgICAgICJpbnB1dF9zaGEyNTYiOiAiM2M5YjUwZWM5ZmQ0YWY3ZmY4NDBiYTAxMzM5YWIxNTQ0MTY5ZDVkMGQ5MzI0NmFmNjVkOWM2NTViMjhlZDVjYiIsCiAgICAgICJpbnB1dF91cmxzIjogNjQsCiAgICAgICJ0ZXJtaW5hbF91cmxzIjogNjQsCiAgICAgICJpbnB1dF9rZXlfc2hhMjU2IjogIjQ4ODkwMjUwMzFiNWUxYWQ0ODhlODkyMTY2YzI1Y2U1MjhlY2E3Y2IzYWYxZGZjNzEzNjA1OTY0NDc5NTkwZDUiLAogICAgICAidGVybWluYWxfa2V5X3NoYTI1NiI6ICI0ODg5MDI1MDMxYjVlMWFkNDg4ZTg5MjE2NmMyNWNlNTI4ZWNhN2NiM2FmMWRmYzcxMzYwNTk2NDQ3OTU5MGQ1IiwKICAgICAgImRvd25sb2FkZWQiOiA2NCwKICAgICAgInVzYWJsZV9pbWFnZXMiOiA2NCwKICAgICAgInN0YXR1c2VzIjogewogICAgICAgICJkb3dubG9hZGVkIjogNjQKICAgICAgfSwKICAgICAgImh0dHBfZmFpbHVyZXMiOiB7fSwKICAgICAgImRvd25sb2FkZWRfaW1hZ2VfYnl0ZXMiOiAxODc5NjkzLAogICAgICAicGFydHMiOiBbCiAgICAgICAgewogICAgICAgICAgIm5hbWUiOiAid2Vic2hvcC1pbWFnZXMtYmF0Y2gtMDAwMDAtYTAtcDAwMC50YXIiLAogICAgICAgICAgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vMjRrY2hlbmdZZS9hZ2VudGljLXJsLXdvcmtiZW5jaC9yZWxlYXNlcy9kb3dubG9hZC93ZWJzaG9wLWltYWdlcy1maXh0dXJlLXYyLTAwMC93ZWJzaG9wLWltYWdlcy1iYXRjaC0wMDAwMC1hMC1wMDAwLnRhciIsCiAgICAgICAgICAiYnl0ZXMiOiAxOTQ1NjAwLAogICAgICAgICAgInNoYTI1NiI6ICJiZmU1MjRjMGI0YmJjZmU1ODk5Y2Q2ZWRhYjkyYmJkN2ZkMTZhODIxYWM5ODhlMzA2MmE4Y2FlYWRmZGYwNzE5IiwKICAgICAgICAgICJsYWJlbCI6ICJpbWFnZS12MTtpbnB1dD0zYzliNTBlYzlmZDRhZjdmZjg0MGJhMDEzMzlhYjE1NDQxNjlkNWQwZDkzMjQ2YWY2NWQ5YzY1NWIyOGVkNWNiO2JhdGNoPTA7YT0wO3A9MDttZXRhPTE5MjgxOTI6NzMxNztycz05NWVhYWIzMzcwZGJiMmYzYWU4NGJiZTJiYWNiNDMyZDIwZGYxZDQ0ZTE0MjlkNGNlOWMzOGI1YmUwZTQzM2YzIgogICAgICAgIH0KICAgICAgXQogICAgfQogIF0sCiAgImltYWdlX2J5dGVzIjogMTg3OTY5MywKICAicG9zdF9wdWJsaWNhdGlvbl9ieXRlX2F1ZGl0IjogIlBlbmRpbmcgd2hvbGUta2l0IHJlYWRiYWNrOyB0aGlzIGluZGV4IGZpcnN0IHZlcmlmaWVzIHNvdXJjZSBhY2NvdW50aW5nIGFuZCBzZXJ2ZXIgYXNzZXQgZGlnZXN0cyIKfQo="
+    },
+    {
+      "offset": 42489586,
+      "bytes": 270,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "offset": 42489856,
+      "bytes": 6144,
+      "kind": "literal",
+      "data": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    }
+  ],
+  "release_tag": "offline-kit-v2-fixture",
+  "code_commit": "753506611085c0b6b21a0a8d71fac78d3a8fb971",
+  "archive_name": "agentic-rl-offline-kit-v2-fixture.tar",
+  "diagnostic_fixture": true,
+  "remote_sha256": {
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-corpus-.gitattributes.part0000": "e7a120ab07b1bc5b486be249e9fc6c83d59448d0093e1dfebe95d1566d9cafc0",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-index-.gitattributes.part0000": "2a82947710cae43d189b6bee8a64fac97f0289f215ddaaccf4d32f175508311e",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-.gitattributes.part0000": "db7c0371f46f0840b8f25794c1e3321c9b5820a8cb6ba9694a46fc64b8fae5a6",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-1_Pooling--config.json.part0000": "f586ab6c734af7b8d14d898bfa7faa886f23b46f86dd1730514309893af13d75",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-README.md.part0000": "127d92b493963c5e7f74fcad5190546e19e404e5ff5b5c0c606dbcda57ca530e",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-config.json.part0000": "01cc39aa39538a8179aa131c8a16adc03b506c92009f091502e4eb0c702f5f78",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-modules.json.part0000": "c6e29747481e8b5dd2b58401966aeac910de39092f90cda9a704b1545f902b04",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-sentence_bert_config.json.part0000": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-special_tokens_map.json.part0000": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-tokenizer_config.json.part0000": "ae83fa6ca0333117ff12606020af925d648667ef70d92ff7f27d781ba0ca4544",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-e5-model-vocab.txt.part0000": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-.gitattributes.part0000": "aa56c71f628d99fcb3ab1275aee8e3f810ef22547aaa9c8e40c75ecf1e297125",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-README.md.part0000": "21e67b5749299326c2fbf7a016ba14eff2c895f7acd7a01885191936cf0dc5a2",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-bamboogle--test.jsonl.part0000": "c9703dae6bb1ceb9e2df77be45da28cb12aa040d2f471507890a461296968f3f",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.search-qa-qa-nq--test.jsonl.part0000": "843bebb083064abb6eb23751f2c8c187e5c448c23900b42ca92f91502a9b7488",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-attributes-1000.part0000": "f88a36314a397b53b3d9c3fa5878e5f7b26d35019a51ec83fbedeca61a948f6f",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-lg-LICENSE.part0000": "3933c176979b68bc6d0bcc902c7d6c130f1d127f476f17ba5cdba8d99cfd0012",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-lg-LICENSES_SOURCES.part0000": "ea21333cecd2593c1fea842e9362bedf7b556abfb97cd08ce0650f2228b2eb58",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-lg-README.md.part0000": "d9cc86977f8e3cac6bdaf662b892a093d27c70e8b68ead2f38de2a9a4a93e73d",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-sm-LICENSE.part0000": "3933c176979b68bc6d0bcc902c7d6c130f1d127f476f17ba5cdba8d99cfd0012",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-sm-LICENSES_SOURCES.part0000": "20d9dfacd215112251f15341edd1a47b1f98bf393a212f10f194ffdc7ee98a90",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/assets-2026-12-02/payload.webshop-spacy-sm-README.md.part0000": "23caf4a06c2db12c5bd34a60cf28628bcf1baf3a89e2caad6af78c25070b9ab9",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/webshop-images-fixture-v2-000/webshop-images-batch-00000-a0-p000.tar": "bfe524c0b4bbcfe5899cd6edab92bbd7fd16a821ac988e3062a8caeadfdf0719",
+    "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/kit-code-v1/agentic-rl-workbench-kit-v1.bundle": "b690a32deac22a7845e8905211d842aca98628d59d81e333e4a81514b15247d2"
+  },
+  "image_coverage": {
+    "input_urls": 64,
+    "downloaded": 64,
+    "usable_images": 64,
+    "statuses": {
+      "downloaded": 64
+    },
+    "unavailable": 0,
+    "archive_files": 1,
+    "image_bytes": 1879693
+  },
+  "scope": "Unchanged v1 text runtime plus public original QA/author sources, visual assets, all catalog image URL outcomes and declared accessible corpus representations"
+}

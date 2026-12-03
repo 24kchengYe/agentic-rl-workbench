@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "format": "webshop-image-archives-v1",
+  "complete_input_accounting": true,
+  "diagnostic_fixture": true,
+  "plan_sha256": "0f6fc67e6d150960e20af119bdab59882a662da92acf2ea625ffb67efefe214b",
+  "source_catalog_sha256": "2ef591d65df3af89e972ab72468eb82cbf124d876552d9f3678667edd620a6c8",
+  "created_at": "2026-12-03T10:20:05Z",
+  "input_urls": 64,
+  "downloaded": 64,
+  "usable_images": 64,
+  "statuses": {
+    "downloaded": 64
+  },
+  "http_failures": {},
+  "batches": [
+    {
+      "batch": 0,
+      "input_sha256": "3c9b50ec9fd4af7ff840ba01339ab1544169d5d0d93246af65d9c655b28ed5cb",
+      "input_urls": 64,
+      "terminal_urls": 64,
+      "input_key_sha256": "4889025031b5e1ad488e892166c25ce528eca7cb3af1dfc713605964479590d5",
+      "terminal_key_sha256": "4889025031b5e1ad488e892166c25ce528eca7cb3af1dfc713605964479590d5",
+      "downloaded": 64,
+      "usable_images": 64,
+      "statuses": {
+        "downloaded": 64
+      },
+      "http_failures": {},
+      "downloaded_image_bytes": 1879693,
+      "parts": [
+        {
+          "name": "webshop-images-batch-00000-a0-p000.tar",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/webshop-images-fixture-v2-000/webshop-images-batch-00000-a0-p000.tar",
+          "bytes": 1945600,
+          "sha256": "bfe524c0b4bbcfe5899cd6edab92bbd7fd16a821ac988e3062a8caeadfdf0719",
+          "label": "image-v1;input=3c9b50ec9fd4af7ff840ba01339ab1544169d5d0d93246af65d9c655b28ed5cb;batch=0;a=0;p=0;meta=1928192:7317;rs=95eaab3370dbb2f3ae84bbe2bacb432d20df1d44e1429d4ce9c38b5be0e433f3"
+        }
+      ]
+    }
+  ],
+  "image_bytes": 1879693,
+  "post_publication_byte_audit": "Pending whole-kit readback; this index first verifies source accounting and server asset digests"
+}

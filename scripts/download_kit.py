@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Standard-library downloader: release volumes -> one verified TAR, with resume."""
 import argparse
+import base64
 import concurrent.futures
 import contextlib
 import hashlib
@@ -85,7 +86,7 @@ def region_hash(path, offset, length):
 
 
 def validate_manifest(manifest):
-    if manifest.get("format") != "single-tar-split-v1" or not manifest.get("verified"):
+    if manifest.get("format") not in ("single-tar-split-v1", "single-tar-segments-v2") or not manifest.get("verified"):
         raise ValueError("This archive has not passed its publishing audit")
     offset, names = 0, set()
     for part in manifest["parts"]:
@@ -93,6 +94,13 @@ def validate_manifest(manifest):
             raise ValueError("Missing, duplicated or overlapping volumes")
         if not re.fullmatch(r"[0-9a-f]{64}", part.get("sha256", "")):
             raise ValueError("A volume checksum is missing")
+        if 'data' in part:
+            literal = base64.b64decode(part['data'], validate=True)
+            if len(literal) != part['bytes'] or hashlib.sha256(literal).hexdigest() != part['sha256']:
+                raise ValueError('An embedded TAR header differs from its checksum')
+        elif (not isinstance(part.get('url'), str) or part.get('source_offset', 0) < 0 or
+              part.get('source_offset', 0) + part['bytes'] > part.get('source_bytes', part['bytes'])):
+            raise ValueError('A source segment is invalid')
         names.add(part["name"])
         offset += part["bytes"]
     if offset != manifest["archive_bytes"] or not re.fullmatch(r"[0-9a-f]{64}", manifest.get("archive_sha256", "")):
@@ -164,6 +172,7 @@ def download_archive(manifest, output, transport=None, workers=4, block_bytes=BL
 
         def transfer(index):
             part = manifest["parts"][index]
+            literal = base64.b64decode(part['data']) if 'data' in part else None
             previous = latest.get(index, {})
             have = previous.get("bytes", 0)
             digest = hashlib.sha256()
@@ -177,7 +186,11 @@ def download_archive(manifest, output, transport=None, workers=4, block_bytes=BL
                 writer.seek(part["offset"] + have)
                 while have < part["bytes"]:
                     length = min(block_bytes, part["bytes"] - have)
-                    data = transport.fetch(part["url"], have, length, part["bytes"])
+                    data = (literal[have:have + length] if literal is not None else
+                            transport.fetch(part['url'], part.get('source_offset', 0) + have,
+                                            length, part.get('source_bytes', part['bytes'])))
+                    if len(data) != length:
+                        raise ValueError('A TAR segment is incomplete')
                     writer.write(data)
                     writer.flush()
                     digest.update(data)
@@ -186,7 +199,8 @@ def download_archive(manifest, output, transport=None, workers=4, block_bytes=BL
                 if digest.hexdigest() != part["sha256"]:
                     raise ValueError("Volume checksum mismatch; partial archive and journal retained")
                 checkpoint(index, have, digest, done=True)
-            print(f"Verified volume {index + 1}/{len(manifest['parts'])}: {part['name']}", flush=True)
+            if literal is None:
+                print(f"Verified segment {index + 1}/{len(manifest['parts'])}: {part.get('display_name', part['name'])}", flush=True)
 
         with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
             list(pool.map(transfer, range(len(manifest["parts"]))))
@@ -210,7 +224,10 @@ def main():
     transport = RangeTransport(args.proxy)
     if args.manifest.startswith(("https://", "http://")):
         with transport.opener().open(args.manifest + ("&" if "?" in args.manifest else "?") + "kit_nonce=" + str(time.time_ns()), timeout=60) as response:
-            manifest = json.loads(response.read(4 * 1024 * 1024))
+            data = response.read(16 * 1024 * 1024 + 1)
+            if len(data) > 16 * 1024 * 1024:
+                raise ValueError('The published manifest exceeds its supported size')
+            manifest = json.loads(data)
     else:
         manifest = json.loads(Path(args.manifest).read_text(encoding="utf-8"))
     download_archive(manifest, args.output, transport, args.workers)

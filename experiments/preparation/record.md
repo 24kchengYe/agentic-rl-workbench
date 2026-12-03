@@ -94,3 +94,8 @@ WebShop 全量商品原文件 SHA-256 再次核验通过；扫描 1,181,436 件�
 校验和血缘元数据修正：B 批次初版发布索引把固定提交小型 Git 文件的实测 SHA-256 统一标为了 publisher，原冻结输入已明确这些为 observed。保留原发布索引，另用 `expanded-checksum-provenance-amendment-v2.json` 指明受影响 ID，并修正后续生成器；数据字节、哈希数值和传输核验结论均不变。
 
 研究范围澄清：核对 ReAct（https://arxiv.org/pdf/2210.03629）、Search-R1（https://arxiv.org/html/2503.09516v5）与 GiGPO（https://papers.neurips.cc/paper_files/paper/2025/file/420c9f777c0b4f78d515e53cf74d58b2-Paper-Conference.pdf）。ReAct 在 ALFWorld 的 134 个 unseen 游戏及 WebShop 的 500 条测试指令评测；Search-R1 合并 NQ/HotpotQA 训练，在七类 QA 的验证/测试集评测，以 Wiki-2018/E5 检索。完整资料库不等于标准文字实验的必需输入，因此新增原始/视觉资源保留为扩展，不自动改写既有文字实验的数据版本或划分。用户仍授权继续收全可访问资源，并指定本地大文件放数据盘；未启动正式训练。Guide: no material change。
+
+
+本地存储约定核验：大型下载及后续统一 TAR 目标统一为 J 盘；当前大型新镜像位于公开 Release，不能记成已在 Wolf 本地下载。原有缓存目录 J:/agentic-rl-workbench-assets 测得 25,904,104,482 字节，C 盘代码及技术 fixture 目录测得 548,756,488 字节。
+
+新增 v2 单 TAR 传输格式：复用已发布的完整源对象，嵌入确定性 TAR 文件头，客户端直接拼成单个 TAR，保留逐段、整包校验与断点续传。发布前必须流式回读所有成员及嵌套逐图收据；fixture 与全量分母分别冻结，原 v1 清单与下载器不修改。新增真实 HTTP、嵌套图像损坏拒绝及发布分母闸门，26 项唯一测试通过；843 个上游已跟踪文件核验通过。Guide: no material change。
