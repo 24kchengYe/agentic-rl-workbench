@@ -18,6 +18,8 @@ def main():
     parser.add_argument("--proxy")
     parser.add_argument("--environment-only", choices=["alfworld", "webshop", "retriever"],
                         help="Acquire one wheelhouse plus Python/JDK, without benchmark payloads")
+    parser.add_argument("--skip-optional-extras", action="store_true",
+                        help="Skip the separately inventoried WebShop visual/baseline resources")
     args = parser.parse_args()
     script = Path(__file__).resolve().parent / "restore_release.py"
     command = [sys.executable, str(script), "--download", "--profile", "all", "--parts", str(args.parts),
@@ -41,8 +43,17 @@ def main():
             fetch_one({"id": part["name"], "path": part["name"], "url": base + part["name"],
                        "bytes": part["bytes"], "sha256": part["sha256"]}, args.parts, args.proxy)
         unpack(args.parts / name, args.asset_root / "offline")
+    if not args.environment_only and not args.skip_optional_extras:
+        extra_manifest = read_json(Path(__file__).resolve().parents[1] / "manifests/upstream-extras.json")
+        for name in extra_manifest["download_bundles"]:
+            fetch_one({"id": name, "path": name, "url": base + name}, args.parts, args.proxy)
+            manifest = read_json(args.parts / name)
+            for part in manifest["parts"]:
+                fetch_one({"id": part["name"], "path": part["name"], "url": base + part["name"],
+                           "bytes": part["bytes"], "sha256": part["sha256"]}, args.parts, args.proxy)
+            unpack(args.parts / name, args.asset_root)
     print("Selected runtimes and wheelhouses restored and verified." if args.environment_only else
-          "All benchmark payloads, runtimes and wheelhouses restored and verified.")
+          "All registered benchmark payloads, runtimes and wheelhouses restored and verified. Known unavailable optional resources remain listed in manifests/upstream-extras.json.")
 
 
 if __name__ == "__main__":

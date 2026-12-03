@@ -1,0 +1,14 @@
+{
+  "captured_at": "2026-12-03T00:39:28.814941+00:00",
+  "folders": [
+    {
+      "role": "sample-human-trajectories",
+      "url": "https://drive.google.com/drive/folders/16H7LZe2otq4qGnKw_Ic1dkt-o3U9Zsto",
+      "status": "unavailable",
+      "files": [],
+      "error_type": "RuntimeError",
+      "reason": "Anonymous public listing failed; no credentials or bypass were used"
+    }
+  ],
+  "scope": "Optional WebShop upstream resources; separate from the text benchmark profile"
+}

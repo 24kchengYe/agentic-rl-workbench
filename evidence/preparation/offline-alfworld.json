@@ -1,0 +1,39 @@
+{
+  "benchmark": "alfworld",
+  "kind": "engineering-smoke-test",
+  "scope": "one reset and one real action in each official text split; no policy evaluation",
+  "timestamp": "2026-12-03T00:31:50.784443+00:00",
+  "results": [
+    {
+      "split": "train",
+      "available_games": 3553,
+      "action": "look",
+      "initial_chars": 378,
+      "next_chars": 77,
+      "step_reward": 0.0,
+      "step_done": false,
+      "status": "passed"
+    },
+    {
+      "split": "eval_in_distribution",
+      "available_games": 140,
+      "action": "look",
+      "initial_chars": 460,
+      "next_chars": 77,
+      "step_reward": 0.0,
+      "step_done": false,
+      "status": "passed"
+    },
+    {
+      "split": "eval_out_of_distribution",
+      "available_games": 134,
+      "action": "look",
+      "initial_chars": 510,
+      "next_chars": 77,
+      "step_reward": 0.0,
+      "step_done": false,
+      "status": "passed"
+    }
+  ],
+  "passed": true
+}

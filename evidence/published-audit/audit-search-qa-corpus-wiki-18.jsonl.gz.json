@@ -1,0 +1,8 @@
+{
+  "asset_id": "search-qa-corpus-wiki-18.jsonl.gz",
+  "bytes": 5123307260,
+  "sha256": "7abd929223399cd63c52b499f289bf4f9039be1e9f8c43e1cb3938305b2317db",
+  "passed": true,
+  "timestamp": "2026-12-03T00:29:16.279068+00:00",
+  "scope": "All published chunk bytes streamed in order and matched to the upstream whole-file checksum"
+}

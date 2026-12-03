@@ -62,7 +62,7 @@ def main():
         server.should_exit = True
         thread.join(timeout=10)
     qa_path = args.asset_root / "downloads/search-qa/qa/bamboogle/test.jsonl"
-    rows = [json.loads(line) for line in qa_path.read_text().splitlines() if line.strip()]
+    rows = [json.loads(line) for line in qa_path.read_text(encoding="utf-8").splitlines() if line.strip()]
     if len(rows) != 125 or not all("question" in row and "golden_answers" in row for row in rows):
         raise RuntimeError("Bamboogle data shape differs from the pinned fixture")
     record = {"benchmark": "search-qa", "kind": "engineering-smoke-test", "passed": True,

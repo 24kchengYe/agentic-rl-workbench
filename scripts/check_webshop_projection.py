@@ -20,7 +20,7 @@ def main():
     args = parser.parse_args()
     data = args.asset_root / "downloads/webshop"
     path = repository_root() / "third_party/webshop/web_agent_site/engine/engine.py"
-    tree = ast.parse(path.read_text())
+    tree = ast.parse(path.read_text(encoding="utf-8"))
     functions = [node for node in tree.body if isinstance(node, ast.FunctionDef) and
                  node.name in {"load_products", "clean_product_keys", "generate_product_prices"}]
     namespace = {"json": json, "random": random, "re": re, "Decimal": decimal.Decimal,
@@ -32,7 +32,7 @@ def main():
     products, *_ = namespace["load_products"](str(data / "items_shuffle_1000.json"), human_goals=True)
     from scripts.smoke_webshop import index_doc
     original = [{"id": p["asin"], "contents": index_doc(p)["contents"]} for p in products]
-    raw = json.loads((data / "items_shuffle_1000.json").read_text())
+    raw = json.loads((data / "items_shuffle_1000.json").read_text(encoding="utf-8"))
     streamed = list(project_products(raw))
     if original != streamed:
         raise AssertionError("Streaming projection differs from the pinned upstream index converter")

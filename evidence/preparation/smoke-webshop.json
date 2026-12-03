@@ -1,0 +1,19 @@
+{
+  "benchmark": "webshop",
+  "kind": "engineering-smoke-test",
+  "passed": true,
+  "timestamp": "2026-12-02T14:40:52.431762+00:00",
+  "scope": "1,000-product preview; full product assets are verified separately",
+  "catalog_products": 1000,
+  "available_goals": 13,
+  "spacy_model_version": "3.7.1",
+  "search_query": "console tables",
+  "actions": [
+    "search",
+    "click-product",
+    "buy-now"
+  ],
+  "terminal": true,
+  "episode_reward": 0.0,
+  "policy_evaluation": false
+}

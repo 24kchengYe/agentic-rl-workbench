@@ -1,0 +1,44 @@
+# PREP-20261202：三套文字交互 benchmark 的内网准备
+
+本记录是工程准备事实，不是模型性能实验或论文结果。目标是将 ALFWorld、Search-QA（Search-R1）与 WebShop 的代码和研究所需资源收集到一个可持续使用的公开仓库，提供可校验、可搬运、可离线安装的入口。
+
+## 固定来源与产物
+
+- 代码身份：`manifests/sources.lock.json` 中的三个上游提交、原始归档哈希、全部 843 个文件哈希与可执行位。快照保持上游字节。
+- 主资源身份：`manifests/assets.lock.json` 与 `runtime-assets.lock.json`。53 个 benchmark 文件及 2 个 Python/JDK 文件，合计 78,396,752,127 字节，以 92 个原始字节分片发布。
+- 额外资源：`manifests/upstream-extras.json` 及对应原始 Drive 清单。WebShop 两个 ResNet 特征文件和两个 baseline 检查点，共 7,149,771,170 字节。
+- 依赖：三个 `environments/locks/` 版本锁，以及 Release 中的 wheel bundle 清单与逐文件哈希。测试目标为 Ubuntu 22.04 x86_64、CPython 3.10、JDK 11；检索包采用 CPU PyTorch。
+- 资源发布：`assets-2026-12-02`。其自动源码压缩包指向初始镜像提交；完整部署工具使用当前仓库或单独的代码版本发布。数据身份由固定清单和整文件哈希确定。
+
+## 执行与失败账本
+
+| Attempt / Run | 版本与证据 | 结果及解释 |
+| --- | --- | --- |
+| 完整源码获取与 Git 核验 | 三个固定上游提交；`verify_git_snapshot.py` | 843 个文件均进入 Git，内容哈希与原始归档一致；保留 14 个上游可执行文件 |
+| 主资源镜像 | [Actions 46903980614](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/46903980614)，提交 `077bcba` | 成功；全部 92 个数据分片及清单发布，单片小于 2 GiB |
+| 环境依赖构建与交互 | [Actions 46905029389](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/46905029389)，提交 `32da14c` | 三个环境均成功；从本地 wheel 安装新 venv 后进行真实交互 |
+| WebShop 额外资源 | [Actions 46905732654](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/46905732654)，提交 `544fc4d` | 图像特征和原始检查点全部获取并校验；50 条示例浏览日志文件夹无法匿名列出 |
+| 首次独立离线回放 | [Actions 47003405989](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47003405989)，提交 `d3cf4ae` | 失败于准备阶段的 editable build hook，尚未进入离线安装或环境执行；不计为通过 |
+| 修正后离线回放 | [Actions 47003877905](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47003877905)，提交 `6ceb6a7` | 三个环境全部成功；使用打包 CPython/JDK，在独立无外网网络命名空间完成安装、pip check 和真实交互，仅为 HTTP 检索测试启用本地 loopback |
+| 示例日志补查 | [Actions 47005049439](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47005049439)，提交 `2911cb5` | 使用上游 `remaining_ok=True` 仍无法匿名列出；保留缺口，未将另一份示范归档冒充这 50 个文件 |
+| 已发布大文件回读 | [Actions 47003563309](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47003563309)，提交 `d3cf4ae` | 四个多片大文件全部成功，按发布顺序回读后逐片及整文件 SHA-256 均匹配；原始结果保存于 `evidence/published-audit/` |
+
+WebShop 原始主要 Drive 数据链接无法匿名下载，因此采用两个固定 Hugging Face 镜像并比较 Git blob/LFS 身份，保留原始 Drive ID、镜像提交与原始许可；不将镜像改写为新的原始来源。本地下载遇到网络中断时保留部分数据并记录失败，实际发布通过独立公开 runner 完成。
+
+初版 wheel bundle 的版本锁包含当前工作仓库的 distribution 名称。离线安装器先从包内安装固定构建工具，再从已搬运源码离线构建 workbench，从而满足该锁；后续构建脚本同时将 workbench wheel 纳入新包，并按 venv 的 site-packages 生成锁。
+
+## Claim–evidence map
+
+| 可支持的结论 | 直接证据与边界 |
+| --- | --- |
+| 三套源码没有漏掉上游已跟踪文件 | 工作树逐文件哈希、Git blob 身份、可执行位检查；不是仅统计文件数 |
+| 发布资源可以检查缺失和损坏 | 固定资源清单、92 个分片收据、整文件上游 SHA-256、断点获取、恢复/损坏/路径安全测试 |
+| QA 七类导出数据的所有登记划分都存在 | 14 个 JSONL 文件逐个解析、校验问题/答案 schema 和哈希，共 352,645 条；采用固定 FlashRAG 导出版本 |
+| 环境能离线安装并产生真实交互 | 三个 `offline-*.json` 及对应公开 Actions；无外网命名空间内执行，使用打包 Python/JDK 与依赖 |
+| 全量 WebShop 索引转换保留搜索字段语义 | `webshop-index-projection.json`：真实 1,000 商品的 id/contents 与执行固定上游加载/转换代码的结果逐项相等 |
+
+## 验证范围
+
+ALFWorld 在 train、valid_seen、valid_unseen 各 reset 并执行一次真实 `look` 动作，环境列出 3,553 / 140 / 134 个游戏。WebShop 在明确的 1,000 商品预览中执行真实 Lucene 搜索、点击商品和终止购买；预览匹配 13 个人工目标。Search-QA 使用真实本地 E5、FAISS 与 HTTP 接口，在 3 条诊断语料上完成搜索和原始 EM 评分，并检查原始 Bamboogle 的 125 条记录。
+
+完整 WebShop 商品库和完整 Wiki/E5 索引均作为原始资源提供；没有在这些诊断测试中执行全量模型评测。正式 Agentic RL 实验仍需选择并冻结 LLM、算法、GPU/CUDA 栈、种子、数据划分和评估协议。当前不建立研究 Guide 或出版叙事，工程准备不产生模型性能结论。

@@ -12,7 +12,7 @@ def make_alfworld(asset_root, split="train", batch_size=1):
     if split not in modes:
         raise ValueError("Expected train, valid_seen or valid_unseen")
     os.environ["ALFWORLD_DATA"] = str(Path(asset_root) / "runtime/alfworld")
-    config = yaml.safe_load((repository_root() / "third_party/alfworld/configs/base_config.yaml").read_text())
+    config = yaml.safe_load((repository_root() / "third_party/alfworld/configs/base_config.yaml").read_text(encoding="utf-8"))
     config["general"]["use_cuda"] = False
     return AlfredTWEnv(config, train_eval=modes[split]).init_env(batch_size=batch_size)
 

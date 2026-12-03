@@ -1,0 +1,56 @@
+{
+  "captured_at": "2026-12-02T14:42:42.697295+00:00",
+  "folders": [
+    {
+      "role": "resnet-image-features",
+      "url": "https://drive.google.com/drive/folders/1jglJDqNV2ryrlZzrS0yOEk-aRAcLAhNw",
+      "status": "complete",
+      "files": [
+        {
+          "gdrive_id": "1PWjCdG0bGe_MFmAOazGylx1WTVxlNHkJ",
+          "path": "webshop-extras/resnet-image-features/feat_conv.pt",
+          "status": "verified",
+          "bytes": 5016210272,
+          "sha256": "8426ef18ca72077b17bf9bea0c4a2c60d49e7ee4056d0a569b9788461823f20f"
+        },
+        {
+          "gdrive_id": "1dKnhMOfVXrtSOOPrNZs13aJEMV_o5Vm_",
+          "path": "webshop-extras/resnet-image-features/feat_ids.pt",
+          "status": "verified",
+          "bytes": 149413167,
+          "sha256": "5761b7c7b7d32b659793c8fdb527a55761bdfa4b995f82f019ff8860a64c41e0"
+        }
+      ]
+    },
+    {
+      "role": "pretrained-baselines",
+      "url": "https://drive.google.com/drive/folders/1liZmB1J38yY_zsokJAxRfN8xVO1B_YmD",
+      "status": "complete",
+      "files": [
+        {
+          "gdrive_id": "1WUb3yJO14dRaWkezU22CH1XIQo-_wvNm",
+          "path": "webshop-extras/pretrained-baselines/choice_il_epoch9.pth",
+          "status": "verified",
+          "bytes": 449452759,
+          "sha256": "e05310f52002f4523ed7867fbb8a86179830310fa54aa8f73b94cd2c5b4ec5a0"
+        },
+        {
+          "gdrive_id": "1Odou37L8V-7qJ3ne9mUncnuvnTqI8Ssd",
+          "path": "webshop-extras/pretrained-baselines/search_il_checkpoint_800.zip",
+          "status": "verified",
+          "bytes": 1534694972,
+          "sha256": "7b1d8a1bc3faf2a6ce0daf168f2b3f8ca77f88229cf2dbd7b650cf5eb50b190c"
+        }
+      ]
+    },
+    {
+      "role": "sample-human-trajectories",
+      "url": "https://drive.google.com/drive/folders/16H7LZe2otq4qGnKw_Ic1dkt-o3U9Zsto",
+      "status": "unavailable",
+      "files": [],
+      "error_type": "RuntimeError",
+      "reason": "Anonymous public listing failed; no credentials or bypass were used"
+    }
+  ],
+  "scope": "Optional WebShop upstream resources; separate from the text benchmark profile"
+}

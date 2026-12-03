@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "prefix": "webshop-optional-upstream-extras",
+  "created_at": "2026-12-02T14:44:10.417051+00:00",
+  "format": "tar-split",
+  "parts": [
+    {
+      "name": "webshop-optional-upstream-extras.tar.part-00001",
+      "bytes": 1992294400,
+      "sha256": "31ba8d62837504779d2b90977d68e9578ea8d9193eb6dd3f8d41ad76b715c311"
+    },
+    {
+      "name": "webshop-optional-upstream-extras.tar.part-00002",
+      "bytes": 1992294400,
+      "sha256": "e61fad490fabc4f59370de4c02ea65776a4f8142a4e9d5ad66b5352f1553df1a"
+    },
+    {
+      "name": "webshop-optional-upstream-extras.tar.part-00003",
+      "bytes": 1992294400,
+      "sha256": "ccbf3f89f5b8f2541ae9676ea4a0a8079ed48190191e0820a0338368f9e9328c"
+    },
+    {
+      "name": "webshop-optional-upstream-extras.tar.part-00004",
+      "bytes": 1172910080,
+      "sha256": "2c167db4ac5b8983a1c58c909bc26db9f836eb2fccb99bbef4931b282aee3898"
+    }
+  ],
+  "files": [
+    {
+      "path": "webshop-extras/resnet-image-features/feat_conv.pt",
+      "bytes": 5016210272,
+      "sha256": "8426ef18ca72077b17bf9bea0c4a2c60d49e7ee4056d0a569b9788461823f20f"
+    },
+    {
+      "path": "webshop-extras/resnet-image-features/feat_ids.pt",
+      "bytes": 149413167,
+      "sha256": "5761b7c7b7d32b659793c8fdb527a55761bdfa4b995f82f019ff8860a64c41e0"
+    },
+    {
+      "path": "webshop-extras/pretrained-baselines/choice_il_epoch9.pth",
+      "bytes": 449452759,
+      "sha256": "e05310f52002f4523ed7867fbb8a86179830310fa54aa8f73b94cd2c5b4ec5a0"
+    },
+    {
+      "path": "webshop-extras/pretrained-baselines/search_il_checkpoint_800.zip",
+      "bytes": 1534694972,
+      "sha256": "7b1d8a1bc3faf2a6ce0daf168f2b3f8ca77f88229cf2dbd7b650cf5eb50b190c"
+    },
+    {
+      "path": "webshop-extras-inventory.json",
+      "bytes": 2096,
+      "sha256": "bc289581be41d86d3753bfeb5daad96871a368aa2e3977a2e792ef4401e42ce2"
+    }
+  ]
+}

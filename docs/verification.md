@@ -4,11 +4,17 @@
 
 | 检查 | 当前证据 |
 | --- | --- |
-| 上游源码 | 三份快照共 843 个文件，逐文件大小/SHA-256 校验通过；无缺失与 LFS 指针 |
-| ALFWorld 数据 | 官方 downloader 六项资源已下载并校验；核心三份归档 CRC 检查及解包通过 |
-| 数据划分 | train 6,374 份轨迹/3,553 个游戏文件；valid_seen 251/140；valid_unseen 255/134。最终可运行任务数由上游环境过滤决定 |
-| 工具测试 | 初始 8 项测试通过，包括真实 HTTP Range、分片损坏、路径穿越与 Search-R1 原始 EM 评分 |
-| 环境交互 | 正在验证；不能从数据已齐全推导运行已通过 |
-| 大文件发布 | 正在获取与分片；以 Releases 的最终 `release-index.json` 及恢复后的整文件校验为准 |
+| 上游源码 | 三份快照共 843 个文件，大小/SHA-256、Git blob 与 14 个可执行位均通过；无缺失与 LFS 指针 |
+| 主资源 | 53 个 benchmark 文件和 2 个 Python/JDK 文件，78,396,752,127 字节；92 个原始字节分片全部发布 |
+| 大文件整体验证 | WebShop 全量商品、Wiki-18 语料、E5 索引 part_aa/part_ab 均在上传后逐字节回读，分片哈希与原始整文件 SHA-256 全部通过 |
+| ALFWorld | 官方 downloader 六项资源已校验；三份任务归档 CRC/解包通过；环境列出 train 3,553、valid_seen 140、valid_unseen 134 个游戏，各完成一次真实 reset/step |
+| Search-QA | 七类固定 FlashRAG 数据，14 个 JSONL 划分、352,645 条记录，全部哈希/解析/schema 通过；E5 + FAISS + HTTP + 原始 EM 链路在 3 条诊断语料通过，并核验 Bamboogle 125 条 |
+| WebShop | 全量商品/属性/人工指令已校验；1,000 商品预览完成真实 Lucene 搜索、点击和购买。预览有 13 个人工目标；未将预览统计作为全量结果 |
+| WebShop 索引构建 | 真实 1,000 商品的流式 id/contents 投影与执行固定上游代码的结果逐项一致；完整索引由提供的脚本在目标机生成 |
+| 额外资源 | 两份 ResNet 特征、两份旧 baseline 检查点全部收录，共 7,149,771,170 字节；50 条示例浏览日志原链接无法匿名获取，缺口已登记 |
+| 离线安装 | 三个环境使用打包 CPython 3.10/JDK 11，在禁止外网的独立网络命名空间内通过安装、pip check 与真实交互；Search-QA HTTP 测试仅启用本地 loopback |
+| 工具测试 | 10 项测试通过：真实 HTTP Range、两种分片恢复、损坏、覆盖/路径安全、流式 JSON 与原始 QA 评分等 |
 
-本地获取失败会写入 `acquisition.jsonl`，不会被自动计为完成。环境验证结果单独写 JSON；预览商品规模、检索语料规模和测试范围需要跟随结果保存。
+原始 JSON 位于 `evidence/preparation/` 和 `evidence/published-audit/`。公开执行版本、状态及链接位于 `evidence/preparation/actions-runs.json`，完整事实记录见 `experiments/preparation/record.md`。失败尝试保留，修正后的成功运行单独登记。
+
+这些检查验证数据传输和环境基本可运行性；未运行正式全量模型训练或性能评测。ALFWorld 的 Unity/视觉运行、训练 LLM 和目标 GPU/CUDA 栈需按后续实验配置单独准备。

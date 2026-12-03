@@ -1,0 +1,8 @@
+{
+  "asset_id": "search-qa-e5-index-part_ab",
+  "bytes": 21609402413,
+  "sha256": "b6d9bc943626fe7cb44de4c849e9379e7f272ab216c0552acbcf2390cc033c11",
+  "passed": true,
+  "timestamp": "2026-12-03T00:38:05.160498+00:00",
+  "scope": "All published chunk bytes streamed in order and matched to the upstream whole-file checksum"
+}

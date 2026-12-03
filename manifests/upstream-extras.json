@@ -1,0 +1,21 @@
+{
+  "scope": "WebShop optional upstream resources, acquired separately from the core benchmark profile",
+  "inventory_file": "webshop-extras-inventory.json",
+  "release": "assets-2026-12-02",
+  "download_bundles": [
+    "webshop-optional-upstream-extras.bundle.json"
+  ],
+  "included": [
+    "ResNet feat_conv.pt and feat_ids.pt",
+    "choice_il_epoch9.pth",
+    "search_il_checkpoint_800.zip"
+  ],
+  "sample_human_trajectories": {
+    "status": "unavailable_anonymously",
+    "source": "https://drive.google.com/drive/folders/16H7LZe2otq4qGnKw_Ic1dkt-o3U9Zsto",
+    "inventory_file": "webshop-sample-human-trajectories-inventory.json",
+    "attempts": "Two independent public-runner attempts, including the upstream setup.sh remaining_ok=True policy",
+    "impact": "Only the 50 example browser log files are unavailable; full product/attribute/instruction files and the separate official human-demonstration archive are included"
+  },
+  "visual_runtime_boundary": "ALFWorld Unity builds/ALFRED RGB frames and WebShop live image URLs require a separate visual runtime; the primary benchmark target is text interaction"
+}

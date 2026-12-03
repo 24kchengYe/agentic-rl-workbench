@@ -1,0 +1,19 @@
+{
+  "benchmark": "search-qa",
+  "kind": "engineering-smoke-test",
+  "passed": true,
+  "timestamp": "2026-12-03T00:32:00.799257+00:00",
+  "scope": "real E5 + FAISS on 3 synthetic documents; real upstream prompt/EM; not full-index evaluation",
+  "encoder": "intfloat/e5-base-v2",
+  "device": "cpu",
+  "fixture_documents": 3,
+  "bamboogle_records": 125,
+  "actions": [
+    "search",
+    "answer"
+  ],
+  "http_service": "real FastAPI/uvicorn loopback request",
+  "reward": 1.0,
+  "terminal": true,
+  "policy_evaluation": false
+}

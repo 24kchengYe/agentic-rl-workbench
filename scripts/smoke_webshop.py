@@ -71,7 +71,7 @@ def main():
     resources.mkdir(parents=True, exist_ok=True)
     documents = resources / "documents.jsonl"
     expected = "".join(json.dumps(index_doc(p)) + "\n" for p in products)
-    if documents.exists() and documents.read_text() != expected:
+    if documents.exists() and documents.read_text(encoding="utf-8") != expected:
         raise ValueError("Existing index documents differ")
     if not documents.exists():
         documents.write_text(expected, encoding="utf-8")

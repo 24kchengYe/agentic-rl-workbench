@@ -1,0 +1,555 @@
+{
+  "schema_version": 1,
+  "prefix": "wheelhouse-webshop-ubuntu22-x86_64-cp310",
+  "created_at": "2026-12-02T14:40:56.172873+00:00",
+  "format": "tar-split",
+  "parts": [
+    {
+      "name": "wheelhouse-webshop-ubuntu22-x86_64-cp310.tar.part-00001",
+      "bytes": 519557120,
+      "sha256": "e09d3d227e26c1f42cccbfb0e731faf9e3109276b8e538666c5c9d98a918aa74"
+    }
+  ],
+  "files": [
+    {
+      "path": "webshop/wheels/Cython-0.29.37-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_24_x86_64.whl",
+      "bytes": 1910402,
+      "sha256": "12192ab269e7185720f2d2f8894587bf1da4276db1b9b869e4622a093f18cae6"
+    },
+    {
+      "path": "webshop/wheels/Flask-2.1.2-py3-none-any.whl",
+      "bytes": 95235,
+      "sha256": "fad5b446feb0d6db6aec0c3184d16a8c1f6c3e464b511649c8918a9be100b4fe"
+    },
+    {
+      "path": "webshop/wheels/PySocks-1.7.1-py3-none-any.whl",
+      "bytes": 16725,
+      "sha256": "2725bd0a9925919b9b51739eea5f9e2bae91e83288108a9ad338b2e3a4435ee5"
+    },
+    {
+      "path": "webshop/wheels/PyYAML-6.0.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 751239,
+      "sha256": "ec031d5d2feb36d1d1a24380e4db6d43695f3748343d99434e6f5f9156aaa2ed"
+    },
+    {
+      "path": "webshop/wheels/Werkzeug-2.0.3-py3-none-any.whl",
+      "bytes": 289232,
+      "sha256": "1421ebfc7648a39a5c58c601b154165d05cf47a3cd0ccb70857cbdacf6c8f2b8"
+    },
+    {
+      "path": "webshop/wheels/annotated_doc-0.0.6-py3-none-any.whl",
+      "bytes": 5293,
+      "sha256": "361ca0950cc7082f53fa69e9328409f40a62c61e57e0a47e1825a08078a58a53"
+    },
+    {
+      "path": "webshop/wheels/annotated_types-0.8.0-py3-none-any.whl",
+      "bytes": 13427,
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+    },
+    {
+      "path": "webshop/wheels/attrs-26.1.0-py3-none-any.whl",
+      "bytes": 67548,
+      "sha256": "c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309"
+    },
+    {
+      "path": "webshop/wheels/beautifulsoup4-4.11.1-py3-none-any.whl",
+      "bytes": 128156,
+      "sha256": "58d5c3d29f5a36ffeb94f02f0d786cd53014cf9b3b3951d42e0080d8a9498d30"
+    },
+    {
+      "path": "webshop/wheels/blis-0.7.11-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 10171589,
+      "sha256": "ee493683e3043650d4413d531e79e580d28a3c7bdd184f1b9cfa565497bda1e7"
+    },
+    {
+      "path": "webshop/wheels/catalogue-2.0.10-py3-none-any.whl",
+      "bytes": 17325,
+      "sha256": "58c2de0020aa90f4a2da7dfad161bf7b3b054c86a5f09fcedc0b2b740c109a9f"
+    },
+    {
+      "path": "webshop/wheels/certifi-2026.11.20-py3-none-any.whl",
+      "bytes": 127913,
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+    },
+    {
+      "path": "webshop/wheels/charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "bytes": 263930,
+      "sha256": "b6dad86d938104f9d43404029e5fc8392f82762d171933be4f192a6008bffa53"
+    },
+    {
+      "path": "webshop/wheels/cleantext-1.1.4-py3-none-any.whl",
+      "bytes": 4869,
+      "sha256": "138a658a8084796793910c876140002435ffc7ce51a9abf28d2a6b059a7a4d13"
+    },
+    {
+      "path": "webshop/wheels/click-8.5.1-py3-none-any.whl",
+      "bytes": 126163,
+      "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+    },
+    {
+      "path": "webshop/wheels/cloudpathlib-0.26.0-py3-none-any.whl",
+      "bytes": 66408,
+      "sha256": "abcd7f54bcbb2fbb79c0e96b79241f08866760aee6276586882b3558672d571b"
+    },
+    {
+      "path": "webshop/wheels/cloudpickle-3.1.3-py3-none-any.whl",
+      "bytes": 22399,
+      "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb"
+    },
+    {
+      "path": "webshop/wheels/coloredlogs-15.0.1-py2.py3-none-any.whl",
+      "bytes": 46018,
+      "sha256": "612ee75c546f53e92e70049c9dbfcc18c935a2b9a53b66085ce9ef6a6e5c0934"
+    },
+    {
+      "path": "webshop/wheels/commonmark-0.9.2-py2.py3-none-any.whl",
+      "bytes": 51416,
+      "sha256": "cc7dfaea4557c79e32ce1ad36727185ea8cfe9c7e797cf79297c5cdffe6c7f5a"
+    },
+    {
+      "path": "webshop/wheels/confection-0.1.5-py3-none-any.whl",
+      "bytes": 35451,
+      "sha256": "e29d3c3f8eac06b3f77eb9dfb4bf2fc6bcc9622a98ca00a698e3d019c6430b14"
+    },
+    {
+      "path": "webshop/wheels/cymem-2.0.16-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 241159,
+      "sha256": "b42bafb5a82599a3200660a40a1bd4644ca74d0f702fd61e5f5428be741f4c9c"
+    },
+    {
+      "path": "webshop/wheels/defusedxml-0.7.1-py2.py3-none-any.whl",
+      "bytes": 25604,
+      "sha256": "a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61"
+    },
+    {
+      "path": "webshop/wheels/en_core_web_sm-3.7.1-py3-none-any.whl",
+      "bytes": 12803381,
+      "sha256": "86cc141f63942d4b2c5fcee06630fd6f904788d2f0ab005cce45aadb8fb73889"
+    },
+    {
+      "path": "webshop/wheels/exceptiongroup-1.3.2-py3-none-any.whl",
+      "bytes": 16854,
+      "sha256": "41c6a70dfec22050d3d8b43386b059a4dc0bca3f3d40a40971cb206fff1785af"
+    },
+    {
+      "path": "webshop/wheels/faiss_cpu-1.8.0.post1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 27045888,
+      "sha256": "adae0f1b144e7216da696f14bc4991ca4300c94baaa59247c3d322588e661c95"
+    },
+    {
+      "path": "webshop/wheels/filelock-4.1.0-py3-none-any.whl",
+      "bytes": 133003,
+      "sha256": "2ce9818e3e2d8f284c1a964414447ef148d42a5fd5e2a477a7118e574b293ec1"
+    },
+    {
+      "path": "webshop/wheels/flatbuffers-25.12.19-py2.py3-none-any.whl",
+      "bytes": 26661,
+      "sha256": "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
+    },
+    {
+      "path": "webshop/wheels/fsspec-2026.9.0-py3-none-any.whl",
+      "bytes": 221738,
+      "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
+    },
+    {
+      "path": "webshop/wheels/gym-0.24.0-py3-none-any.whl",
+      "bytes": 790685,
+      "sha256": "0e8f7fe7df67c9423f027aae89d9bae64a33bf8cf01c52a8674e30a8a4cce82c"
+    },
+    {
+      "path": "webshop/wheels/gym_notices-0.1.0-py3-none-any.whl",
+      "bytes": 3349,
+      "sha256": "a943af4446cb619d04fd1e470b9272b4473e08a06d1c7cc9005755a4a0b8c905"
+    },
+    {
+      "path": "webshop/wheels/h11-0.16.0-py3-none-any.whl",
+      "bytes": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+    },
+    {
+      "path": "webshop/wheels/hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 4292483,
+      "sha256": "29dab7c904cd1914a0439c6e1306c12c7497c8bd32290fbe563ebf51ca4b6d6d"
+    },
+    {
+      "path": "webshop/wheels/huggingface_hub-0.36.2-py3-none-any.whl",
+      "bytes": 566395,
+      "sha256": "48f0c8eac16145dfce371e9d2d7772854a4f591bcb56c9cf548accf531d54270"
+    },
+    {
+      "path": "webshop/wheels/humanfriendly-10.0-py2.py3-none-any.whl",
+      "bytes": 86794,
+      "sha256": "1697e1a8a8f550fd43c2865cd84542fc175a61dcb779b6fee18cf6b6ccba1477"
+    },
+    {
+      "path": "webshop/wheels/idna-3.20-py3-none-any.whl",
+      "bytes": 69583,
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"
+    },
+    {
+      "path": "webshop/wheels/itsdangerous-2.2.0-py3-none-any.whl",
+      "bytes": 16234,
+      "sha256": "c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef"
+    },
+    {
+      "path": "webshop/wheels/jinja2-3.1.6-py3-none-any.whl",
+      "bytes": 134899,
+      "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+    },
+    {
+      "path": "webshop/wheels/joblib-1.6.0-py3-none-any.whl",
+      "bytes": 306115,
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba"
+    },
+    {
+      "path": "webshop/wheels/langcodes-3.5.1-py3-none-any.whl",
+      "bytes": 183050,
+      "sha256": "b6a9c25c603804e2d169165091d0cdb23934610524a21d226e4f463e8e958a72"
+    },
+    {
+      "path": "webshop/wheels/lightgbm-4.5.0-py3-none-manylinux_2_28_x86_64.whl",
+      "bytes": 3552481,
+      "sha256": "960a0e7c077de0ca3053f1325d3edfc92ea815acf5176adcacdea0f635aeef9b"
+    },
+    {
+      "path": "webshop/wheels/markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 20712,
+      "sha256": "d1aca03ede943eb80ab3d63bb082c84b7aab85ea83bd0fd0c200260945fb49d9"
+    },
+    {
+      "path": "webshop/wheels/mpmath-1.3.0-py3-none-any.whl",
+      "bytes": 536198,
+      "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+    },
+    {
+      "path": "webshop/wheels/murmurhash-1.0.16-cp310-cp310-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl",
+      "bytes": 124444,
+      "sha256": "e73e1dc9b02aaff40c063626b755e96066b61f896c9016eff25e90b7980b2bdc"
+    },
+    {
+      "path": "webshop/wheels/networkx-3.4.2-py3-none-any.whl",
+      "bytes": 1723263,
+      "sha256": "df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f"
+    },
+    {
+      "path": "webshop/wheels/nltk-3.10.4-py3-none-any.whl",
+      "bytes": 1722994,
+      "sha256": "769ba5413f265b7d3e87cd163cc28efa01e29eeef8bb6080bc907949d9fcfb51"
+    },
+    {
+      "path": "webshop/wheels/nmslib-2.1.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 1053086,
+      "sha256": "853a0fb528f9bc69a2f076e025f708410a2d1031fb9d0b417208dd5ab401ff66"
+    },
+    {
+      "path": "webshop/wheels/numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 18240889,
+      "sha256": "ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f"
+    },
+    {
+      "path": "webshop/wheels/onnxruntime-1.19.2-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 13170428,
+      "sha256": "e3a4ce906105d99ebbe817f536d50a91ed8a4d1592553f49b3c23c4be2560ae6"
+    },
+    {
+      "path": "webshop/wheels/outcome-1.3.0.post0-py2.py3-none-any.whl",
+      "bytes": 10692,
+      "sha256": "e771c5ce06d1415e356078d3bdd68523f284b4ce5419828922b6871e65eda82b"
+    },
+    {
+      "path": "webshop/wheels/packaging-26.4-py3-none-any.whl",
+      "bytes": 140049,
+      "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+    },
+    {
+      "path": "webshop/wheels/pandas-1.5.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 12062104,
+      "sha256": "7a0a56cef15fd1586726dace5616db75ebcfec9179a3a55e78f72c5639fa2a23"
+    },
+    {
+      "path": "webshop/wheels/pip-23.3.2-py3-none-any.whl",
+      "bytes": 2109393,
+      "sha256": "5052d7889c1f9d05224cd41741acb7c5d6fa735ab34e339624a614eaaa7e7d76"
+    },
+    {
+      "path": "webshop/wheels/preshed-3.0.15-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 847170,
+      "sha256": "c3fd02857b958c86b37686af6f6e5e7283eba2c96c681389335149c6a29d7589"
+    },
+    {
+      "path": "webshop/wheels/protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl",
+      "bytes": 343223,
+      "sha256": "89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2"
+    },
+    {
+      "path": "webshop/wheels/pybind11-3.1.0-py3-none-any.whl",
+      "bytes": 319402,
+      "sha256": "b8488090f8acffbcb6b5d6a85571a6827a0a2981ffb75e5a0b27b87c4a6b7dd0"
+    },
+    {
+      "path": "webshop/wheels/pydantic-2.14.4-py3-none-any.whl",
+      "bytes": 494865,
+      "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc"
+    },
+    {
+      "path": "webshop/wheels/pydantic_core-2.50.5-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 2260958,
+      "sha256": "92c0ebab606f982730aaaa741a30cd5e0f68dc7c005a5baa9b332fc182232c61"
+    },
+    {
+      "path": "webshop/wheels/pygments-2.21.0-py3-none-any.whl",
+      "bytes": 1250147,
+      "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+    },
+    {
+      "path": "webshop/wheels/pyjnius-1.7.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 1557426,
+      "sha256": "95049134096a0431a9fc91a350f36da3155946e30b205573144f5e6418e692d1"
+    },
+    {
+      "path": "webshop/wheels/pyserini-0.17.0-py3-none-any.whl",
+      "bytes": 109479036,
+      "sha256": "95d8edc9720b9c2d237156b11d8596f1ff72044b1db465a7b9ee0d63f865b486"
+    },
+    {
+      "path": "webshop/wheels/python_dateutil-3.0.0-py2.py3-none-any.whl",
+      "bytes": 94659,
+      "sha256": "3c79630202e4152c6add678446984236efe4f57e84d8e892aab0637bab82e9fd"
+    },
+    {
+      "path": "webshop/wheels/pytz-2026.6-py2.py3-none-any.whl",
+      "bytes": 506321,
+      "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3"
+    },
+    {
+      "path": "webshop/wheels/rank_bm25-0.2.2-py3-none-any.whl",
+      "bytes": 8584,
+      "sha256": "7bd4a95571adadfc271746fa146a4bcfd89c0cf731e49c3d1ad863290adbe8ae"
+    },
+    {
+      "path": "webshop/wheels/regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+      "bytes": 797643,
+      "sha256": "4fb41211d2333eb930a51e0546a65999761cf1f572a4da56ef9b8a62966c06f2"
+    },
+    {
+      "path": "webshop/wheels/requests-2.32.5-py3-none-any.whl",
+      "bytes": 64738,
+      "sha256": "2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6"
+    },
+    {
+      "path": "webshop/wheels/rich-12.4.4-py3-none-any.whl",
+      "bytes": 232023,
+      "sha256": "d2bbd99c320a2532ac71ff6a3164867884357da3e3301f0240090c5d2fdac7ec"
+    },
+    {
+      "path": "webshop/wheels/safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 516040,
+      "sha256": "fd6f3f93c9a0a7cc2788ee63fb763353d4bd2e89b0751bc78fcf7dda00bea774"
+    },
+    {
+      "path": "webshop/wheels/scikit_learn-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 10827807,
+      "sha256": "0ee107923a623b9f517754ea2f69ea3b62fc898a3641766cb7deb2f2ce450161"
+    },
+    {
+      "path": "webshop/wheels/scipy-1.11.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 36442040,
+      "sha256": "933baf588daa8dc9a92c20a0be32f56d43faf3d1a60ab11b3f08c356430f6e56"
+    },
+    {
+      "path": "webshop/wheels/selenium-4.25.0-py3-none-any.whl",
+      "bytes": 9693127,
+      "sha256": "3798d2d12b4a570bc5790163ba57fef10b2afee958bf1d80f2a3cf07c4141f33"
+    },
+    {
+      "path": "webshop/wheels/sentencepiece-0.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 1301537,
+      "sha256": "1380ce6540a368de2ef6d7e6ba14ba8f3258df650d39ba7d833b79ee68a52040"
+    },
+    {
+      "path": "webshop/wheels/setuptools-69.5.1-py3-none-any.whl",
+      "bytes": 894566,
+      "sha256": "c636ac361bc47580504644275c9ad802c50415c7522212252c033bd15f301f32"
+    },
+    {
+      "path": "webshop/wheels/setuptools-84.2.1-py3-none-any.whl",
+      "bytes": 876263,
+      "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+    },
+    {
+      "path": "webshop/wheels/shellingham-1.5.4-py2.py3-none-any.whl",
+      "bytes": 9755,
+      "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686"
+    },
+    {
+      "path": "webshop/wheels/six-1.17.0-py2.py3-none-any.whl",
+      "bytes": 11050,
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+    },
+    {
+      "path": "webshop/wheels/smart_open-7.7.1-py3-none-any.whl",
+      "bytes": 65061,
+      "sha256": "cb62dc45f519bf39b612564d326d2a17556f3a6056e3c3a86a07215d670d45bc"
+    },
+    {
+      "path": "webshop/wheels/sniffio-1.3.1-py3-none-any.whl",
+      "bytes": 10235,
+      "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2"
+    },
+    {
+      "path": "webshop/wheels/sortedcontainers-2.4.0-py2.py3-none-any.whl",
+      "bytes": 29575,
+      "sha256": "a163dcaede0f1c021485e957a39245190e74249897e2ae4b2aa38595db237ee0"
+    },
+    {
+      "path": "webshop/wheels/soupsieve-2.10-py3-none-any.whl",
+      "bytes": 38019,
+      "sha256": "8596eb8967d744174820280fa62b4542a2e955bfaccca73ed8a13c6eb8e9b502"
+    },
+    {
+      "path": "webshop/wheels/spacy-3.7.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 6606864,
+      "sha256": "6a7dbfbca42c1c128fefa6832631fe49e11c850e963af99229f14e2d0ae94f34"
+    },
+    {
+      "path": "webshop/wheels/spacy_legacy-3.0.12-py2.py3-none-any.whl",
+      "bytes": 29971,
+      "sha256": "476e3bd0d05f8c339ed60f40986c07387c0a71479245d6d0f4298dbd52cda55f"
+    },
+    {
+      "path": "webshop/wheels/spacy_loggers-1.0.5-py3-none-any.whl",
+      "bytes": 22343,
+      "sha256": "196284c9c446cc0cdb944005384270d775fdeaf4f494d8e269466cfa497ef645"
+    },
+    {
+      "path": "webshop/wheels/srsly-2.5.6-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "bytes": 1187034,
+      "sha256": "f440ba7238a5240bac30ec8c515af41c07efb399897b0ade0a35aa35d49eb066"
+    },
+    {
+      "path": "webshop/wheels/sympy-1.14.0-py3-none-any.whl",
+      "bytes": 6299353,
+      "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+    },
+    {
+      "path": "webshop/wheels/thefuzz-0.19.0-py2.py3-none-any.whl",
+      "bytes": 17813,
+      "sha256": "4fcdde8e40f5ca5e8106bc7665181f9598a9c8b18b0a4d38c41a095ba6788972"
+    },
+    {
+      "path": "webshop/wheels/thinc-8.2.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 922374,
+      "sha256": "54bac2ba23b208fdaf267cd6113d26a5ecbb3b0e0c6015dff784ae6a9c5e78ca"
+    },
+    {
+      "path": "webshop/wheels/threadpoolctl-3.8.0-py3-none-any.whl",
+      "bytes": 32091,
+      "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da"
+    },
+    {
+      "path": "webshop/wheels/tokenizers-0.20.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "bytes": 2994038,
+      "sha256": "1fd9fee817f655a8f50049f685e224828abfadd436b8ff67979fc1d054b435f1"
+    },
+    {
+      "path": "webshop/wheels/torch-2.4.0+cpu-cp310-cp310-linux_x86_64.whl",
+      "bytes": 195028462,
+      "sha256": "0e59377b27823dda6d26528febb7ca06fc5b77816eaa58b4420cc8785e33d4ce"
+    },
+    {
+      "path": "webshop/wheels/tqdm-4.67.1-py3-none-any.whl",
+      "bytes": 78540,
+      "sha256": "26445eca388f82e72884e0d580d5464cd801a3ea01e63e5601bdff9ba6a48de2"
+    },
+    {
+      "path": "webshop/wheels/transformers-4.45.2-py3-none-any.whl",
+      "bytes": 9881312,
+      "sha256": "c551b33660cfc815bae1f9f097ecfd1e65be623f13c6ee0dda372bd881460210"
+    },
+    {
+      "path": "webshop/wheels/trio-0.35.0-py3-none-any.whl",
+      "bytes": 513178,
+      "sha256": "9a062a029487c1bdbcc1b2543b729a0bde857ce478b1512c84f391f628e0c5c9"
+    },
+    {
+      "path": "webshop/wheels/trio_websocket-0.12.2-py3-none-any.whl",
+      "bytes": 21221,
+      "sha256": "df605665f1db533f4a386c94525870851096a223adcb97f72a07e8b4beba45b6"
+    },
+    {
+      "path": "webshop/wheels/typer-0.24.2-py3-none-any.whl",
+      "bytes": 55977,
+      "sha256": "b618bc3d721f9a8d30f3e05565be26416d06e9bcc29d49bc491dc26aba674fa8"
+    },
+    {
+      "path": "webshop/wheels/typer_slim-0.24.0-py3-none-any.whl",
+      "bytes": 3394,
+      "sha256": "d5d7ee1ee2834d5020c7c616ed5e0d0f29b9a4b1dd283bdebae198ec09778d0e"
+    },
+    {
+      "path": "webshop/wheels/typing_extensions-4.16.0-py3-none-any.whl",
+      "bytes": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+    },
+    {
+      "path": "webshop/wheels/typing_inspection-0.4.5-py3-none-any.whl",
+      "bytes": 14874,
+      "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+    },
+    {
+      "path": "webshop/wheels/tzdata-2026.6-py2.py3-none-any.whl",
+      "bytes": 348210,
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+    },
+    {
+      "path": "webshop/wheels/urllib3-2.8.0-py3-none-any.whl",
+      "bytes": 135717,
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3"
+    },
+    {
+      "path": "webshop/wheels/wasabi-1.1.3-py3-none-any.whl",
+      "bytes": 27880,
+      "sha256": "f76e16e8f7e79f8c4c8be49b4024ac725713ab10cd7f19350ad18a8e3f71728c"
+    },
+    {
+      "path": "webshop/wheels/weasel-0.4.3-py3-none-any.whl",
+      "bytes": 50757,
+      "sha256": "08f65b5d0dbded4879e08a64882de9b9514753d9eaa4c4e2a576e33666ac12cf"
+    },
+    {
+      "path": "webshop/wheels/websocket_client-1.9.2-py3-none-any.whl",
+      "bytes": 95786,
+      "sha256": "e1a673830a9c7bfa47b1cd3d5e4178f4c9651d80a4eab02c9c23a1c3ec6250ce"
+    },
+    {
+      "path": "webshop/wheels/wheel-0.38.4-py3-none-any.whl",
+      "bytes": 36051,
+      "sha256": "b60533f3f5d530e971d6737ca6d58681ee434818fab630c83a734bb10c083ce8"
+    },
+    {
+      "path": "webshop/wheels/wrapt-2.5.2-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+      "bytes": 231522,
+      "sha256": "0fa61d2f1033039aa47f8f1b4e076ca3c9d0fc08e448c4b1bd06d8b59da89cbf"
+    },
+    {
+      "path": "webshop/wheels/wsproto-1.3.2-py3-none-any.whl",
+      "bytes": 24405,
+      "sha256": "61eea322cdf56e8cc904bd3ad7573359a242ba65688716b0710a5eb12beab584"
+    },
+    {
+      "path": "webshop/requirements.lock.txt",
+      "bytes": 1821,
+      "sha256": "7bf21c0ebbc389050a1fe52f771d40ddcb9d1bbde30a8895fd0093517d21dd19"
+    },
+    {
+      "path": "webshop/build-platform.json",
+      "bytes": 154,
+      "sha256": "f9bcb1d1b7f7ed2220dab1c612526d4b59104e2aced6be27945eb902a4f2f2b9"
+    },
+    {
+      "path": "evidence/webshop.json",
+      "bytes": 482,
+      "sha256": "5f1c83070bb3b03bd92f8076daea53ecaeca214ade266a08c07713ce55740f01"
+    }
+  ]
+}

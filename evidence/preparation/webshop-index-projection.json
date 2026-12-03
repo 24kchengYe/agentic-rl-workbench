@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "timestamp": "2026-12-02T14:46:19.621755+00:00",
+  "scope": "Every id/contents pair in the real 1,000-product fixture compared with pinned upstream load_products and converter",
+  "products": 1000,
+  "full_catalog_evaluated": false
+}

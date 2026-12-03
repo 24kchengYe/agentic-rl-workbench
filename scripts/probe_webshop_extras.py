@@ -76,7 +76,7 @@ def main():
         acquired.append({"path": inventory_path.name, "bytes": inventory_path.stat().st_size, "sha256": sha256(inventory_path)})
         prefix = "webshop-" + args.only_role if args.only_role else "webshop-optional-upstream-extras"
         manifest = Path(pack(args.output, acquired, args.output / "packages", prefix))
-        parts = json.loads(manifest.read_text())["parts"]
+        parts = json.loads(manifest.read_text(encoding="utf-8"))["parts"]
         for path in [manifest] + [manifest.parent / p["name"] for p in parts]:
             subprocess.run(["gh", "release", "upload", args.tag, str(path)], check=True)
 

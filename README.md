@@ -4,31 +4,34 @@
 
 这里同时保存完整上游源码快照、固定版本的数据/模型清单、离线搬运工具和环境验证脚本。以后自己的算法、数据处理和实验入口也放在这个仓库中。大文件通过本仓库 [Releases](https://github.com/24kchengYe/agentic-rl-workbench/releases) 分发。
 
-> 初次打包与环境验证正在进行。只有校验命令成功，才表示本地资源齐全；下载清单或成功解包本身不代表环境已经运行通过。最新结果见 `docs/verification.md`。
+三套主要数据及模型已发布，三个环境均已通过**禁止外网访问的 Linux 安装与交互验证**。原始资源、版本锁、校验和及证据均保留，见 [验证范围](docs/verification.md)。
 
 | Benchmark | 固定源码 | 资源范围 |
 | --- | --- | --- |
 | ALFWorld | `third_party/alfworld` | 官方三份任务归档、PDDL/TextWorld 逻辑、训练与验证划分、额外轨迹、预训练 agent、检测器 |
 | Search-QA | `third_party/search-r1` | NQ、TriviaQA、HotpotQA、PopQA、2Wiki、MuSiQue、Bamboogle 的所有可用划分，Wikipedia 2018 语料、E5 模型及官方精确检索索引 |
-| WebShop | `third_party/webshop` | 全量商品/属性/人工指令、1,000 商品预览、人工示范、spaCy sm/lg；Lucene 索引在本地构建 |
+| WebShop | `third_party/webshop` | 全量商品/属性/人工指令、1,000 商品预览、人工示范、spaCy sm/lg，另附 ResNet 特征与原始 baseline 检查点；Lucene 索引在本地构建 |
 
 Search-QA 在本仓库指 Agentic RL 常用的 Search-R1 搜索问答设置。三个源码目录是**完整文件快照**，不是子模块或空壳；原始 README、许可证、训练脚本、测试、配置和附带资源均保留。具体提交和逐文件 SHA-256 见 `manifests/sources.lock.json`。
 
 ## 资源获取与检查
 
 ```bash
-git clone https://github.com/24kchengYe/agentic-rl-workbench.git
+git clone --config core.autocrlf=false https://github.com/24kchengYe/agentic-rl-workbench.git
 cd agentic-rl-workbench
 python -m pip install -e '.[download]'
 python -m workbench sources
-python -m workbench list
-python -m workbench fetch --profile all --asset-root /data/agentic-rl-assets
+python scripts/fetch_offline_kit.py --asset-root /data/agentic-rl-assets --parts /data/transfer
 python -m workbench verify --profile all --asset-root /data/agentic-rl-assets
 ```
 
-`all` 包括全量官方 E5 索引。若只需要逐项准备，可使用 `alfworld-all`、`webshop-all` 或 `search-qa-full`。资源使用固定提交、断点续传及 SHA-256 校验；已有内容冲突时保留文件并报错。
+一键准备会从本仓库 Releases 获取主要资源、Python/JDK、三个已测试依赖包和单独登记的 WebShop 额外资源。主要资源约 **78.40 GB**，WebShop 特征/旧检查点约 **7.15 GB**，依赖包约 **0.97 GB**。完整搬运约 87 GB，解包与索引需要额外空间。
 
-运行环境目标为 **Linux x86_64 + Python 3.10**，Windows 可用于下载、校验和搬运，实际环境建议在 Linux/WSL2 运行。离线安装、启动和硬件说明见 [内网部署](docs/offline.md)。视觉版 ALFWorld、WebShop 图片特征和旧 baseline 检查点的额外资源状态见 [范围清单](docs/coverage.md)。
+也可从上游按固定版本重建：`python -m workbench fetch --profile all --asset-root /data/agentic-rl-assets`。逐项 profile 包括 `alfworld-all`、`webshop-all`、`search-qa-full`；`all` 包括官方完整 E5 索引。资源使用断点续传和 SHA-256 校验；已有内容冲突时保留文件并报错。
+
+离线依赖包已验证目标为 **Ubuntu 22.04 x86_64 + CPython 3.10**。Windows 可下载、校验和搬运，实际环境建议在 Linux/WSL2 运行。离线安装、启动和硬件说明见 [内网部署](docs/offline.md)。视觉资源范围见 [范围清单](docs/coverage.md)。
+
+上游另有 50 条示例浏览日志的 Drive 链接，目前无法匿名获取，已在范围清单中明确登记；全量任务数据、单独的人工示范归档、图像特征和旧 baseline 权重均已收录。
 
 ## 后续代码与数据
 
@@ -39,7 +42,7 @@ python -m workbench verify --profile all --asset-root /data/agentic-rl-assets
 - `data/README.md`：数据登记和共享说明，数据本体默认不入 Git。
 - `manifests/`：来源、版本、划分、大小与校验和。
 
-Git 仓库保存可审阅代码与小型公开样例；较大的公开数据/模型用 Releases。内网数据、账号信息、访问令牌和未获授权公开的数据请保存在内网。修改上游集成时，优先在 `src/` 或独立补丁中实现，保留快照可校验。
+Git 仓库保存可审阅代码与小型公开样例；较大的公开数据/模型用 Releases。后续传输与升级方法见 [持续使用这个项目](docs/contributing.md)。修改上游集成时，优先在 `src/` 或独立补丁中实现，保留快照可校验。
 
 ## 许可证
 

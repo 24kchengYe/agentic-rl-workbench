@@ -17,7 +17,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     os.environ["ALFWORLD_DATA"] = str(args.asset_root / "runtime/alfworld")
-    config = yaml.safe_load((repository_root() / "third_party/alfworld/configs/base_config.yaml").read_text())
+    config = yaml.safe_load((repository_root() / "third_party/alfworld/configs/base_config.yaml").read_text(encoding="utf-8"))
     config["general"]["use_cuda"] = False
     config["dataset"]["num_train_games"] = -1
     config["dataset"]["num_eval_games"] = -1
