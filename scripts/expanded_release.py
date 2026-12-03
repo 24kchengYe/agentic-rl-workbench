@@ -36,7 +36,7 @@ def rate_wait(error):
     return False
 
 
-def api(method, path, payload=None):
+def api(method, path, payload=None, missing_ok=False):
     data = json.dumps(payload).encode() if payload is not None else None
     for attempt in range(8):
         request = urllib.request.Request('https://api.github.com/repos/' + os.environ['GH_REPO'] + path,
@@ -46,6 +46,8 @@ def api(method, path, payload=None):
             with urllib.request.urlopen(request, timeout=90) as response:
                 return json.load(response)
         except urllib.error.HTTPError as error:
+            if error.code == 404 and missing_ok:
+                return None
             if rate_wait(error):
                 continue
             if error.code < 500:
@@ -66,6 +68,8 @@ def load_plan(tag):
         return read_json(repository_root() / "manifests" / (tag + ".json"))
     if tag.startswith("expanded-probe-"):
         return {"release_tag": tag, "kind": "discovery", "jobs": ["urls", "webshop-images"]}
+    if tag.startswith('expanded-images-'):
+        return read_json(repository_root() / 'manifests' / (tag + '.json'))
     raise ValueError("No frozen acquisition plan for this tag")
 
 
@@ -84,6 +88,8 @@ def raw_jobs(plan):
 
 def indices(tag=None):
     plan = load_plan(selected_tag(tag))
+    if plan.get('kind') == 'images':
+        return list(range(math.ceil(len(plan['shards']) / plan['shards_per_job'])))
     return list(range(len(plan["jobs"] if plan.get("kind") == "discovery" else raw_jobs(plan))))
 
 
@@ -243,6 +249,9 @@ def finalize_raw(tag, output):
 def mirror(index, tag, output):
     if tag.startswith("expanded-raw-"):
         mirror_raw(index, tag)
+    elif tag.startswith('expanded-images-'):
+        from scripts.expanded_images import mirror as images
+        images(index, tag, output)
     else:
         from scripts.expansion_discovery import mirror as discover
         discover(index, tag, output)
@@ -251,6 +260,9 @@ def mirror(index, tag, output):
 def finalize(tag, output):
     if tag.startswith("expanded-raw-"):
         finalize_raw(tag, output)
+    elif tag.startswith('expanded-images-'):
+        from scripts.expanded_images import finalize as images_finish
+        images_finish(tag, output)
     else:
         from scripts.expansion_discovery import finalize as finish
         finish(tag, output)

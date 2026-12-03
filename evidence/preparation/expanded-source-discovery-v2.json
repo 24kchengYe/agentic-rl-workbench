@@ -1,0 +1,1935 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-03T09:46:17.417407+00:00",
+  "plan_sha256": "bdca4b97e25d96f009a4e9704b3a8d5fb589db3dcd32a7e256516c45c1a69e84",
+  "producer_commit": "5f3e0bd3b008e8ad722dbace2e385add2a2daec3",
+  "probes": [
+    {
+      "id": "nq-original-train-0",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-00.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-1",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-01.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-2",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-02.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-3",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-03.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-4",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-04.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-5",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-05.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-6",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-06.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-7",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-07.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-8",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-08.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-9",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-09.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-10",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-10.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-11",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-11.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-12",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-12.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-13",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-13.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-14",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-14.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-15",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-15.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-16",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-16.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-17",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-17.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-18",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-18.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-19",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-19.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-20",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-20.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-21",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-21.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-22",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-22.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-23",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-23.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-24",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-24.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-25",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-25.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-26",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-26.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-27",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-27.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-28",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-28.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-29",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-29.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-30",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-30.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-31",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-31.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-32",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-32.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-33",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-33.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-34",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-34.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-35",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-35.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-36",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-36.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-37",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-37.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-38",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-38.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-39",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-39.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-40",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-40.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-41",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-41.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-42",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-42.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-43",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-43.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-44",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-44.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-45",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-45.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-46",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-46.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-47",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-47.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-48",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-48.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-train-49",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/train/nq-train-49.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "402",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-dev-0",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/dev/nq-dev-00.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "398",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-dev-1",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/dev/nq-dev-01.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "398",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-dev-2",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/dev/nq-dev-02.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "398",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-dev-3",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/dev/nq-dev-03.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "398",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-original-dev-4",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0/dev/nq-dev-04.jsonl.gz",
+      "role": "Original NQ HTML/annotations; public object-name pattern from original dataset builders",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "398",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "nq-simplified",
+      "url": "https://storage.googleapis.com/natural_questions/v1.0-simplified/simplified-nq-train.jsonl.gz",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 403,
+          "content_type": "application/xml; charset=UTF-8",
+          "content_range": null,
+          "content_length": "415",
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "3c3f786d6c2076657273696f6e3d27312e302720656e636f64696e673d275554"
+        }
+      ]
+    },
+    {
+      "id": "hotpot_train_v1.1.json-http",
+      "url": "http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_train_v1.1.json",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "hotpot_train_v1.1.json-https",
+      "url": "https://curtis.ml.cmu.edu/datasets/hotpot/hotpot_train_v1.1.json",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "hotpot_dev_distractor_v1.json-http",
+      "url": "http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "hotpot_dev_distractor_v1.json-https",
+      "url": "https://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "hotpot_dev_fullwiki_v1.json-http",
+      "url": "http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_fullwiki_v1.json",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "hotpot_dev_fullwiki_v1.json-https",
+      "url": "https://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_fullwiki_v1.json",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "hotpot_test_fullwiki_v1.json-http",
+      "url": "http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_test_fullwiki_v1.json",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "hotpot_test_fullwiki_v1.json-https",
+      "url": "https://curtis.ml.cmu.edu/datasets/hotpot/hotpot_test_fullwiki_v1.json",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "triviaqa-rc.tar.gz-https",
+      "url": "https://nlp.cs.washington.edu/triviaqa/data/triviaqa-rc.tar.gz",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "triviaqa-rc.tar.gz-http",
+      "url": "http://nlp.cs.washington.edu/triviaqa/data/triviaqa-rc.tar.gz",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "triviaqa-unfiltered.tar.gz-https",
+      "url": "https://nlp.cs.washington.edu/triviaqa/data/triviaqa-unfiltered.tar.gz",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "triviaqa-unfiltered.tar.gz-http",
+      "url": "http://nlp.cs.washington.edu/triviaqa/data/triviaqa-unfiltered.tar.gz",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectionError"
+        },
+        {
+          "error_type": "ConnectionError"
+        }
+      ]
+    },
+    {
+      "id": "enwiki-20171001-pages-meta-current-withlinks-processed.tar.bz2-https",
+      "url": "https://nlp.stanford.edu/projects/hotpotqa/enwiki-20171001-pages-meta-current-withlinks-processed.tar.bz2",
+      "bytes": 7413895794,
+      "md5": "62b8027b5803173d4383669d8d162509",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectTimeout"
+        },
+        {
+          "error_type": "ConnectTimeout"
+        }
+      ]
+    },
+    {
+      "id": "enwiki-20171001-pages-meta-current-withlinks-processed.tar.bz2-http",
+      "url": "http://nlp.stanford.edu/projects/hotpotqa/enwiki-20171001-pages-meta-current-withlinks-processed.tar.bz2",
+      "bytes": 7413895794,
+      "md5": "62b8027b5803173d4383669d8d162509",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectTimeout"
+        },
+        {
+          "error_type": "ConnectTimeout"
+        }
+      ]
+    },
+    {
+      "id": "enwiki-20171001-pages-meta-current-withlinks-abstracts.tar.bz2-https",
+      "url": "https://nlp.stanford.edu/projects/hotpotqa/enwiki-20171001-pages-meta-current-withlinks-abstracts.tar.bz2",
+      "bytes": 1553565403,
+      "md5": "01edf64cd120ecc03a2745352779514c",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectTimeout"
+        },
+        {
+          "error_type": "ConnectTimeout"
+        }
+      ]
+    },
+    {
+      "id": "enwiki-20171001-pages-meta-current-withlinks-abstracts.tar.bz2-http",
+      "url": "http://nlp.stanford.edu/projects/hotpotqa/enwiki-20171001-pages-meta-current-withlinks-abstracts.tar.bz2",
+      "bytes": 1553565403,
+      "md5": "01edf64cd120ecc03a2745352779514c",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectTimeout"
+        },
+        {
+          "error_type": "ConnectTimeout"
+        }
+      ]
+    },
+    {
+      "id": "enwiki-20171001-pages-meta-current.xml.bz2-https",
+      "url": "https://nlp.stanford.edu/projects/hotpotqa/enwiki-20171001-pages-meta-current.xml.bz2",
+      "bytes": 27991685710,
+      "md5": "4daab7303ea57b6f40cd139b3a640d0d",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectTimeout"
+        },
+        {
+          "error_type": "ConnectTimeout"
+        }
+      ]
+    },
+    {
+      "id": "enwiki-20171001-pages-meta-current.xml.bz2-http",
+      "url": "http://nlp.stanford.edu/projects/hotpotqa/enwiki-20171001-pages-meta-current.xml.bz2",
+      "bytes": 27991685710,
+      "md5": "4daab7303ea57b6f40cd139b3a640d0d",
+      "anonymous": true,
+      "attempts": [
+        {
+          "error_type": "ConnectTimeout"
+        },
+        {
+          "error_type": "ConnectTimeout"
+        }
+      ]
+    },
+    {
+      "id": "ai2thor-2.1.0-Linux64",
+      "url": "https://s3-us-west-2.amazonaws.com/ai2-thor/builds/thor-201909061227-Linux64.zip",
+      "bytes": 409586863,
+      "sha256": "cc61de810ddb8d681e9f6a7e342dd2d2c8454db413dd681de6bc85d2b2f70459",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 206,
+          "content_type": "binary/octet-stream",
+          "content_range": "bytes 0-0/409586863",
+          "content_length": "1",
+          "etag": "\"d5d059682923f1e1a1feecfb794fd351\"",
+          "last_modified": "Fri, 06 Sep 2019 19:31:50 GMT",
+          "publisher_hash": null,
+          "prefix_hex": "50"
+        }
+      ]
+    },
+    {
+      "id": "ai2thor-2.1.0-OSXIntel64",
+      "url": "https://s3-us-west-2.amazonaws.com/ai2-thor/builds/thor-201909061227-OSXIntel64.zip",
+      "bytes": 403432497,
+      "sha256": "1c49361278f5513246fd107420cf941af0e9e63093e6782e4098890fbb054dc9",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 206,
+          "content_type": "binary/octet-stream",
+          "content_range": "bytes 0-0/403432497",
+          "content_length": "1",
+          "etag": "\"06d59d19f0aac13bc4bc166ec509f067\"",
+          "last_modified": "Fri, 06 Sep 2019 19:35:27 GMT",
+          "publisher_hash": null,
+          "prefix_hex": "50"
+        }
+      ]
+    },
+    {
+      "id": "bamboogle-original-csv",
+      "url": "https://docs.google.com/spreadsheets/d/1jwcsA5kE4TObr9YHn9Gc-wQHYjTbLhDGx6tmIzMhl_U/export?format=csv",
+      "role": "Official author-linked pre-release Google Sheet",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 200,
+          "content_type": "text/csv; charset=utf-8",
+          "content_range": null,
+          "content_length": null,
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "5175657374696f6e2c2c2c2c416e737765722c416e7377657220322c63616e61"
+        }
+      ]
+    },
+    {
+      "id": "bamboogle-original-xlsx",
+      "url": "https://docs.google.com/spreadsheets/d/1jwcsA5kE4TObr9YHn9Gc-wQHYjTbLhDGx6tmIzMhl_U/export?format=xlsx",
+      "role": "Official author-linked complete workbook",
+      "anonymous": true,
+      "attempts": [
+        {
+          "http_status": 200,
+          "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "content_range": null,
+          "content_length": null,
+          "etag": null,
+          "last_modified": null,
+          "publisher_hash": null,
+          "prefix_hex": "504b0304140008080800e90c835d00000000000000000000000018000000786c"
+        }
+      ]
+    }
+  ],
+  "acquired": [
+    {
+      "repository": "Alab-NII/2wikimultihop",
+      "commit": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "status": "verified",
+      "name": "Alab-NII--2wikimultihop-13800e5be57df1b4040b9b1588c6c811779e69e9.zip",
+      "bytes": 396096,
+      "sha256": "2f27eb30af7c0989fe3c21e5cb0a23c7e22164a507b9947928b78dc140515b7b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/Alab-NII--2wikimultihop-13800e5be57df1b4040b9b1588c6c811779e69e9.zip",
+      "upstream_url": "https://codeload.github.com/Alab-NII/2wikimultihop/zip/13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "tracked_files_verified": 16,
+      "format": "zip"
+    },
+    {
+      "repository": "AlexTMallen/adaptive-retrieval",
+      "commit": "8172ab04794a1651488207c230286b0b3786d736",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "status": "verified",
+      "name": "AlexTMallen--adaptive-retrieval-8172ab04794a1651488207c230286b0b3786d736.zip",
+      "bytes": 1295614,
+      "sha256": "179e93fe1f4eb3991e519597b1a70e11340c12333568339849d8ac5d859c4b63",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/AlexTMallen--adaptive-retrieval-8172ab04794a1651488207c230286b0b3786d736.zip",
+      "upstream_url": "https://codeload.github.com/AlexTMallen/adaptive-retrieval/zip/8172ab04794a1651488207c230286b0b3786d736",
+      "tracked_files_verified": 8,
+      "format": "zip"
+    },
+    {
+      "repository": "askforalfred/alfred",
+      "commit": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "status": "verified",
+      "name": "askforalfred--alfred-f91f4c0c96c7a29f33d0557f86b0a21035379b3b.zip",
+      "bytes": 81760897,
+      "sha256": "639f93984eebd97c1d5947bfd160a37a4afb1da3ad3b6b7fb39f7817ab36e448",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/askforalfred--alfred-f91f4c0c96c7a29f33d0557f86b0a21035379b3b.zip",
+      "upstream_url": "https://codeload.github.com/askforalfred/alfred/zip/f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "tracked_files_verified": 8517,
+      "format": "zip"
+    },
+    {
+      "repository": "google-research-datasets/natural-questions",
+      "commit": "fb26a3073b1fe636c97302890a27b491d6530130",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "status": "verified",
+      "name": "google-research-datasets--natural-questions-fb26a3073b1fe636c97302890a27b491d6530130.zip",
+      "bytes": 3040744,
+      "sha256": "2bc45ca86b325c8976fb0374c68a1cf9b2092e9bde9454b664c4a678234dd873",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/google-research-datasets--natural-questions-fb26a3073b1fe636c97302890a27b491d6530130.zip",
+      "upstream_url": "https://codeload.github.com/google-research-datasets/natural-questions/zip/fb26a3073b1fe636c97302890a27b491d6530130",
+      "tracked_files_verified": 27,
+      "format": "zip"
+    },
+    {
+      "repository": "hotpotqa/hotpot",
+      "commit": "3635853403a8735609ee997664e1528f4480762a",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "status": "verified",
+      "name": "hotpotqa--hotpot-3635853403a8735609ee997664e1528f4480762a.zip",
+      "bytes": 24847,
+      "sha256": "b8cfef6df3af609bbd14bc3c684acae96a764a925687e1861384b230f54bf1da",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/hotpotqa--hotpot-3635853403a8735609ee997664e1528f4480762a.zip",
+      "upstream_url": "https://codeload.github.com/hotpotqa/hotpot/zip/3635853403a8735609ee997664e1528f4480762a",
+      "tracked_files_verified": 10,
+      "format": "zip"
+    },
+    {
+      "repository": "mandarjoshi90/triviaqa",
+      "commit": "ca43b5820b107f3970cf4b7d67f7db7a98117b79",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "status": "verified",
+      "name": "mandarjoshi90--triviaqa-ca43b5820b107f3970cf4b7d67f7db7a98117b79.zip",
+      "bytes": 14633,
+      "sha256": "c3fdb43b7423626aa086ddfcd7a49e1e045e3c31f1e4b547708ad5520eed94c8",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/mandarjoshi90--triviaqa-ca43b5820b107f3970cf4b7d67f7db7a98117b79.zip",
+      "upstream_url": "https://codeload.github.com/mandarjoshi90/triviaqa/zip/ca43b5820b107f3970cf4b7d67f7db7a98117b79",
+      "tracked_files_verified": 13,
+      "format": "zip"
+    },
+    {
+      "repository": "ofirpress/self-ask",
+      "commit": "559e56ec1ba8dc93cf63c4148ec1f4717caf4b60",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "status": "verified",
+      "name": "ofirpress--self-ask-559e56ec1ba8dc93cf63c4148ec1f4717caf4b60.zip",
+      "bytes": 288443,
+      "sha256": "3c234050e43b085b44782d9d0bb30dca22d67d4b3b4b1f9d7a14b0d8e21c9470",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/ofirpress--self-ask-559e56ec1ba8dc93cf63c4148ec1f4717caf4b60.zip",
+      "upstream_url": "https://codeload.github.com/ofirpress/self-ask/zip/559e56ec1ba8dc93cf63c4148ec1f4717caf4b60",
+      "tracked_files_verified": 6,
+      "format": "zip"
+    },
+    {
+      "repository": "StonyBrookNLP/musique",
+      "commit": "922ac98f19a201998dbdae6d7f2887a5258dbdeb",
+      "license": {
+        "key": "cc-by-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "spdx_id": "CC-BY-4.0",
+        "url": "https://api.github.com/licenses/cc-by-4.0",
+        "node_id": "MDc6TGljZW5zZTI1"
+      },
+      "status": "verified",
+      "name": "StonyBrookNLP--musique-922ac98f19a201998dbdae6d7f2887a5258dbdeb.zip",
+      "bytes": 1339954,
+      "sha256": "d0bce5861920d47654b068e4e9280b219d0e9a651489930794ff0f7c371df468",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/StonyBrookNLP--musique-922ac98f19a201998dbdae6d7f2887a5258dbdeb.zip",
+      "upstream_url": "https://codeload.github.com/StonyBrookNLP/musique/zip/922ac98f19a201998dbdae6d7f2887a5258dbdeb",
+      "tracked_files_verified": 82,
+      "format": "zip"
+    },
+    {
+      "id": "musique-official-data",
+      "filename": "musique_v1.0.zip",
+      "gdrive_id": "1tGdADlNjWFaHLeZZGShh2IRcpO6Lv24h",
+      "path": "downloads/original-qa/musique/musique_v1.0.zip",
+      "format": "zip",
+      "zip_crc_verified": true,
+      "status": "verified",
+      "bytes": 272049578,
+      "sha256": "98f839bf2fd5319f5c688aed77901a6d5c30b3b9f9f691ab9a8ecafb045ee0cd",
+      "parts": [
+        {
+          "name": "musique_v1.0.zip",
+          "offset": 0,
+          "bytes": 272049578,
+          "sha256": "98f839bf2fd5319f5c688aed77901a6d5c30b3b9f9f691ab9a8ecafb045ee0cd",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique_v1.0.zip"
+        }
+      ],
+      "members": [
+        {
+          "path": "data/.DS_Store",
+          "bytes": 6148
+        },
+        {
+          "path": "data/musique_full_v1.0_train.jsonl",
+          "bytes": 476696984
+        },
+        {
+          "path": "data/dev_test_singlehop_questions_v1.0.json",
+          "bytes": 915921
+        },
+        {
+          "path": "data/musique_ans_v1.0_test.jsonl",
+          "bytes": 28366572
+        },
+        {
+          "path": "data/musique_full_v1.0_dev.jsonl",
+          "bytes": 59422562
+        },
+        {
+          "path": "data/musique_ans_v1.0_train.jsonl",
+          "bytes": 241046755
+        },
+        {
+          "path": "data/musique_full_v1.0_test.jsonl",
+          "bytes": 55558292
+        },
+        {
+          "path": "data/musique_ans_v1.0_dev.jsonl",
+          "bytes": 30439728
+        }
+      ]
+    },
+    {
+      "id": "musique-official-predictions",
+      "filename": "musique_predictions_v1.0.zip",
+      "gdrive_id": "1XZocqLOTAu4y_1EeAj1JM4Xc1JxGJtx6",
+      "path": "downloads/original-qa/musique/musique_predictions_v1.0.zip",
+      "format": "zip",
+      "zip_crc_verified": true,
+      "status": "verified",
+      "bytes": 2071331,
+      "sha256": "5508e900479704327d4c45affc50bbe29040d6da6bf03bcb3d6d5e12257cc283",
+      "parts": [
+        {
+          "name": "musique_predictions_v1.0.zip",
+          "offset": 0,
+          "bytes": 2071331,
+          "sha256": "5508e900479704327d4c45affc50bbe29040d6da6bf03bcb3d6d5e12257cc283",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique_predictions_v1.0.zip"
+        }
+      ],
+      "members": [
+        {
+          "path": "predictions/musique_ans_v1.0_dev_select_answer_model_predictions.jsonl",
+          "bytes": 524570
+        },
+        {
+          "path": "predictions/musique_full_v1.0_dev_step_execution_by_select_answer_model_predictions.jsonl",
+          "bytes": 938455
+        },
+        {
+          "path": "predictions/musique_full_v1.0_dev_step_execution_by_end2end_model_predictions.jsonl",
+          "bytes": 1976115
+        },
+        {
+          "path": "predictions/musique_ans_v1.0_dev_step_execution_by_select_answer_model_predictions.jsonl",
+          "bytes": 385542
+        },
+        {
+          "path": "predictions/musique_ans_v1.0_dev_end2end_model_predictions.jsonl",
+          "bytes": 1052641
+        },
+        {
+          "path": "predictions/musique_full_v1.0_dev_end2end_model_predictions.jsonl",
+          "bytes": 1286114
+        },
+        {
+          "path": "predictions/musique_full_v1.0_dev_select_answer_model_predictions.jsonl",
+          "bytes": 760118
+        },
+        {
+          "path": "predictions/musique_ans_v1.0_dev_step_execution_by_end2end_model_predictions.jsonl",
+          "bytes": 732573
+        }
+      ]
+    },
+    {
+      "id": "musique-raw-hotpotqa_train_20k.jsonl",
+      "filename": "musique-raw-hotpotqa_train_20k.jsonl",
+      "gdrive_id": "1FHclA4W2ZlaZLdZD06BGkq9Yn5E1f5vH",
+      "path": "downloads/original-qa/musique/raw_data/hotpotqa_train_20k.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 20000,
+      "status": "verified",
+      "bytes": 142850274,
+      "sha256": "8f2ae837a1df54d6557dca0bed3048005ab0d638dee679c9d926c600d585270b",
+      "parts": [
+        {
+          "name": "musique-raw-hotpotqa_train_20k.jsonl",
+          "offset": 0,
+          "bytes": 142850274,
+          "sha256": "8f2ae837a1df54d6557dca0bed3048005ab0d638dee679c9d926c600d585270b",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-hotpotqa_train_20k.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-hotpotqa_dev_20k.jsonl",
+      "filename": "musique-raw-hotpotqa_dev_20k.jsonl",
+      "gdrive_id": "19Fb6l6CkQPUkIaiOWp86i1EkeNhoIale",
+      "path": "downloads/original-qa/musique/raw_data/hotpotqa_dev_20k.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 7405,
+      "status": "verified",
+      "bytes": 53285279,
+      "sha256": "881b20059df4387b9242ae5b4fbc23e02919f5ca80eac115277696ffb9c100d7",
+      "parts": [
+        {
+          "name": "musique-raw-hotpotqa_dev_20k.jsonl",
+          "offset": 0,
+          "bytes": 53285279,
+          "sha256": "881b20059df4387b9242ae5b4fbc23e02919f5ca80eac115277696ffb9c100d7",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-hotpotqa_dev_20k.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-2wikimultihopqa_train_20k.jsonl",
+      "filename": "musique-raw-2wikimultihopqa_train_20k.jsonl",
+      "gdrive_id": "1mxADwzAw5-3aHmd44tbKUijVPCVCSexN",
+      "path": "downloads/original-qa/musique/raw_data/2wikimultihopqa_train_20k.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 20000,
+      "status": "verified",
+      "bytes": 160303162,
+      "sha256": "cbd4db3784d813d5aec8d0967130575ba499550e0e6f2ccf93c829eafc89804c",
+      "parts": [
+        {
+          "name": "musique-raw-2wikimultihopqa_train_20k.jsonl",
+          "offset": 0,
+          "bytes": 160303162,
+          "sha256": "cbd4db3784d813d5aec8d0967130575ba499550e0e6f2ccf93c829eafc89804c",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-2wikimultihopqa_train_20k.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-2wikimultihopqa_dev_20k.jsonl",
+      "filename": "musique-raw-2wikimultihopqa_dev_20k.jsonl",
+      "gdrive_id": "1XtMGLeBC52PvR2VbQ1u3gkFpfLic1mwq",
+      "path": "downloads/original-qa/musique/raw_data/2wikimultihopqa_dev_20k.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 12576,
+      "status": "verified",
+      "bytes": 108431485,
+      "sha256": "0bf13aba3b3c4d5f44f00ae0a768cc93132e0cb4c721efb5023f551af474a97f",
+      "parts": [
+        {
+          "name": "musique-raw-2wikimultihopqa_dev_20k.jsonl",
+          "offset": 0,
+          "bytes": 108431485,
+          "sha256": "0bf13aba3b3c4d5f44f00ae0a768cc93132e0cb4c721efb5023f551af474a97f",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-2wikimultihopqa_dev_20k.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-2wikimultihopqa_single_hop_version_train_20k.jsonl",
+      "filename": "musique-raw-2wikimultihopqa_single_hop_version_train_20k.jsonl",
+      "gdrive_id": "1C8WfZcYCCOO64BX69c9vPjVtmKrbqm-6",
+      "path": "downloads/original-qa/musique/raw_data/2wikimultihopqa_single_hop_version_train_20k.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 59223,
+      "status": "verified",
+      "bytes": 368871542,
+      "sha256": "f63187c93d49bdc46bf2f496512de6a5beff67ff7bf846a7357605e531073622",
+      "parts": [
+        {
+          "name": "musique-raw-2wikimultihopqa_single_hop_version_train_20k.jsonl",
+          "offset": 0,
+          "bytes": 368871542,
+          "sha256": "f63187c93d49bdc46bf2f496512de6a5beff67ff7bf846a7357605e531073622",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-2wikimultihopqa_single_hop_version_train_20k.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-2wikimultihopqa_single_hop_version_dev.jsonl",
+      "filename": "musique-raw-2wikimultihopqa_single_hop_version_dev.jsonl",
+      "gdrive_id": "1TxAZyRfkwI-rqHdN_qSJwmvL0ESq5b4E",
+      "path": "downloads/original-qa/musique/raw_data/2wikimultihopqa_single_hop_version_dev.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 36911,
+      "status": "verified",
+      "bytes": 244177660,
+      "sha256": "013d25291dfeb2cc05adc07b5b3d02bb34e2b88e4ae5373b64ae1cd085b7df82",
+      "parts": [
+        {
+          "name": "musique-raw-2wikimultihopqa_single_hop_version_dev.jsonl",
+          "offset": 0,
+          "bytes": 244177660,
+          "sha256": "013d25291dfeb2cc05adc07b5b3d02bb34e2b88e4ae5373b64ae1cd085b7df82",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-2wikimultihopqa_single_hop_version_dev.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_ans_train.jsonl",
+      "filename": "musique-raw-musique_ans_train.jsonl",
+      "gdrive_id": "1X3rJEAofrJ_tI55U2bquCZ-StVeaWnWu",
+      "path": "downloads/original-qa/musique/raw_data/musique_ans_train.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 19938,
+      "status": "verified",
+      "bytes": 331978916,
+      "sha256": "a85aeee64718f08ab9d11472f28b424e3d933794082b6d3c5b2481cd7e733345",
+      "parts": [
+        {
+          "name": "musique-raw-musique_ans_train.jsonl",
+          "offset": 0,
+          "bytes": 331978916,
+          "sha256": "a85aeee64718f08ab9d11472f28b424e3d933794082b6d3c5b2481cd7e733345",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_ans_train.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_ans_dev.jsonl",
+      "filename": "musique-raw-musique_ans_dev.jsonl",
+      "gdrive_id": "1TRXU68wveSehVbQrRRtWsUsFkKUF43QS",
+      "path": "downloads/original-qa/musique/raw_data/musique_ans_dev.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 2417,
+      "status": "verified",
+      "bytes": 42457393,
+      "sha256": "76eb07a2cd7b60b3336374a28097e90867f979791023f5626e7397dc2d083dd5",
+      "parts": [
+        {
+          "name": "musique-raw-musique_ans_dev.jsonl",
+          "offset": 0,
+          "bytes": 42457393,
+          "sha256": "76eb07a2cd7b60b3336374a28097e90867f979791023f5626e7397dc2d083dd5",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_ans_dev.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_ans_single_hop_version_train.jsonl",
+      "filename": "musique-raw-musique_ans_single_hop_version_train.jsonl",
+      "gdrive_id": "1n1hsbuJjxZWEcaoJbvtJIelwxMA82zPB",
+      "path": "downloads/original-qa/musique/raw_data/musique_ans_single_hop_version_train.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 50294,
+      "status": "verified",
+      "bytes": 742029518,
+      "sha256": "16e75a1873ae85ee052b524231592e6227983489a7033969d61a38744d578638",
+      "parts": [
+        {
+          "name": "musique-raw-musique_ans_single_hop_version_train.jsonl",
+          "offset": 0,
+          "bytes": 742029518,
+          "sha256": "16e75a1873ae85ee052b524231592e6227983489a7033969d61a38744d578638",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_ans_single_hop_version_train.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_ans_single_hop_version_dev.jsonl",
+      "filename": "musique-raw-musique_ans_single_hop_version_dev.jsonl",
+      "gdrive_id": "1vPvvhPnLCL-bYj9K0219JLQFL4_vq9ku",
+      "path": "downloads/original-qa/musique/raw_data/musique_ans_single_hop_version_dev.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 7409,
+      "status": "verified",
+      "bytes": 112718957,
+      "sha256": "482668250327f05c89d0d600de1e45c7fb172ace0b3cf743290335982ceed809",
+      "parts": [
+        {
+          "name": "musique-raw-musique_ans_single_hop_version_dev.jsonl",
+          "offset": 0,
+          "bytes": 112718957,
+          "sha256": "482668250327f05c89d0d600de1e45c7fb172ace0b3cf743290335982ceed809",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_ans_single_hop_version_dev.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_ans_gold_context_version_train.jsonl",
+      "filename": "musique-raw-musique_ans_gold_context_version_train.jsonl",
+      "gdrive_id": "1kX9YFK8V3qCjcRnnwc7RxN3WjWwTyu2r",
+      "path": "downloads/original-qa/musique/raw_data/musique_ans_gold_context_version_train.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 19938,
+      "status": "verified",
+      "bytes": 95706322,
+      "sha256": "c6ce79d34082a534f43519ca79f9170d9a0e3970cdb735ca47d775951257c1ee",
+      "parts": [
+        {
+          "name": "musique-raw-musique_ans_gold_context_version_train.jsonl",
+          "offset": 0,
+          "bytes": 95706322,
+          "sha256": "c6ce79d34082a534f43519ca79f9170d9a0e3970cdb735ca47d775951257c1ee",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_ans_gold_context_version_train.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_ans_gold_context_version_dev.jsonl",
+      "filename": "musique-raw-musique_ans_gold_context_version_dev.jsonl",
+      "gdrive_id": "1KhIu4QcOZIL8Bu-DPo35uitXesGuZVOX",
+      "path": "downloads/original-qa/musique/raw_data/musique_ans_gold_context_version_dev.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 2417,
+      "status": "verified",
+      "bytes": 13437293,
+      "sha256": "db608b2b2098e6cd6745d5c276b9816e0d27af4d97d7a773f730414e885e23be",
+      "parts": [
+        {
+          "name": "musique-raw-musique_ans_gold_context_version_dev.jsonl",
+          "offset": 0,
+          "bytes": 13437293,
+          "sha256": "db608b2b2098e6cd6745d5c276b9816e0d27af4d97d7a773f730414e885e23be",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_ans_gold_context_version_dev.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_full_train.jsonl",
+      "filename": "musique-raw-musique_full_train.jsonl",
+      "gdrive_id": "1qRgF7UXv1iNQ8NU3k5rau1lPFEu6ip1Y",
+      "path": "downloads/original-qa/musique/raw_data/musique_full_train.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 39876,
+      "status": "verified",
+      "bytes": 658729026,
+      "sha256": "eb66516495c4aab2ae3a371d72e4d616df77d574735501c3ac84ad6cd38ba67e",
+      "parts": [
+        {
+          "name": "musique-raw-musique_full_train.jsonl",
+          "offset": 0,
+          "bytes": 658729026,
+          "sha256": "eb66516495c4aab2ae3a371d72e4d616df77d574735501c3ac84ad6cd38ba67e",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_full_train.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_full_dev.jsonl",
+      "filename": "musique-raw-musique_full_dev.jsonl",
+      "gdrive_id": "15GtqhsI29UGr-mmE4dvu5Z1RgA2FBFE6",
+      "path": "downloads/original-qa/musique/raw_data/musique_full_dev.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 4834,
+      "status": "verified",
+      "bytes": 83481617,
+      "sha256": "bb61f0c25e7fdbbbc41c37842eda48d8a1e8e466bb0aeb4d7841365c35852533",
+      "parts": [
+        {
+          "name": "musique-raw-musique_full_dev.jsonl",
+          "offset": 0,
+          "bytes": 83481617,
+          "sha256": "bb61f0c25e7fdbbbc41c37842eda48d8a1e8e466bb0aeb4d7841365c35852533",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_full_dev.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_full_single_hop_version_train.jsonl",
+      "filename": "musique-raw-musique_full_single_hop_version_train.jsonl",
+      "gdrive_id": "1XPn2V_oZkdDsWQJRIeVgifr7lL16i3oF",
+      "path": "downloads/original-qa/musique/raw_data/musique_full_single_hop_version_train.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 94895,
+      "status": "verified",
+      "bytes": 1388880059,
+      "sha256": "172cb066a0ce64ed3fc8d0ed25ab1721e42be013fb954e7c07623f60f7eeaa2d",
+      "parts": [
+        {
+          "name": "musique-raw-musique_full_single_hop_version_train.jsonl",
+          "offset": 0,
+          "bytes": 1388880059,
+          "sha256": "172cb066a0ce64ed3fc8d0ed25ab1721e42be013fb954e7c07623f60f7eeaa2d",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_full_single_hop_version_train.jsonl"
+        }
+      ],
+      "members": []
+    },
+    {
+      "id": "musique-raw-musique_full_single_hop_version_dev.jsonl",
+      "filename": "musique-raw-musique_full_single_hop_version_dev.jsonl",
+      "gdrive_id": "1WMvkiu_PEuM6XipDAkuBCxqbYvJgApF9",
+      "path": "downloads/original-qa/musique/raw_data/musique_full_single_hop_version_dev.jsonl",
+      "format": "jsonl",
+      "jsonl_records": 13172,
+      "status": "verified",
+      "bytes": 194984578,
+      "sha256": "00b0566607fe7bb6d3d8b0807c68d8f23c28c684f991bc4df41c2065125d8390",
+      "parts": [
+        {
+          "name": "musique-raw-musique_full_single_hop_version_dev.jsonl",
+          "offset": 0,
+          "bytes": 194984578,
+          "sha256": "00b0566607fe7bb6d3d8b0807c68d8f23c28c684f991bc4df41c2065125d8390",
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/musique-raw-musique_full_single_hop_version_dev.jsonl"
+        }
+      ],
+      "members": []
+    }
+  ],
+  "unavailable": [],
+  "note": "Network failures are not automatically classified as access restrictions; public mirrors must be checked"
+}

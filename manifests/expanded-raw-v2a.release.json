@@ -1,0 +1,701 @@
+{
+  "schema_version": 1,
+  "format": "expanded-raw-v1",
+  "release": "expanded-raw-v2a",
+  "plan_sha256": "14aea33acc4884093c64fd4f7b9dab4ae952877f1d66fe2a1a9256b5eb230618",
+  "producer_commit": "e8a7af1a83762cb9db39ac834bcaf4182c2d1340",
+  "created_at": "2026-12-03T09:22:15Z",
+  "verified": true,
+  "assets": [
+    {
+      "id": "alfred-full",
+      "path": "downloads/visual/alfred/full_2.1.0.7z",
+      "url": "https://ai2-vision-alfred.s3-us-west-2.amazonaws.com/full_2.1.0.7z",
+      "bytes": 116073781310,
+      "etag": "\"a0e8e84041b967dc4fe67bc4f240627e-23\"",
+      "source_repository": "askforalfred/alfred",
+      "source_commit": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "role": "ALFRED original full RGB/videos/PDDL/features release",
+      "license": "Retain upstream license and original dataset/content rights",
+      "sha256": "d8fb4f1367591ec43b5de046bb586f40a007a52229b4a611f7c1da2ee699d0f6",
+      "observed_md5": "eff88f720270a8e77a68ab08d77a485c",
+      "parts": [
+        {
+          "name": "expanded.alfred-full.part-00000",
+          "offset": 0,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00000",
+          "sha256": "8e2b51fd4beb3c3a9c3e0e0528ac4184914bc4a7e7055714539104a666ee2212"
+        },
+        {
+          "name": "expanded.alfred-full.part-00001",
+          "offset": 1879048192,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00001",
+          "sha256": "9d66df34a307d1b8c663127b7219b518cbfb00d723dd4e25d4f436fae6028119"
+        },
+        {
+          "name": "expanded.alfred-full.part-00002",
+          "offset": 3758096384,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00002",
+          "sha256": "c5cc5ea2f7b1120081b2e0d21b4cd5dbbdab09b0231e582b2fee84ae0018bcae"
+        },
+        {
+          "name": "expanded.alfred-full.part-00003",
+          "offset": 5637144576,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00003",
+          "sha256": "1f129e20f5cdcc6fbdcef552f122fe757ef1001becda0d2690749c5679900bc7"
+        },
+        {
+          "name": "expanded.alfred-full.part-00004",
+          "offset": 7516192768,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00004",
+          "sha256": "bc353b9c60dd4af391f5f3b9f9b0e464cad2927c2ba31e1654c18377040d839c"
+        },
+        {
+          "name": "expanded.alfred-full.part-00005",
+          "offset": 9395240960,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00005",
+          "sha256": "3ab6b37a2050efe44d923d8065e3425fab6eaaf131340325908746926a2011b0"
+        },
+        {
+          "name": "expanded.alfred-full.part-00006",
+          "offset": 11274289152,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00006",
+          "sha256": "ddd5e7e356384db6f506f7ea565e3e31eb6d59d8b54428fc56b0423ffabba0e6"
+        },
+        {
+          "name": "expanded.alfred-full.part-00007",
+          "offset": 13153337344,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00007",
+          "sha256": "0aa34db1b82bb97c876a35a57afd1e23aec32ac5be39efe5d7c6fc0fc48301fc"
+        },
+        {
+          "name": "expanded.alfred-full.part-00008",
+          "offset": 15032385536,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00008",
+          "sha256": "a74a489a713535cf783341b22a081e23898d32c8fc3a5bfeb7d1211d8c22e774"
+        },
+        {
+          "name": "expanded.alfred-full.part-00009",
+          "offset": 16911433728,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00009",
+          "sha256": "8cca649cdd4e59085403aa05e4740438cad274860b4280eeb6121f111836f8f2"
+        },
+        {
+          "name": "expanded.alfred-full.part-00010",
+          "offset": 18790481920,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00010",
+          "sha256": "0fcc00e736a458f68606effeecf935b310ad4457cec06e72ec4501c1acdeeddf"
+        },
+        {
+          "name": "expanded.alfred-full.part-00011",
+          "offset": 20669530112,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00011",
+          "sha256": "95ce2406342c1932aec0e7383ccf7da6375ba882736d9ec3a6898497fd241074"
+        },
+        {
+          "name": "expanded.alfred-full.part-00012",
+          "offset": 22548578304,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00012",
+          "sha256": "9c47eeb8137154349a8237e27fe08339c3151eb16c3a88c4690952f45a9744e8"
+        },
+        {
+          "name": "expanded.alfred-full.part-00013",
+          "offset": 24427626496,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00013",
+          "sha256": "708495db840a92a216888427d34789dde231e762995d49d9bf5c42ee0653b50b"
+        },
+        {
+          "name": "expanded.alfred-full.part-00014",
+          "offset": 26306674688,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00014",
+          "sha256": "bd023319630d9c6e4264e9aba57dda3c7661ad73fb296b2c72483feba1c9557e"
+        },
+        {
+          "name": "expanded.alfred-full.part-00015",
+          "offset": 28185722880,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00015",
+          "sha256": "8c0b368d694346b44173a1f5fdc11facf71079774c22256672a668e4b66d0300"
+        },
+        {
+          "name": "expanded.alfred-full.part-00016",
+          "offset": 30064771072,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00016",
+          "sha256": "16be23930c84de1a404b93125c1c99ac77a0a43c55db7642e6b3e40a3765f700"
+        },
+        {
+          "name": "expanded.alfred-full.part-00017",
+          "offset": 31943819264,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00017",
+          "sha256": "c09eb76cddd6005dc80269d7f92f63c885be7ba6c18b3218f092c84e388d0283"
+        },
+        {
+          "name": "expanded.alfred-full.part-00018",
+          "offset": 33822867456,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00018",
+          "sha256": "8770a0ab38e3dca3fb2ba32d97f9fe163a7caa97459d58afd5765697ef9024aa"
+        },
+        {
+          "name": "expanded.alfred-full.part-00019",
+          "offset": 35701915648,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00019",
+          "sha256": "a656f120f7e6c3083828705bc2c51e77f5fa30f2f766b3a824a87c496c368056"
+        },
+        {
+          "name": "expanded.alfred-full.part-00020",
+          "offset": 37580963840,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00020",
+          "sha256": "63c3dfefc8377ab62a13ddc97019b75d39bad5da6da6d79d99cc64ee1db141d8"
+        },
+        {
+          "name": "expanded.alfred-full.part-00021",
+          "offset": 39460012032,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00021",
+          "sha256": "f500e65081fd74c0e628b2ea02dd3cfe042d3dd1d44729bfba686d0802039f97"
+        },
+        {
+          "name": "expanded.alfred-full.part-00022",
+          "offset": 41339060224,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00022",
+          "sha256": "a1b11787507a77fcb43981a8d372a2f01f805c7445eaef8ae3ceefc167ea3dc2"
+        },
+        {
+          "name": "expanded.alfred-full.part-00023",
+          "offset": 43218108416,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00023",
+          "sha256": "31b02c0310899c1184a3b33ab25559bf0a1abeb67a9f96e5e59ed646eabf0aa9"
+        },
+        {
+          "name": "expanded.alfred-full.part-00024",
+          "offset": 45097156608,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00024",
+          "sha256": "7957d410b44814ab105c5b306f780a90171b4109fce512be1a8ac43d973f29f1"
+        },
+        {
+          "name": "expanded.alfred-full.part-00025",
+          "offset": 46976204800,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00025",
+          "sha256": "899c2184f36b5cff1f41d9df891e36317bcf7c3326f1d106f99bc5a5447b68da"
+        },
+        {
+          "name": "expanded.alfred-full.part-00026",
+          "offset": 48855252992,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00026",
+          "sha256": "b7383ed5893b974418a2352b50547fec6410f533d77bea2642adad073c7f73ef"
+        },
+        {
+          "name": "expanded.alfred-full.part-00027",
+          "offset": 50734301184,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00027",
+          "sha256": "b143928e5373d6150b59a3abda04558610ac033b4eee812c768c26d49a458a02"
+        },
+        {
+          "name": "expanded.alfred-full.part-00028",
+          "offset": 52613349376,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00028",
+          "sha256": "223c867ac9579cd95f3759d0c3f260c79c58bc0e353a5d471486e1a6e216544f"
+        },
+        {
+          "name": "expanded.alfred-full.part-00029",
+          "offset": 54492397568,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00029",
+          "sha256": "2768bf5b3008e35fa12f2dfb8f1fde2f1949fd67d0958f1c7a6017b9e478802a"
+        },
+        {
+          "name": "expanded.alfred-full.part-00030",
+          "offset": 56371445760,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00030",
+          "sha256": "6def95d5b04f74e5fe206c241e2992a3a7a1132f9b7a90fe987d510302a55805"
+        },
+        {
+          "name": "expanded.alfred-full.part-00031",
+          "offset": 58250493952,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00031",
+          "sha256": "b6c49ca18836ddddc30b0948f406877ecbf4a7f36f2518c1553f8b2bfff9d997"
+        },
+        {
+          "name": "expanded.alfred-full.part-00032",
+          "offset": 60129542144,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00032",
+          "sha256": "2f3f992f4e30363ded3b7b01957e379745984ed7f1d50ef5ccb469b8100aaf5b"
+        },
+        {
+          "name": "expanded.alfred-full.part-00033",
+          "offset": 62008590336,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00033",
+          "sha256": "724c09c47d48ede0564680a7e3e14146479724c81197901f52283b273a45b5fd"
+        },
+        {
+          "name": "expanded.alfred-full.part-00034",
+          "offset": 63887638528,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00034",
+          "sha256": "f92cbc34ece9456060d200aceea9d55f710cfb9cc60904300b538f166142c1f0"
+        },
+        {
+          "name": "expanded.alfred-full.part-00035",
+          "offset": 65766686720,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00035",
+          "sha256": "2bd3f90f27e484f3d44291ee3565f1e7bfe6b5890cf119442fcb75ced6a40c9d"
+        },
+        {
+          "name": "expanded.alfred-full.part-00036",
+          "offset": 67645734912,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00036",
+          "sha256": "97ffb46a6bfbd54e48ad33aa362a41b6d55d406384239d4b5fd9d1d8cfe7b413"
+        },
+        {
+          "name": "expanded.alfred-full.part-00037",
+          "offset": 69524783104,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00037",
+          "sha256": "2bd749b416c7d56c6017af4ecf9ebfab4f8c23a9c1c73fcf64931fee87d7d1fa"
+        },
+        {
+          "name": "expanded.alfred-full.part-00038",
+          "offset": 71403831296,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00038",
+          "sha256": "e630ea7334c66a779e44e86b4c0c11c449193de6220122f3e8c7b0523ef39a6d"
+        },
+        {
+          "name": "expanded.alfred-full.part-00039",
+          "offset": 73282879488,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00039",
+          "sha256": "463c6ef9232837722cc0bbd9da50c5166462e48ac663df5e56a160cb6d9b5b1d"
+        },
+        {
+          "name": "expanded.alfred-full.part-00040",
+          "offset": 75161927680,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00040",
+          "sha256": "ed8a1022bbc84d785070c0b9cf007f9fe42f19146e6cfd4ba2da22e477fad7b3"
+        },
+        {
+          "name": "expanded.alfred-full.part-00041",
+          "offset": 77040975872,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00041",
+          "sha256": "fcdbb71cabe652a95b7129ed423fe798076b30998704d3dec0f2e7d37dee1ff9"
+        },
+        {
+          "name": "expanded.alfred-full.part-00042",
+          "offset": 78920024064,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00042",
+          "sha256": "c88b92ba4665ee09d5a6c4b347d6d67ef07ac765d6ff99d48cae2cc6e76f4568"
+        },
+        {
+          "name": "expanded.alfred-full.part-00043",
+          "offset": 80799072256,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00043",
+          "sha256": "6fa1639ddbfe6fca4018c7e2a84ecc80be045bea2e0070803d6be77e10b2ba54"
+        },
+        {
+          "name": "expanded.alfred-full.part-00044",
+          "offset": 82678120448,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00044",
+          "sha256": "6242dbc1dba7f274878e2172a4755fdf2a85d33770f798ad8aff85df4a9d07ba"
+        },
+        {
+          "name": "expanded.alfred-full.part-00045",
+          "offset": 84557168640,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00045",
+          "sha256": "617c10e5b20fcb0c290c77be887650be27cdc519b800d34946846e2f9c47d311"
+        },
+        {
+          "name": "expanded.alfred-full.part-00046",
+          "offset": 86436216832,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00046",
+          "sha256": "a989d836269ae3ec47afa9a9f9f24a9c40feb95321aa8da5b31e828f3ace11bc"
+        },
+        {
+          "name": "expanded.alfred-full.part-00047",
+          "offset": 88315265024,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00047",
+          "sha256": "fa255179d76072ac956ed582274b67a047b79d1a46c47c376a93c57543562cd2"
+        },
+        {
+          "name": "expanded.alfred-full.part-00048",
+          "offset": 90194313216,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00048",
+          "sha256": "e741ac9a78b23ae4edcb9a8f2b80450f122549004a580fa49f407b9617df5db7"
+        },
+        {
+          "name": "expanded.alfred-full.part-00049",
+          "offset": 92073361408,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00049",
+          "sha256": "34e199e7d97d01776d10fb4a77e44d04e1ad801814c16c289191094f7ca2c0a8"
+        },
+        {
+          "name": "expanded.alfred-full.part-00050",
+          "offset": 93952409600,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00050",
+          "sha256": "408ca8d0b6af52901860a5feded89c8b815f42fd7707941d397ad3ff17517fa7"
+        },
+        {
+          "name": "expanded.alfred-full.part-00051",
+          "offset": 95831457792,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00051",
+          "sha256": "7b5fbf1f099c7ce2525985176ff5b2335544f64ebbfa29a770b13d24e8eb1ce9"
+        },
+        {
+          "name": "expanded.alfred-full.part-00052",
+          "offset": 97710505984,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00052",
+          "sha256": "a57db593e8076640f783e416166afad2232c132fcb55220a6a8cfb45a52832cb"
+        },
+        {
+          "name": "expanded.alfred-full.part-00053",
+          "offset": 99589554176,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00053",
+          "sha256": "36441df320f5b5d6562629f096300de60187bdedd547141cd8d8e5d2ed0c0d7d"
+        },
+        {
+          "name": "expanded.alfred-full.part-00054",
+          "offset": 101468602368,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00054",
+          "sha256": "51260a397c778a34ef59e72d375d268f767724c9c6da984f4669339c6b07ba26"
+        },
+        {
+          "name": "expanded.alfred-full.part-00055",
+          "offset": 103347650560,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00055",
+          "sha256": "6ed1551da4f25a040d387cab8b1a3345644a1fb1831a541939df4bbf3a71bff8"
+        },
+        {
+          "name": "expanded.alfred-full.part-00056",
+          "offset": 105226698752,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00056",
+          "sha256": "ad3a58a1b8182c79cfd6e4e594bec3526b04cd6f0b60cf1da377aecfcae9ffd8"
+        },
+        {
+          "name": "expanded.alfred-full.part-00057",
+          "offset": 107105746944,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00057",
+          "sha256": "f37b3c11a5aedd39bbef80c5737df9a93df56a8e4c0913f8774602269f191727"
+        },
+        {
+          "name": "expanded.alfred-full.part-00058",
+          "offset": 108984795136,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00058",
+          "sha256": "b5325f36fb467c85d1353dcf8bb8c77cf386ced8251d4c66212c3620c6a1fcf7"
+        },
+        {
+          "name": "expanded.alfred-full.part-00059",
+          "offset": 110863843328,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00059",
+          "sha256": "a9df03ed287345990eb8b897e3015bc1da059b51f970b77123530d87bad98dd4"
+        },
+        {
+          "name": "expanded.alfred-full.part-00060",
+          "offset": 112742891520,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00060",
+          "sha256": "e14229763cd7b397fe3ab9e0bc87390d922eeed77e0aedbd225875f38f7dc769"
+        },
+        {
+          "name": "expanded.alfred-full.part-00061",
+          "offset": 114621939712,
+          "bytes": 1451841598,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-full.part-00061",
+          "sha256": "de696042836a9902edd1e0d2eb3c46478eddd8e4fe19cc30689f1eedb87fdc7a"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "observed_during_acquisition"
+    },
+    {
+      "id": "alfred-json-features",
+      "path": "downloads/visual/alfred/json_feat_2.1.0.7z",
+      "url": "https://ai2-vision-alfred.s3-us-west-2.amazonaws.com/json_feat_2.1.0.7z",
+      "bytes": 17835841659,
+      "etag": "\"6e12d7b44fad111813c71bbbdf43030b-1134\"",
+      "source_repository": "askforalfred/alfred",
+      "source_commit": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "role": "ALFRED modeling quickstart, updated stop frames",
+      "license": "Retain upstream license and original dataset/content rights",
+      "sha256": "542d4c149420dd0414a0db62673d5f37e398675b77e472fcfd04f79af589c90b",
+      "observed_md5": "6cd8003090fc91e005842af39ca4e7dc",
+      "parts": [
+        {
+          "name": "expanded.alfred-json-features.part-00000",
+          "offset": 0,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00000",
+          "sha256": "d974af9ea33f8d2d647b6a3fe85c37e4583a4a99a7514aabd91155b895eb685d"
+        },
+        {
+          "name": "expanded.alfred-json-features.part-00001",
+          "offset": 1879048192,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00001",
+          "sha256": "e4c86dccb44791a569ba081f067192e9a94c0b97adad23597b55ec0a9309c98b"
+        },
+        {
+          "name": "expanded.alfred-json-features.part-00002",
+          "offset": 3758096384,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00002",
+          "sha256": "13b08992535b158eb5dd059db308389af4fc364f93e78b5c3cbc70b3931c8235"
+        },
+        {
+          "name": "expanded.alfred-json-features.part-00003",
+          "offset": 5637144576,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00003",
+          "sha256": "f6769adaec9b00778897d35287e1b3132faf9c86605a64a76fc3b07d7a976952"
+        },
+        {
+          "name": "expanded.alfred-json-features.part-00004",
+          "offset": 7516192768,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00004",
+          "sha256": "2a05613d2b7b0c89c76861b5e3b8a2e7772021877c2503ef492daa68625bf2b6"
+        },
+        {
+          "name": "expanded.alfred-json-features.part-00005",
+          "offset": 9395240960,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00005",
+          "sha256": "74ff04b962094f4e9c3131572f291e498b96479863f9628da801aeaff86b72ae"
+        },
+        {
+          "name": "expanded.alfred-json-features.part-00006",
+          "offset": 11274289152,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00006",
+          "sha256": "59e87d655cad3f8e2c74ffdc894b78dda0d287378adac9567028537fcb6a50bc"
+        },
+        {
+          "name": "expanded.alfred-json-features.part-00007",
+          "offset": 13153337344,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00007",
+          "sha256": "354815aeff00cb2fb345c479c3c628c4e4d6552f81208e2f1207cd2abcca1a7d"
+        },
+        {
+          "name": "expanded.alfred-json-features.part-00008",
+          "offset": 15032385536,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00008",
+          "sha256": "422476c7296e5eee1e8045aee9edb87014b8f039a78b05d59e9eb74288be9e19"
+        },
+        {
+          "name": "expanded.alfred-json-features.part-00009",
+          "offset": 16911433728,
+          "bytes": 924407931,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json-features.part-00009",
+          "sha256": "1fb30ed02a1496f7d67d6db5c7f261f6a8acddb0d00a06be7b293f7bc1a72611"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "observed_during_acquisition"
+    },
+    {
+      "id": "alfred-json",
+      "path": "downloads/visual/alfred/json_2.1.0.7z",
+      "url": "https://ai2-vision-alfred.s3-us-west-2.amazonaws.com/json_2.1.0.7z",
+      "bytes": 35748602,
+      "etag": "\"f3daa9cede5458b5a26769bf2237e02a-3\"",
+      "source_repository": "askforalfred/alfred",
+      "source_commit": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "role": "ALFRED original trajectory JSON release",
+      "license": "Retain upstream license and original dataset/content rights",
+      "sha256": "c2e9e4256f94ccb2451dcaf99ff26124777eda0f256110489d1f0eaf6a3f02e9",
+      "observed_md5": "adb24c57bc4f8edf9a4f7ee00c9ee158",
+      "parts": [
+        {
+          "name": "expanded.alfred-json.part-00000",
+          "offset": 0,
+          "bytes": 35748602,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-json.part-00000",
+          "sha256": "c2e9e4256f94ccb2451dcaf99ff26124777eda0f256110489d1f0eaf6a3f02e9"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "observed_during_acquisition"
+    },
+    {
+      "id": "alfred-baseline",
+      "path": "downloads/visual/alfred/seq2seq_pm_chkpt.zip",
+      "url": "https://ai2-vision-alfred.s3-us-west-2.amazonaws.com/seq2seq_pm_chkpt.zip",
+      "bytes": 1519722665,
+      "etag": "\"20355b96bb403d941f627a7dc6d07074-97\"",
+      "source_repository": "askforalfred/alfred",
+      "source_commit": "f91f4c0c96c7a29f33d0557f86b0a21035379b3b",
+      "role": "ALFRED official seq2seq progress-monitor baseline",
+      "license": "Retain upstream license and original dataset/content rights",
+      "sha256": "cd86250fb9708502cdc5e251f979d6f802079d9aa849f7a0d0d877d60699acd4",
+      "observed_md5": "559f2b55bbae2a955544d7e6eeed65da",
+      "parts": [
+        {
+          "name": "expanded.alfred-baseline.part-00000",
+          "offset": 0,
+          "bytes": 1519722665,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.alfred-baseline.part-00000",
+          "sha256": "cd86250fb9708502cdc5e251f979d6f802079d9aa849f7a0d0d877d60699acd4"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "observed_during_acquisition"
+    },
+    {
+      "id": "2wiki-original",
+      "path": "downloads/original-qa/2wiki/data.zip",
+      "url": "https://dl.dropboxusercontent.com/s/npidmtadreo6df2/data.zip",
+      "bytes": 246135840,
+      "etag": "1603958128823738n",
+      "source_repository": "Alab-NII/2wikimultihop",
+      "source_commit": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "role": "Original full train/dev/public unlabeled test",
+      "license": "Retain upstream license and original dataset/content rights",
+      "sha256": "e8e57c0aafc4a26d41131e320ebb5afb6f2aca86b8a6e6611b08f52033cb7d04",
+      "observed_md5": "a7ba72ff471c01aa36362a6471e3194d",
+      "parts": [
+        {
+          "name": "expanded.2wiki-original.part-00000",
+          "offset": 0,
+          "bytes": 246135840,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.2wiki-original.part-00000",
+          "sha256": "e8e57c0aafc4a26d41131e320ebb5afb6f2aca86b8a6e6611b08f52033cb7d04"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "observed_during_acquisition"
+    },
+    {
+      "id": "2wiki-entity-ids",
+      "path": "downloads/original-qa/2wiki/data_ids.zip",
+      "url": "https://dl.dropboxusercontent.com/s/7ep3h8unu2njfxv/data_ids.zip",
+      "bytes": 259216602,
+      "etag": "1607522485443626n",
+      "source_repository": "Alab-NII/2wikimultihop",
+      "source_commit": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "role": "Original entity-ID augmented release",
+      "license": "Retain upstream license and original dataset/content rights",
+      "sha256": "664013d34f169ed5223aedde0c8f013ac6be9568426966319240f722867c5b2d",
+      "observed_md5": "e381407f6ea41f389334b158438de429",
+      "parts": [
+        {
+          "name": "expanded.2wiki-entity-ids.part-00000",
+          "offset": 0,
+          "bytes": 259216602,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.2wiki-entity-ids.part-00000",
+          "sha256": "664013d34f169ed5223aedde0c8f013ac6be9568426966319240f722867c5b2d"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "observed_during_acquisition"
+    },
+    {
+      "id": "2wiki-april7",
+      "path": "downloads/original-qa/2wiki/data_ids_april7.zip",
+      "url": "https://dl.dropboxusercontent.com/s/ms2m13252h6xubs/data_ids_april7.zip",
+      "bytes": 258968175,
+      "etag": "1617786972150635n",
+      "source_repository": "Alab-NII/2wikimultihop",
+      "source_commit": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "role": "April 7 sentence segmentation correction",
+      "license": "Retain upstream license and original dataset/content rights",
+      "sha256": "95df2bf56fdabe034e27aebc580e02264232203cf52552f9efe8a919e5529eef",
+      "observed_md5": "cbbd9f09448eae46b172929292e06471",
+      "parts": [
+        {
+          "name": "expanded.2wiki-april7.part-00000",
+          "offset": 0,
+          "bytes": 258968175,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.2wiki-april7.part-00000",
+          "sha256": "95df2bf56fdabe034e27aebc580e02264232203cf52552f9efe8a919e5529eef"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "observed_during_acquisition"
+    },
+    {
+      "id": "2wiki-hyperlinks",
+      "path": "downloads/original-qa/2wiki/para_with_hyperlink.zip",
+      "url": "https://dl.dropboxusercontent.com/s/wlhw26kik59wbh8/para_with_hyperlink.zip",
+      "bytes": 1900740270,
+      "etag": "1617786395556455n",
+      "source_repository": "Alab-NII/2wikimultihop",
+      "source_commit": "13800e5be57df1b4040b9b1588c6c811779e69e9",
+      "role": "Original Wikipedia paragraphs with hyperlinks",
+      "license": "Retain upstream license and original dataset/content rights",
+      "sha256": "a585bdc3c39425446e4b2701a5f7f30051cb6c100d179322055d53dc0a71a723",
+      "observed_md5": "21ed32d980cd93a09e96ace91c219c8c",
+      "parts": [
+        {
+          "name": "expanded.2wiki-hyperlinks.part-00000",
+          "offset": 0,
+          "bytes": 1879048192,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.2wiki-hyperlinks.part-00000",
+          "sha256": "c142e66fe35c06619168e58b86a039180c3c119b0c5e462aa7964820aed1a4b4"
+        },
+        {
+          "name": "expanded.2wiki-hyperlinks.part-00001",
+          "offset": 1879048192,
+          "bytes": 21692078,
+          "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-raw-v2a/expanded.2wiki-hyperlinks.part-00001",
+          "sha256": "085b9b8a21d5c54f31fb3a6b6789d06bc685fce2618a042368d477e3bb631c64"
+        }
+      ],
+      "verified": true,
+      "checksum_origin": "observed_during_acquisition"
+    }
+  ],
+  "scope": "Additional original datasets and visual resources; earlier fixed versions are preserved"
+}

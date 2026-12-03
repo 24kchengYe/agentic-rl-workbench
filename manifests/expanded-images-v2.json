@@ -1,0 +1,1409 @@
+{
+  "schema_version": 1,
+  "kind": "images",
+  "frozen_at": "2026-12-03T10:18:31.498610+00:00",
+  "source_catalog_sha256": "2ef591d65df3af89e972ab72468eb82cbf124d876552d9f3678667edd620a6c8",
+  "source_inventory_sha256": "1672fc62c15e0029405d7044255fb38155dbe9a3a5c9216c48fd45cf7b62e3fe",
+  "urls_per_shard": 32768,
+  "batch_urls": 8192,
+  "batches_per_bucket": 128,
+  "workers": 32,
+  "attempts_per_round": 3,
+  "max_rounds": 3,
+  "round_delay_seconds": 15,
+  "archive_target_bytes": 1610612736,
+  "policy": "Anonymous public HTTP only, preserve all source image bytes including malformed image bodies, retain terminal HTTP/access/nonimage outcomes and all technical retry attempts",
+  "rights": "Original WebShop source images and product content retain their original third-party rights; no blanket relicensing",
+  "release_tag": "expanded-images-v2",
+  "bucket_prefix": "webshop-images-v2",
+  "shards_per_job": 4,
+  "shards": [
+    {
+      "name": "webshop-image-urls-0000.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576643,
+      "sha256": "0217319f609a15a17b61d19b494c89a3d67e5b1ea69527dc864f124e99606095",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0000.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0001.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577152,
+      "sha256": "8cc659b20cdc0c98e0b5409d59aaa3aebaa65df2b9457993f93d3dc7d7a81fd7",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0001.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0002.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576986,
+      "sha256": "55eb8a0635d981cddf7ce4bcfd23473b4ab3a732522ad803d4bafd21660ae6f8",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0002.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0003.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577168,
+      "sha256": "acaebb170c669b3dd6864d9625977dcff6e5c72fe15facaed1cd65d8a467d43f",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0003.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0004.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576919,
+      "sha256": "4e47f29a79b08cefaf1d3b931e80f206acdccc8d77327afdfbcd9bf191633245",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0004.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0005.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576935,
+      "sha256": "937ca9e33f44bcc2732dbc838e3ca68b7c5d9f4fb3f9af40cdb0b85d34e3055d",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0005.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0006.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576983,
+      "sha256": "05b20faca85a8ceef3a08fd4ed10e0086db14e418aebe537e2817000a7faa94c",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0006.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0007.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576851,
+      "sha256": "bdd20955f254b24d6a3c2ee67c542883c9866b81da5af869df2c3e2c1393add8",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0007.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0008.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576737,
+      "sha256": "5e6ede915230b8d5e392043ea7b7d105a7d660d1f30752b8e9bdedc5656df682",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0008.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0009.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577084,
+      "sha256": "11ef6394906dda373164824b3b843f0479f99a6ef52273c7154c4f7005f23779",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0009.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0010.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576939,
+      "sha256": "114d4ed3ec485ea292dac23a51a3974fa9321f1c216e889cb9eb750bf57115e6",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0010.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0011.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576945,
+      "sha256": "7af7d0375c6c16c67fb353719ae46b6b14f1bd9fa74e92f1e8be9f57613eade6",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0011.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0012.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577077,
+      "sha256": "821576d1fae80927bf9aa64ef330c3de274d7828e9edd835eeb9802af5e50797",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0012.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0013.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577042,
+      "sha256": "c0f1f38e7e858729d17135ac8db45a365e091050626c02871a7ec38c235dafe2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0013.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0014.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577250,
+      "sha256": "6e5f493551c306f2fb601db81a96be185f317f8c44564cfbe2d65f030475c9a2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0014.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0015.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576625,
+      "sha256": "45bc833fbb2f70d1e61d9b875271e419e8550f6a9b6dea41567655a89b72518a",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0015.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0016.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577059,
+      "sha256": "9f661db0704c970261de3d974b27f18b5a4e12072b615680b9f4a18aa337ce9c",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0016.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0017.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577061,
+      "sha256": "5968e3933604b7d2afa3bf45b177b719aa5ba560c1a4b0a9e093428a748b5333",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0017.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0018.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576936,
+      "sha256": "fe249c7522ba7aba5e081a7af67502bd11c06b5f19084a930f6bcf361aec4f1e",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0018.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0019.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577390,
+      "sha256": "ab9073b8488ea2e25a23c69ebb777726c74615730cd389fad41f6b302d65e08b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0019.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0020.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576933,
+      "sha256": "7e90048bf56ea3edc78719741a09b2a8f1813a3c84f3ecf7ae83f7982b8d4ba1",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0020.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0021.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577105,
+      "sha256": "4dfd0205d456cd36a1f84915bd89557a3b2e442a58c45ec5a6158d6021544900",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0021.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0022.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577146,
+      "sha256": "45fcab29be45e2eeab6767770bfa82628ea61be690038d69dbd37fc014a73dcc",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0022.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0023.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577025,
+      "sha256": "8720afef58113e83d851083c657dba78170d6969225b3809f494e98893cd8e65",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0023.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0024.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577095,
+      "sha256": "811425b2a3f2cfc8147c824665d6b2e7591899c171e74c9f5dd650ccc08e8275",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0024.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0025.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577022,
+      "sha256": "08f9358892a4569f5d31c3eef32cf7ab3e101b02723099cef40cc84a23b00159",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0025.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0026.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576809,
+      "sha256": "2356a02d22a049fd6222b9ee920915d2d9c01cbc867ca81b60ca16b4f82f6e80",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0026.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0027.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577100,
+      "sha256": "f2fd5c21189a6efeb8ee2af979a992cd00653d1c2f29d1bd44e68240418edc2d",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0027.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0028.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576969,
+      "sha256": "aa5e3e0034a859077e05e3852ef398d6447397fa3d0247ee868632faaf203229",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0028.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0029.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576914,
+      "sha256": "8521b71899c890d0360968eef398230a7ba5fe1c71702847c350a021b2d6ea90",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0029.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0030.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577199,
+      "sha256": "3b303b7759849c086b50dc2c9589ad7a7c8bb169482bbc59c0b335599b8f6f3d",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0030.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0031.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577107,
+      "sha256": "e6151300d93f7959522ae7f8895555523498412f136d9534480eff16cac7d906",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0031.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0032.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576772,
+      "sha256": "c8e493bf96d87e78c4e0d955f8c438c9f3395183dd3b893b1e0ac301a396d811",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0032.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0033.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576882,
+      "sha256": "f9a67af4f4b66fbcc369891bea0d202e546b23322d6e40d51f33b31739e8f541",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0033.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0034.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576876,
+      "sha256": "e00e4cb0c13d7ed3e3cc6940ec5a8cff9b1d924b567eb56aebe7238fa284ba10",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0034.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0035.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577099,
+      "sha256": "6e985d69a08ffa907957c22b91d207acbcb9c5d1cb1235d0296976c769e48a6b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0035.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0036.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576997,
+      "sha256": "c18a05caf38829a938828bffa474e0985bbf89c2be752bb1e5f6022adaca7f60",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0036.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0037.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576917,
+      "sha256": "7e03f988abcd00981441ea85089d1875371d579cc784430ff6ba122f287a1799",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0037.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0038.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577041,
+      "sha256": "64ddc0a1e6cc004efcd334f459ffc9a40076e23bd5d1adc738d2eeaaaf165640",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0038.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0039.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577112,
+      "sha256": "eb67de9c5088f3089edab5b33e1516d3bfaba5c86344286d1f66a3985b4a14b0",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0039.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0040.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576924,
+      "sha256": "fa0590aa8c6e35adaa1523a1735bfb596f280d75ea38fd6f298b274b836b95df",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0040.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0041.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576992,
+      "sha256": "6d991e43fcd115d215abe310d67cf9e77383ae2e1e1982e709c0ae88a1bfe37b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0041.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0042.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576578,
+      "sha256": "6f5d333b9f19b5697dd76488cf15d7ecf6abd5f4771d4cfd008ab49d1e17df19",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0042.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0043.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576983,
+      "sha256": "7955bd582743c9ab762291e15ef8b8e82d1cc41a775103a010b7ee7a1d5472c6",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0043.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0044.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576768,
+      "sha256": "56db4db5e5c7a54cd59f45bbc7467de73cb4bdf7a067711bc750e86e409934b0",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0044.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0045.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577438,
+      "sha256": "47effdb616c2f89231b3233e574badd30690adcb8aa2706748502ae2cdbcecd3",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0045.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0046.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576585,
+      "sha256": "e9bb57de0065f707c8aa05455fa0fd7163b2047c98f9a909ba86458aef75f419",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0046.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0047.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576852,
+      "sha256": "c65f0688192dfcd67da28ed32f411681985960db8eb4f3a4c5819c5f69843270",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0047.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0048.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577194,
+      "sha256": "0fabf71523af65afacaa01f95212e093a6b10bd7af9cdb50cf4cca59aaa47d54",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0048.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0049.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577015,
+      "sha256": "255a2225b875dd4e14896eff5c11b4ae340db024685264458354acdd028b8576",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0049.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0050.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576981,
+      "sha256": "4de46ab38077e7ed47378cff742d1ee9549e075538892cb864d510bcda78549e",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0050.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0051.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576923,
+      "sha256": "ab5322503707a5e226bc0508c83c1cea01d5aaf94bcdc1a36a99a8cb9a0e1dfd",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0051.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0052.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577104,
+      "sha256": "3cef2980c7cbff708efb566ec2e8fc87d9a411b2779c064f5fb33949fda3a7ae",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0052.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0053.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576996,
+      "sha256": "782591f91e6a54529447c7a7dbbf2b8a7cdeee1fc5cc00610636a9a38425688c",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0053.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0054.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576610,
+      "sha256": "b8e252c697b08cbe785e0bd902b3130d0cbb64062d255859cc96b86e40707e76",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0054.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0055.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576538,
+      "sha256": "4a03f5155b021c94ede01ad28ebe97d8d7c15607ae19fffd43a57f891c72d6ca",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0055.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0056.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576891,
+      "sha256": "3f78be667b7c0a45fbc109308231a6ad3ec30bcc9831622b83d310acd662b6dd",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0056.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0057.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576902,
+      "sha256": "fdc2a487697b58654465d7f9bda08f330aaa9d8857ef7ff17f56efcbc8316884",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0057.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0058.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577005,
+      "sha256": "1df1974e1f0696218a270454ebf1cd24f572b4f9fcdd9267cce8e186eeead13c",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0058.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0059.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576700,
+      "sha256": "3a48272111ee6ae2dea789c920d3ef44796860afdf009a69cf60480174b2a5fb",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0059.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0060.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577208,
+      "sha256": "dd62c64e08da3561b6b49ebe84a3915c42daa4479a117a5ff61fd1622de57a39",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0060.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0061.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576840,
+      "sha256": "fbecbb47af953d7e17e72bcbd551ea1f92ce2c7817a2d14386fb650869fd86ae",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0061.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0062.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577039,
+      "sha256": "8845a076b247fb283b4bdd79154a7e2874cd7a7f58fb4b84fa36426f4866a07c",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0062.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0063.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576943,
+      "sha256": "75f25e0b1dcfda72e99df245d56090aa3ff2b881fe26306993facce268968196",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0063.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0064.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576897,
+      "sha256": "c26ad977e3fdf6feeffab9174de70bff0363f4c247f8f1bf0bf021fd58b36cad",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0064.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0065.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576933,
+      "sha256": "9a88be05383996ba1ca58862d18593d4313f6467c2b9783c019fecbd29f711ec",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0065.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0066.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577143,
+      "sha256": "1962bf7a5f5c2c5129867e1a9253a758dacdea41cd5d578bfb816fe6b66a3f8b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0066.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0067.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577097,
+      "sha256": "5adad974bb4d4f050fbbeca57fc845def279dddc167cade5aae3bc88b31cfbd2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0067.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0068.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577193,
+      "sha256": "cc8c25760c5ca151ad586341f531f5ac11249e57b2ff6d8a7b8b0d23bfd11c12",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0068.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0069.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577083,
+      "sha256": "3faa060f253a9315efa5b245fa0cba0cfd0cd67e67a12224c616f667b3756282",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0069.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0070.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576981,
+      "sha256": "155d265c49102fa8edd7e7c75185307eff2cdd81381218fa673f8a7b2779808c",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0070.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0071.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576800,
+      "sha256": "7c9b6442164158fd743ef4e30800e420be9eef6d895e49ef11a15a92a9f9699b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0071.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0072.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577013,
+      "sha256": "a11d4bd7702447eb6ee62bb660aa311dfc2ec71d1b758ec94492223631f2d619",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0072.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0073.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577187,
+      "sha256": "a1465066e9df255aebe7e7c22116d177671a85eb2bd29ff17a9e2d32fda42a52",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0073.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0074.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577176,
+      "sha256": "10d2db3c7d2c79548d0e457e420694924c75dbbb84bd66fc8a607a641bca1939",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0074.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0075.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577027,
+      "sha256": "c467babcdb5404e1a09ec19f90f61d2912c43557d6749120ba45532e0902f61e",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0075.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0076.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576931,
+      "sha256": "9ae03d387c6af6c7427e2c53a027f8518635170dfb117162004c670dd3ca2fa7",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0076.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0077.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577060,
+      "sha256": "187c2864f779a773e00f98493cac3a72f89804bd72f4b75a03634f10f6260389",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0077.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0078.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576958,
+      "sha256": "7d38c65978526bc3bda50bbd635177c4fc02fa52acf178293e18574c8182b1c4",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0078.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0079.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576849,
+      "sha256": "f4c2266668d83c82c26b849bf5c39599bb10b48ac2a117bc62c07ce70b62dce6",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0079.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0080.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577173,
+      "sha256": "5c8663f190b84cbdb2c0b4dd1a26b1235b13ec040bee669649837dfa5f839952",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0080.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0081.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577039,
+      "sha256": "240c5c0da2b6c21b754326ab837b72164c18723fe3a5cee801784a2a14b3c49a",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0081.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0082.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577207,
+      "sha256": "67c5e9f35334497d271848c1f7b0806057a3e7ffbc6c3f42d5de2322b8a97b8b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0082.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0083.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576840,
+      "sha256": "6474af1d5d652136dda5d36f3147b601970ea2c4efed772c2977daafb754dcb0",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0083.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0084.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576943,
+      "sha256": "5e621f0d209a3886fd22dfccf3226ac756dfef77432d75d312c324dd672b2796",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0084.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0085.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576712,
+      "sha256": "a515fb8bd7bd5c83f5880d87f61c5f345a9e7fa380da5944ba171eda456cf452",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0085.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0086.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576883,
+      "sha256": "092f15ae5e08f91a60cb9bb471cba0a898bc50ac6912a4d76b0e27544140e038",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0086.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0087.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577269,
+      "sha256": "2f711fe57aef5313e330b52fb831fa0cacd21ec2833e9e29c5fa8b174d2ed118",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0087.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0088.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576929,
+      "sha256": "d23883e0ed062c33af9e1184aaad9dcf0d20c8af8dbe01884c43eb784eb46018",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0088.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0089.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576953,
+      "sha256": "173063102cea1deed46a12e9465f26092cdcb62937033a7c0a5b34eebf82c7f8",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0089.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0090.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576891,
+      "sha256": "11ad04be5210b0e202df774e1cd6dec672089d9ffc448b13245c905fbd079595",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0090.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0091.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576751,
+      "sha256": "ba0eba6e561f8201981c03e774808844e7e88728bae3ab293a1c4349a5f4cfc6",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0091.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0092.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577000,
+      "sha256": "a564ad67e0fe08a5de5c132ded63abf1a54f7681a241b3d41c0b6bd37529c872",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0092.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0093.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577290,
+      "sha256": "aad5a083720cb5a3fbf4f26b71552d6a449adb9c8d624e3b668e649811de99c5",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0093.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0094.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577099,
+      "sha256": "bac75a09175110e789385ee8d9a551f0a4806152489137045443c06c9b04a034",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0094.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0095.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577131,
+      "sha256": "bd2d23a385b439e0dd877d1438cb82ce226781f0dc0671826de96b02ea8b58eb",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0095.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0096.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576768,
+      "sha256": "a6d8cac20cffc4088185b8e028c2f633f6290eb96863a8dc63720785f5f774b2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0096.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0097.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576727,
+      "sha256": "453f9c8b45c9669bdf77aa884b9a5248121afce0f8548bf76f7a71b5089098af",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0097.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0098.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576697,
+      "sha256": "47ab6f6ae216aeaf73c9e6c3e3fabcb2f95c004bc49b0a93a944328a9ed0b962",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0098.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0099.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576802,
+      "sha256": "dee0e36d458f03bc44727f4b7f20d29f0c0767ce4917f91cc5f1b93dfdd423c7",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0099.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0100.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577121,
+      "sha256": "3794fdd45eb54109e59672ffdb746c389b8ab2ea8a17a0f6759fd213ca04b078",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0100.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0101.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576807,
+      "sha256": "cb03d01de9ccd608328e733ef4c628536f568926217b482271281f5435cdb16f",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0101.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0102.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576899,
+      "sha256": "f3a330f744eee21a5cdf90f6d2843375782875c3e44f7e7c54d99254ad7c2842",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0102.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0103.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576981,
+      "sha256": "cf6c9dd16d3dcf041ab663840be5bbc27df91bb5f1c8ccd8e87faacda9687036",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0103.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0104.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577072,
+      "sha256": "92c2227eaf8b3e6eaee70d14c7e5fead76f9d039c4d084af87fa26cf587ce73e",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0104.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0105.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576602,
+      "sha256": "283e4d3d8fa81e15ce51196418a6963a9cfdd45e8e94a04378748ec8636c1d8a",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0105.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0106.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577445,
+      "sha256": "334661c5c83b63ece3c0631cb65098cf34a96ea62ac0c3d8e1a9a9978fc2ddd7",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0106.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0107.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576637,
+      "sha256": "7d70f4b1ceb4e00f1cd6e41f96e82c2929c3921d0c85df2913147e61017935b5",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0107.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0108.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576834,
+      "sha256": "04b0ca106ee5f85a5381c3b47f12d9186d47eaf76d7abc0b93c18904e2fc4984",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0108.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0109.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576918,
+      "sha256": "cc7ed7f3b46f352c86602e4c796ba16293a00c931889a481d9a93d08b3dfaaad",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0109.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0110.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576890,
+      "sha256": "7a6d06ba62a5574731c591fde821293bded0d27dca4381b1a8858bbb1478a8ef",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0110.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0111.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577059,
+      "sha256": "f79cf0d4023dc0bcf8dc650987c5628e618dc14ed5e2cede9d71395f1e49b42d",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0111.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0112.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576757,
+      "sha256": "889efea8c8b5cb4fbce66d62e3eb5db02a09e37813952dd24f3ac98a9da1ef56",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0112.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0113.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577034,
+      "sha256": "9206750e2ff55d7169dc64e599cc3d3b0c318f503c7a27d2030f37ed0cb3c94a",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0113.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0114.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576998,
+      "sha256": "174ab1b6a427d593d18cdf19890318179ff6c6bc95aa764cd70175181fb2cf91",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0114.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0115.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576744,
+      "sha256": "a6142950d88f641a8d3a9b3e6b1feab776723dc88ffe1f54baa2306ffb56dbd8",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0115.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0116.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576925,
+      "sha256": "ac1c2fdb33df24eadaf8bc24a0b80de80d6ef4f5a24324fc137451215438b3a0",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0116.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0117.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576907,
+      "sha256": "8a642cbb9b7fee398324e07fc40f09ac2d43d7f21a5298bcd17dba8ee9035bf1",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0117.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0118.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576963,
+      "sha256": "0f74d95b84071946169016cbfec77cd5b17f6f6acdb7db8bd6df95beae990666",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0118.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0119.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576711,
+      "sha256": "3af5e73fe492ff1abe900bccdb891b15859c430ee8bece645863dcc263705752",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0119.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0120.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577027,
+      "sha256": "cb4cf520fc508ac741c6173430246f83115fd3936c5da1ce16a69555edfd8d56",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0120.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0121.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577008,
+      "sha256": "2483a9d791226359022b9070b91a80d688fdd9a07873c00d09d7a5ce5922f856",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0121.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0122.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576808,
+      "sha256": "a4048a61477ae9f3bd172a2233150dfc572a5a665b9a1d70861c1210d8944791",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0122.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0123.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576958,
+      "sha256": "bc74c697d40dd7cc7e71c49aca0b053ae1fcd772fbd541799a33b376346f12d2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0123.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0124.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576895,
+      "sha256": "42347425d1d48130a2cde908b3a9fe258276b0b0691323338b7ff4dd00e58ce2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0124.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0125.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576820,
+      "sha256": "b7992c9c1e715b3beb258b61b00e6696ee48904e7692046e087079e69c0c1454",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0125.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0126.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577248,
+      "sha256": "13067f3531c9cb2c1ae9bc52879e4ea4aec2e62b188f5cd00e50cf93e686d07a",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0126.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0127.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576902,
+      "sha256": "88cb131812bbdd9fd5667962d5e5fdedd8a420b441b0758ad10802d8d85511ba",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0127.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0128.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576940,
+      "sha256": "fad310aba5a571f4d21cac3475c71b3b54d7cbf0be9bdeb4646fc24d732e86af",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0128.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0129.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577068,
+      "sha256": "423f7cb0ff10cdd75604f249b4aa67be209840f95615aa5d870524d05c811a9e",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0129.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0130.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577409,
+      "sha256": "58b9b16f97d7b3b31f6bd086e289c7e47f474e9029ab8b7aace213db85561d42",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0130.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0131.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577048,
+      "sha256": "ff9eb814481fb5f4a6c888aadfd00090903f93ccd45a8f1998d19b77b876ad0e",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0131.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0132.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576999,
+      "sha256": "fd4ca0a495385059549ea725f4c1434186cf8a9e1e0bf1ed0d1132c96fbf3990",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0132.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0133.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576961,
+      "sha256": "66f14e11e277ef59cee49312c6fe606c1c2be4c5f5c92c843d6cfd7db212a1bb",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0133.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0134.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577091,
+      "sha256": "5ce4d054be5dc5e069a6d79e281b2f30d25e533dce46988922eb0c1c5c214c3f",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0134.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0135.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577072,
+      "sha256": "d1444a2989f760560aaaeb262b4140ca8295ddcadc50413a09e8f8b1d7724e1f",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0135.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0136.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576883,
+      "sha256": "63071943618b1ec118cb6650427e9f6aef9fd2dde1970ffa6ae9ed046cffd4e9",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0136.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0137.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577398,
+      "sha256": "fa8a18dbc0371df7e78febc6a7e633c17adb7b080affeb7a175e74f0948ee772",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0137.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0138.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577326,
+      "sha256": "bab7e40774fbe18686d16f68019b80146b30e91843486a3025e613005265caad",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0138.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0139.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576958,
+      "sha256": "5f8e40e26f2177462299f8f7275f4d03783a1e264911859f96858478b6055df2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0139.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0140.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577039,
+      "sha256": "7f370d4150304f1ab955652ad6225e208758b672781b0e5e574e29eb2e6a323a",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0140.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0141.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576768,
+      "sha256": "853ee51e908d8cd92f5d0315dbd38bd13135f7e6abac9f0d28b18fba6411a165",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0141.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0142.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577338,
+      "sha256": "257ee3bb935fe9111319dbe8f37184a12255a6a80cf8b9ba16d4dcd3a6caedd9",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0142.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0143.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576670,
+      "sha256": "2d9a8f09af1302542dbec90a55a06339e7109a67813f32d6fb2fe98880a345d7",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0143.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0144.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577083,
+      "sha256": "0f9b646f9d39af904c133748c1ab801cc1c6309eb9765cc8343879da640d7443",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0144.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0145.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576870,
+      "sha256": "49bf17b7f88cf4dca3f7419cf95de380fc04221a16037013634bcd55718a8851",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0145.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0146.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576714,
+      "sha256": "c7da7c718a5c5aef658104dec34cbc7b00c5a17716db7ca71d59a9f629b2fc2f",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0146.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0147.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577385,
+      "sha256": "3c63bcdd3a74497c205c6e8d2f0674cfabf8ba2bea876e5e9d00d56df297e841",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0147.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0148.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576982,
+      "sha256": "ebd520350ecb66f910832021324efc1c94027040a5ab13fc978d7e87061d660c",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0148.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0149.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577191,
+      "sha256": "8dbcc3e32a83982aec41a1e25ec4cef029b9e54bdc15a3e3deb977e51a8dc565",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0149.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0150.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576793,
+      "sha256": "3c15aedba9b3a60c03a2c2de2f0d7047ed953f8cb4384c29a9047f0452d7b491",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0150.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0151.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577329,
+      "sha256": "89a2786ec32e7452adbb294a715dd8176c3d8572914826eff0258474c960a66e",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0151.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0152.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576732,
+      "sha256": "d842c37201be6a6c3a037da1acecec1aeb500d5383910385e488b4fbf9e2cb4e",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0152.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0153.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576861,
+      "sha256": "cdbbb4d0ff71f8bb668349d4f955128fd6eccaebb2faa9a723f910d6a24264fe",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0153.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0154.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577163,
+      "sha256": "340bd869601a558c0512519937497a705511895c0d834b57d90e49648853e0e2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0154.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0155.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577176,
+      "sha256": "5140bf68264ac84433aa5f54b455def476713b1dbe125ae9464bf0c57661fccc",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0155.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0156.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577166,
+      "sha256": "64a02906e9949ff640c6050be88c496e0b3ea498076bb40322b7a4e6b2e83386",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0156.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0157.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577194,
+      "sha256": "ed3f1b02a2a103f59ab8fc40976fcb2a63e59c251976f496ab776621f6adb9d2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0157.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0158.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576868,
+      "sha256": "ad2a4273465f5dab042b0de76656013364eec62515c19186b9a54a353f389a3f",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0158.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0159.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577199,
+      "sha256": "f12687e28e7f9847dd193b5263f1f26077b859e98b00f8ef589fa84d42befdf2",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0159.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0160.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577032,
+      "sha256": "0a2d82b7d57fd24086dcc4ef1dba1c3f774d444cc1a7a2c8467f43657a0c794b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0160.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0161.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577153,
+      "sha256": "334c3c912a50b6aa0d776a08a1d2d4fb01105c51311433d4a1a093d329f53987",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0161.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0162.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576696,
+      "sha256": "9a2924018f5f7e7decb65fd876811e82d1f7494771eebaaaa3e7e5975cc9b3dc",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0162.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0163.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576732,
+      "sha256": "0b95ae79bff76dc4ffabf929f518bfde1e7ba57ff382eadc3ad80e8070be7f53",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0163.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0164.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576885,
+      "sha256": "572075811b83793d400fe65e21a2855eaab44c32df28446f564d4da07945657c",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0164.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0165.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576767,
+      "sha256": "5d8ad8a1ea74fae63a82ac893ec482d74a141aa6dfa5d6af38ecf3e5ba9ab267",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0165.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0166.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576727,
+      "sha256": "fea29b79154fc908611305453e9554ffa92e2fe0f402098ae5b77dcfa3f136df",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0166.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0167.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577030,
+      "sha256": "d21dad5c0908608c92c5e5111762fd1f918a5e839e0b2caae1a972f7130ddc2d",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0167.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0168.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577043,
+      "sha256": "c8d54a08bce218918c3d91167dcbe33189647bf6dfa7e3c58b80550cf2808c6b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0168.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0169.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576972,
+      "sha256": "a11f2d740e3c74b5478242c6af36493c5274a764f2b542d482d4e875ccfd1661",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0169.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0170.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576770,
+      "sha256": "b9a121eb85457b349a1da7e9b0f5e9a50a214f90050a19504404c453f654b402",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0170.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0171.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577287,
+      "sha256": "0c69155c6034c0b8b3b573002a58330bcd278bd007a89115e657f06e412c0cb3",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0171.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0172.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576964,
+      "sha256": "3966bbe1e28b613a7455300d8c27de1711d9549278a6387567dd6cdad700641b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0172.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0173.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577114,
+      "sha256": "48d745f71517da9e83c7b2af0e98b17f4a135d6b9c236c952c53264193f70301",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0173.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0174.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576859,
+      "sha256": "7f36b5a13c2f07ad632fbe0c0bb984329338e06182146d07662a07f5a0b1307e",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0174.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0175.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576613,
+      "sha256": "cb8eab3679946c6503f5f0692ce9150e276e6cf7784435e0e96633d8f045c7bf",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0175.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0176.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576839,
+      "sha256": "4c0f7816c8b5a62d12b07b07746feef04372a8ce0418781261b8166e157cf297",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0176.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0177.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576853,
+      "sha256": "bbb56dbad8ecc9e826fcf518c36499f9233e8944074487044c7a74a926ab04e0",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0177.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0178.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576935,
+      "sha256": "d6399e4bcf993a616bae4f817f081463696d6ff329f5ab5e7d52d1bcbfa15931",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0178.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0179.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576888,
+      "sha256": "99cc49202baf54d3b3d114267c05d1f61192f4debff07f902c7f92d89b80a75a",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0179.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0180.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577310,
+      "sha256": "79d51dbbf9b8f393d2668688566d9e3492fc6f78ef18feab94d7b74e1e8cbe6a",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0180.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0181.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576462,
+      "sha256": "15a5046681af155163179f57e6e5952e3e82e7c4e3b1db2dea75fb0be7c6f397",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0181.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0182.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577066,
+      "sha256": "1431e4408308d09c2e07f832ddfd77a00f15f80f17d019a957d14ce029475730",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0182.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0183.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577030,
+      "sha256": "f891b2f268435be7aaddf32d8ee083528c331dc5200844f0a92ed9b00b7d698c",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0183.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0184.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577070,
+      "sha256": "82e135c43688f85c1aa68f501d5ce656733b3f36c6bad7a8d26a8bd6f135c01d",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0184.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0185.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577156,
+      "sha256": "6cd3a4714752e70bab8ee2dde70f1d18268a69c83c58388145cd130eecfa4e4d",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0185.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0186.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576606,
+      "sha256": "d13bebb1867c732294f2c88c5642bb61987207e881ac159b2d2e6f85b1356184",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0186.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0187.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576697,
+      "sha256": "a0abcbf98a2c0827d3301d4570d814238a4f74b0ed1f755cb000d59051fbd8f8",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0187.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0188.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576873,
+      "sha256": "96ec2dfe252d7a7daec5bd6bf7cc458b6c55adb5a7c139c458d07e692424652a",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0188.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0189.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576964,
+      "sha256": "10e6e6e643e1e43b38bc4df4ca651b0af28c22486db88b70e389346525633800",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0189.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0190.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576700,
+      "sha256": "7a7dd5ee7df4be392a85405a081162afc2e5a09f9cbe863faf79bf421952cd24",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0190.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0191.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1577080,
+      "sha256": "8d291896e1f8339ad1fa798a971538e9975adb608862e8373f624ca347b01639",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0191.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0192.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576822,
+      "sha256": "fb37b066f249c62a9d8e4dcd4af953c3251c8e6890b206fa9274917cd883b020",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0192.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0193.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576982,
+      "sha256": "80237e852306d9503851106456bdfcd5bf133c926fe2f4c84aec64bace2d1785",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0193.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0194.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576844,
+      "sha256": "34c833206bd5d4c9cc05ae9ba2ef5a73c948bb4cdd15fb3551042419d8cc89ff",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0194.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0195.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576801,
+      "sha256": "a87be7ec9281e606ca6cfef626a1c553998d21a63c3d536170995807430ebc2d",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0195.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0196.jsonl.gz",
+      "urls": 32768,
+      "bytes": 1576944,
+      "sha256": "c18e16e9b77722dae4159152e9caf9a3f3295cbabfb779ab700dc6da7e642b0b",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0196.jsonl.gz"
+    },
+    {
+      "name": "webshop-image-urls-0197.jsonl.gz",
+      "urls": 859,
+      "bytes": 41607,
+      "sha256": "c9ecfb6bd72113bfff29eb1e7b6bb619641303c4cb86f34f94e13302b06efa01",
+      "url": "https://github.com/24kchengYe/agentic-rl-workbench/releases/download/expanded-probe-v2/webshop-image-urls-0197.jsonl.gz"
+    }
+  ],
+  "expected_urls": 6456155
+}

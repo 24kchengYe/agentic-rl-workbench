@@ -78,3 +78,12 @@ Windows 真实网络 fixture 通过：从本仓库公开 Release 获取 39,523,7
 
 
 第二批扩充清单冻结为 `manifests/expanded-raw-v2b.json`，完整 Hugging Face 仓库身份、文件与原始数据卡保存在 `manifests/expanded-hf-snapshots-v2.json`。纳入 NQ 原始 HTML/标注字段、TriviaQA 全部公开配置、HotpotQA 全部公开配置、PopQA 原始 TSV、作者的 2Wiki Parquet 版本，另补齐固定 E5 仓库其他序列化后端、AI2-THOR 2.1.0 官方 Linux/macOS Unity 构建和 Python 包，以及离线 7-Zip 工具与源码。共 486 个文件、96,245,325,863 字节。已在 v1 总包里的同路径 E5 文件不重复登记；原版/Parquet/FlashRAG 的格式与划分分别保留，不声称字节相同。
+
+
+扩充批次 A、B 均完成发布后全字节回读：分别为 [Actions 47075485033](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47075485033) 与 [Actions 47079600283](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47079600283)，共 494 个登记原始文件、234,375,480,986 字节。逐片及整文件 SHA-256 通过，官方提供校验和的文件另核验官方值。完整原始发布索引分别保存为 `manifests/expanded-raw-v2a.release.json` 和 `expanded-raw-v2b.release.json`。
+
+发现阶段 [Actions 47078076750](https://github.com/24kchengYe/agentic-rl-workbench/actions/runs/47078076750) 成功，8 份作者源码归档全部逐 Git blob 验证；MuSiQue 官方数据包、预测包和另 16 份 JSONL 全部获取并经 ZIP CRC/JSONL 检查，26 个额外产物共 5,104,605,218 字节。Google 原始 NQ bucket 返回匿名 403；CMU/Stanford/TriviaQA 旧服务器连接失败，这两类状态分别记录，不能将临时连接失败改称访问权限限制。已收录公开固定版本的完整 NQ/TriviaQA/HotpotQA 镜像格式，继续查找旧原始语料的公开镜像。
+
+WebShop 全量商品原文件 SHA-256 再次核验通过；扫描 1,181,436 件商品、10,425,203 次图像引用，记录 663,309 次无效引用；按规范化 URL 去重得到 6,456,155 个候选、198 个固定输入分片。清单 `manifests/webshop-image-inputs-v2.json` 的状态是枚举完成，不能当作图片下载完成。完整采集计划为 `manifests/expanded-images-v2.json`，先以独立 64 链接公共网络 fixture 检查传输。成功图像不重下；中断恢复只处理未完成 URL，最多三轮、每轮至多三次技术请求，永久 HTTP 状态与网络重试结果分开。每个图包内保存逐图 SHA-256、来源和排除记录，最终统一包必须验证这些嵌套图包。
+
+本机图像校验依赖准备首次使用 python -m pip 因 venv 未含 pip 而终止，未触及数据；随后用 uv 在该项目 venv 安装固定 Pillow 12.0.0。图像归档的真实本地 HTTP、损坏拒绝、中断后仅恢复未完成 URL 三项闸门通过。Guide: no material change。
