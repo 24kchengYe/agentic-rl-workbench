@@ -1,11 +1,15 @@
 import hashlib
+import http.server
 import io
 import json
 import os
 import sqlite3
 from pathlib import Path
 import time
+import threading
 import unittest
+import urllib.parse
+import urllib.request
 from unittest.mock import patch
 
 from scripts import expanded_release as release
@@ -15,6 +19,46 @@ from workbench.core import repository_root
 
 
 class ExpansionTests(unittest.TestCase):
+    def test_asset_upload_transmits_exact_bytes_and_preserves_failed_attempt(self):
+        payload, received = b'public archive fixture bytes' * 100, []
+        class Handler(http.server.BaseHTTPRequestHandler):
+            def do_POST(self):
+                query = urllib.parse.parse_qs(urllib.parse.urlsplit(self.path).query)
+                data = self.rfile.read(int(self.headers['Content-Length']))
+                received.append(data)
+                result = {'name': query['name'][0], 'label': query['label'][0], 'state': 'uploaded',
+                          'size': len(data), 'digest': 'sha256:' + hashlib.sha256(data).hexdigest()}
+                body = json.dumps(result).encode()
+                self.send_response(201)
+                self.send_header('Content-Length', str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+            def log_message(self, *args):
+                pass
+        server = http.server.ThreadingHTTPServer(('127.0.0.1', 0), Handler)
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        original_urlopen = urllib.request.urlopen
+        def local_upload(request, timeout):
+            path = urllib.parse.urlsplit(request.full_url)
+            self.assertEqual(path.hostname, 'uploads.github.com')
+            local = urllib.request.Request(f'http://127.0.0.1:{server.server_port}' + path.path + '?' + path.query,
+                      data=request.data, method='POST', headers={'Content-Length': request.headers['Content-length']})
+            return original_urlopen(local, timeout=timeout)
+        info = {'assets': [{'name': 'source.bin', 'state': 'starter'}],
+                'upload_url': 'https://uploads.github.com/repos/fixture/repo/releases/1/assets{?name,label}'}
+        try:
+            with patch.object(release.urllib.request, 'urlopen', side_effect=local_upload), \
+                 patch.dict(os.environ, GH_TOKEN='local-fixture-only'):
+                found = release.upload_named('fixture', 'source.bin', io.BytesIO(payload), 'fixture;content=source', cached_release=info)
+            self.assertEqual(found['name'], 'source.bin.attempt-1')
+            self.assertEqual(received, [payload])
+            self.assertEqual(info['assets'][0]['state'], 'starter')
+        finally:
+            server.shutdown()
+            server.server_close()
+            thread.join()
+
     def test_image_inventory_includes_option_thumbnails_and_accounts_for_bad_urls(self):
         shared = 'https://m.media-amazon.com/images/I/shared.jpg'
         thumbnail = 'https://m.media-amazon.com/images/I/blue.jpg'
@@ -36,6 +80,9 @@ class ExpansionTests(unittest.TestCase):
         covered = [(job['asset']['id'], number) for job in release.raw_jobs({'assets': assets})
                    for number in range(job['first'], job['first'] + job['count'])]
         self.assertEqual(covered, [('large', n) for n in range(21)] + [('small', 0)])
+        grouped = release.raw_jobs({'assets': assets, 'group_small_assets': True})
+        self.assertEqual(len(grouped), 3)
+        self.assertEqual([(part['asset']['id'], part['number']) for job in grouped for part in job['pieces']], covered)
 
     def test_published_audit_checks_source_checksum_before_activation(self):
         payload = b'original public benchmark source bytes\n' * 100

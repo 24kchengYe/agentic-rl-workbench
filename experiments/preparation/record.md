@@ -75,3 +75,6 @@ Windows 真实网络 fixture 通过：从本仓库公开 Release 获取 39,523,7
 
 
 扩充发现阶段输入冻结为 manifests/expanded-probe-v2.json：78 个公开 URL 候选、8 个作者源码提交及完整 Git tree、18 个官方 Drive 文件。WebShop 图片登记从原始全量商品库流式扫描，校验完整商品文件后，覆盖图库、颜色选项缩略图和嵌入的 Amazon 图片 URL；按 URL 去重并保留无效引用。扫描仅登记候选，不代表图片已经下载。
+
+
+第二批扩充清单冻结为 `manifests/expanded-raw-v2b.json`，完整 Hugging Face 仓库身份、文件与原始数据卡保存在 `manifests/expanded-hf-snapshots-v2.json`。纳入 NQ 原始 HTML/标注字段、TriviaQA 全部公开配置、HotpotQA 全部公开配置、PopQA 原始 TSV、作者的 2Wiki Parquet 版本，另补齐固定 E5 仓库其他序列化后端、AI2-THOR 2.1.0 官方 Linux/macOS Unity 构建和 Python 包，以及离线 7-Zip 工具与源码。共 486 个文件、96,245,325,863 字节。已在 v1 总包里的同路径 E5 文件不重复登记；原版/Parquet/FlashRAG 的格式与划分分别保留，不声称字节相同。
