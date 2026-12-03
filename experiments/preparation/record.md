@@ -27,6 +27,8 @@ WebShop 原始主要 Drive 数据链接无法匿名下载，因此采用两个�
 
 初版 wheel bundle 的版本锁包含当前工作仓库的 distribution 名称。离线安装器先从包内安装固定构建工具，再从已搬运源码离线构建 workbench，从而满足该锁；后续构建脚本同时将 workbench wheel 纳入新包，并按 venv 的 site-packages 生成锁。
 
+独立 Windows 克隆测试发现上游嵌套 `.gitattributes` 的 `text=auto` 会使部分文件采用本地换行。根规则因此明确指定第三方文件 `eol=lf`，保持上游属性文件本身不变；同时将 Git bundle 的 HEAD 与 main 一并导出，并在克隆示例中指定 main，避免默认分支未检出。
+
 ## Claim–evidence map
 
 | 可支持的结论 | 直接证据与边界 |

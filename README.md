@@ -17,7 +17,7 @@ Search-QA 在本仓库指 Agentic RL 常用的 Search-R1 搜索问答设置。�
 ## 资源获取与检查
 
 ```bash
-git clone --config core.autocrlf=false https://github.com/24kchengYe/agentic-rl-workbench.git
+git clone --config core.autocrlf=false --config core.eol=lf https://github.com/24kchengYe/agentic-rl-workbench.git
 cd agentic-rl-workbench
 python -m pip install -e '.[download]'
 python -m workbench sources

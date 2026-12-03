@@ -15,9 +15,9 @@ git push origin main
 内网无法访问 GitHub 时，将某个提交打成 Git bundle：
 
 ```bash
-git bundle create agentic-rl-workbench.bundle main
+git bundle create agentic-rl-workbench.bundle HEAD main
 # 搬到内网后
-git clone agentic-rl-workbench.bundle agentic-rl-workbench
+git clone --config core.autocrlf=false --config core.eol=lf --branch main agentic-rl-workbench.bundle agentic-rl-workbench
 ```
 
 完整 bundle 可独立 clone，后续增量 bundle 可以只带上次同步后的提交。保留代码提交号，便于将结果定位到具体版本。
