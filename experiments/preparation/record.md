@@ -132,3 +132,12 @@ ALFRED 三份 7z 目录头经 py7zr 1.0.0 和公开 Release Range 读取解析�
 统一完整库最终审计通过：Actions 47107654460，执行代码 a25ee311a8243ecb5b0b5d7851cbe2b5a86dddf6。发布对象实际流式回读 596434411520 字节，1599 个外层成员、3290 个拼装段全部 SHA-256 通过；789 份嵌套图片包逐张核对 6453887 个图像文件及 6456155 条收据，2268 个 HTTP 404 结果保留。整包 SHA-256 1945eae406570848727d30f088248bd1cfd672e158aba2648675a2dea0eaf757。原始最终清单逐字节保存为 manifests/full-kit-release-v2.json，简要证据为 evidence/preparation/full-kit-audit-v2.json。
 
 Wolf 匿名下载了实际发布的清单和独立下载器，均与服务端 SHA-256 一致；以 Python -S（禁用 site-packages）验证下载器 --help 和完整清单校验。控制文件保存到 J 盘，本机未下载完整 596.43 GB 数据负载。此前真实 42.496 MB 公共 fixture 已验证中断续传和逐成员/逐图校验。源采集清单中的 Pending 字段保留原采集阶段事实，当前完成状态以本次最终审计为准。程序状态：complete（已登记可获取资源与声明排除）；证据结果：工程传输/完整性通过；主张资格：技术准备，不产生模型训练或性能结论。Guide: no material change。
+
+
+## 2026-12-05：原论文与后续 Agentic RL 论文的观测模态核对
+
+用户要求确认扩充图片是否为常规 Search Agent/三类 benchmark 的必需输入。按 exp-log 与 citation-management 逐项核对主要论文，证据登记为 evidence/preparation/benchmark-modalities-2026-12-05.json。本次为定向协议核查，不是全领域论文使用比例统计，不执行训练或新的模型性能实验。
+
+ALFWorld 原论文同时含 TextWorld 学习和 ALFRED 视觉具身迁移，不能统称原论文不使用图像。WebShop 原论文 simple 界面仍配合 ResNet 图像特征；其 C.4/表 10 在 500 测试指令、3 个种子上报告 IL 成功率 29.0%，无图像 28.4%，作者说明当前指令及奖励使用文本信息。官方 README 将图像特征列为按模型需要的可选资源。ReAct 的 ALFWorld/WebShop 使用文字接口；ArCHer 附录说明网页历史以文字描述，且其快速评估子集与原 500 指令协议不同。Search-R1 使用 Wiki-2018/E5 文本检索。GiGPO 主实验使用 Qwen2.5-Instruct；E.3 的 Qwen2.5-VL 视觉实验另为 Sokoban/EZPoints。不能因环境附带图片，就推断论文的 agent 使用了图片。
+
+对当前文字 Agentic RL 范围的建议仍是采用 v1 文字实验资源；新增全量原始图片主要作为可选视觉研究资料。若要复现原 ALFWorld 的视觉迁移或 WebShop 含图像特征的旧模型，必须单独匹配对应观测、视觉组件及协议。另以 MMSearch 作为专门多模态搜索基准的实例，不将其冒充已收录资源或声称统计上最常用。程序状态：complete（资料核对）；证据结果：支持所核对协议下的模态区别；主张资格：diagnostic/工程范围说明。数据、发布包与评分规则均不修改。Guide: no material change。

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "kind": "targeted_primary_source_protocol_check",
+  "accessed_date": "2026-12-05",
+  "repository_commit_before_check": "4b2b3fe45a0c30179367af02dcedb9221b6e3646",
+  "scope": "Original ALFWorld/WebShop/Search-R1 protocols and selected downstream language-agent papers; this is not a systematic prevalence survey.",
+  "skills": [
+    "exp-log",
+    "citation-management"
+  ],
+  "sources": [
+    {
+      "id": "alfworld",
+      "title": "ALFWorld: Aligning Text and Embodied Environments for Interactive Learning",
+      "publication": "ICLR 2021",
+      "url": "https://arxiv.org/pdf/2010.03768",
+      "version": "arXiv PDF as accessed 2026-12-05",
+      "locators": [
+        "Abstract",
+        "Section 2",
+        "Sections 3.1-3.3",
+        "Section 5.2"
+      ],
+      "observations": [
+        "TextWorld implements aligned text observations and high-level actions.",
+        "The original paper also transfers the text policy to embodied ALFRED; its vision module translates visual frames into text."
+      ],
+      "boundary": "Original visual-transfer experiments require matching visual/simulator components; text-only ALFWorld evaluations are a distinct interface."
+    },
+    {
+      "id": "webshop",
+      "title": "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
+      "publication": "NeurIPS 2022",
+      "url": "https://arxiv.org/html/2207.01206v4",
+      "locators": [
+        "Section 3.1",
+        "Section 4.2 Handling Images",
+        "Appendix C.4 and Table 10"
+      ],
+      "observations": [
+        "HTML and simple interfaces are provided; simple mode alone does not imply the policy omits image features.",
+        "Original IL choice model concatenates ResNet-50 product/option image representations with text representations.",
+        "Image ablation uses 3 seeds and 500 test instructions: IL success rate 29.0 (2.42), without images 28.4 (0.87), percentages with reported standard deviations.",
+        "Authors state their current instruction and reward setups use textual information."
+      ],
+      "boundary": "This ablation concerns the original WebShop setup/model; it is not evidence that images never matter in visual tasks."
+    },
+    {
+      "id": "webshop-readme",
+      "title": "Official WebShop setup",
+      "url": "https://github.com/princeton-nlp/WebShop",
+      "locators": [
+        "Setup step 7"
+      ],
+      "observations": [
+        "ResNet feature downloads are optional and required for models that use image features."
+      ],
+      "boundary": "The optional precomputed feature files were already included in the v1 extras; this differs from collecting every raw catalog image URL."
+    },
+    {
+      "id": "react",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "publication": "ICLR 2023",
+      "url": "https://arxiv.org/pdf/2210.03629",
+      "version": "arXiv 2210.03629v3",
+      "locators": [
+        "Section 4",
+        "Appendix C.3-C.4"
+      ],
+      "observations": [
+        "ALFWorld uses text actions and text observations; evaluation covers 134 unseen games.",
+        "WebShop uses product/option/page text and search/click/buy actions; evaluation covers 500 test instructions."
+      ],
+      "boundary": "Reported counts define evaluation episodes; the full product catalog is the environment search space, not one episode per image."
+    },
+    {
+      "id": "archer",
+      "title": "ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL",
+      "publication": "ICML 2024",
+      "url": "https://arxiv.org/pdf/2402.19446",
+      "version": "arXiv 2402.19446v1 as returned by accessed PDF",
+      "locators": [
+        "Appendix A WebShop description, PDF p.23",
+        "Appendix C.2"
+      ],
+      "observations": [
+        "The WebShop state includes the instruction and visited webpage history described in text.",
+        "The reproduction uses the ReAct environment and prompting baselines.",
+        "Its reported fast evaluation subset uses instruction indices 2000 to 2100, not the original WebShop 500-instruction evaluation denominator."
+      ],
+      "boundary": "Text modality is consistent across these examples; evaluation subsets must still be matched per paper."
+    },
+    {
+      "id": "search-r1",
+      "title": "Search-R1: Training LLMs to Reason and Leverage Search Engines with Reinforcement Learning",
+      "publication": "2025 paper",
+      "url": "https://arxiv.org/html/2503.09516v5",
+      "version": "2503.09516v5",
+      "locators": [
+        "Sections 3.2-3.3",
+        "Sections 4.1 and 4.3"
+      ],
+      "observations": [
+        "Qwen2.5 base/instruct models generate text queries and consume retrieved passages.",
+        "Knowledge source is Wikipedia 2018 and retriever is E5, with 3 retrieved passages.",
+        "Training merges NQ and HotpotQA; validation/test evaluation covers seven QA datasets."
+      ],
+      "boundary": "This setup is text search-augmented QA; it does not consume the WebShop/ALFRED image archives or require source HTML to become image input."
+    },
+    {
+      "id": "gigpo",
+      "title": "Group-in-Group Policy Optimization for LLM Agent Training",
+      "publication": "NeurIPS 2025",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/file/420c9f777c0b4f78d515e53cf74d58b2-Paper-Conference.pdf",
+      "locators": [
+        "Section 5.1",
+        "Appendix E.2 and Figures 8-10",
+        "Appendix E.3"
+      ],
+      "observations": [
+        "Main ALFWorld/WebShop/Search-QA experiments use Qwen2.5-Instruct and text prompt observations; search follows the Search-R1 setting.",
+        "The separately reported VLM extension uses Qwen2.5-VL-3B-Instruct on visual Sokoban and EZPoints with RGB observations."
+      ],
+      "boundary": "Its VLM appendix does not establish that the three main benchmark results use the large WebShop/ALFRED raw-image collections."
+    },
+    {
+      "id": "mmsearch",
+      "title": "MMSearch: Unveiling the Potential of Large Models as Multi-modal Search Engines",
+      "publication": "2024 arXiv paper",
+      "url": "https://arxiv.org/html/2409.12959v2",
+      "version": "2409.12959v2",
+      "locators": [
+        "Abstract",
+        "Section 2.1"
+      ],
+      "observations": [
+        "A dedicated multimodal search pipeline and evaluation use multimodal queries and web evidence, with requery/rerank/summarization and end-to-end tasks."
+      ],
+      "boundary": "Example of a purpose-designed multimodal search benchmark; no claim that it is included in this workbench or is universally standard."
+    }
+  ],
+  "inferences": [
+    {
+      "claim": "For reproducing the checked text-agent protocols, the extra full raw-image archives are not required.",
+      "supports": [
+        "react",
+        "archer",
+        "search-r1",
+        "gigpo"
+      ],
+      "claim_type": "protocol_specific_inference"
+    },
+    {
+      "claim": "A benchmark can offer visual resources while a particular published agent consumes only text.",
+      "supports": [
+        "alfworld",
+        "webshop",
+        "webshop-readme",
+        "react",
+        "gigpo"
+      ],
+      "claim_type": "cross_source_synthesis"
+    }
+  ],
+  "unchanged": [
+    "Pinned data and source snapshots",
+    "Frozen release manifests and archive bytes",
+    "Default text benchmark splits and reward functions"
+  ],
+  "formal_training_run_performed": false,
+  "guide_impact": "No research Guide exists; engineering scope clarification only, no publication output."
+}
